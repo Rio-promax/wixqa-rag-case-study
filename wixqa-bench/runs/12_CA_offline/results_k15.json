@@ -1,0 +1,146 @@
+{
+  "ca1/vector": {
+    "all_hit": 0.765,
+    "any_hit": 0.87,
+    "units": 34.37,
+    "chars": 9591.57,
+    "articles": 15.0,
+    "visible": 0.8753847212892086,
+    "n_q": 200
+  },
+  "ca1/bm25": {
+    "all_hit": 0.555,
+    "any_hit": 0.655,
+    "units": 35.635,
+    "chars": 9804.71,
+    "articles": 15.0,
+    "visible": 0.8329503129435796,
+    "n_q": 200
+  },
+  "ca1/rrf": {
+    "all_hit": 0.75,
+    "any_hit": 0.845,
+    "units": 34.75,
+    "chars": 9690.425,
+    "articles": 15.0,
+    "visible": 0.8784494949658241,
+    "n_q": 200
+  },
+  "ca1/rrf3": {
+    "all_hit": 0.785,
+    "any_hit": 0.88,
+    "units": 34.345,
+    "chars": 9582.915,
+    "articles": 15.0,
+    "visible": 0.8716263314482628,
+    "n_q": 200
+  },
+  "ca1n/vector": {
+    "all_hit": 0.715,
+    "any_hit": 0.815,
+    "units": 30.14,
+    "chars": 8425.94,
+    "articles": 8.87,
+    "visible": 0.8761004269254233,
+    "n_q": 200
+  },
+  "ca1n/bm25": {
+    "all_hit": 0.515,
+    "any_hit": 0.625,
+    "units": 32.58,
+    "chars": 8994.01,
+    "articles": 10.365,
+    "visible": 0.8357946977778465,
+    "n_q": 200
+  },
+  "ca1n/rrf": {
+    "all_hit": 0.67,
+    "any_hit": 0.78,
+    "units": 29.98,
+    "chars": 8396.65,
+    "articles": 8.775,
+    "visible": 0.8668755878131489,
+    "n_q": 200
+  },
+  "ca1n/rrf3": {
+    "all_hit": 0.71,
+    "any_hit": 0.81,
+    "units": 29.855,
+    "chars": 8370.66,
+    "articles": 8.715,
+    "visible": 0.8752516727821955,
+    "n_q": 200
+  },
+  "ca2/vector": {
+    "all_hit": 0.735,
+    "any_hit": 0.845,
+    "units": 15.0,
+    "chars": 20053.1,
+    "articles": 11.41,
+    "visible": 0.9329170313634053,
+    "n_q": 200
+  },
+  "ca2/bm25": {
+    "all_hit": 0.545,
+    "any_hit": 0.64,
+    "units": 15.0,
+    "chars": 22186.105,
+    "articles": 12.55,
+    "visible": 0.9168268025655033,
+    "n_q": 200
+  },
+  "ca2/rrf": {
+    "all_hit": 0.705,
+    "any_hit": 0.81,
+    "units": 15.0,
+    "chars": 21042.38,
+    "articles": 11.385,
+    "visible": 0.9287367898753783,
+    "n_q": 200
+  },
+  "ca2/rrf3": {
+    "all_hit": 0.765,
+    "any_hit": 0.865,
+    "units": 15.0,
+    "chars": 19990.735,
+    "articles": 11.235,
+    "visible": 0.9272843311752133,
+    "n_q": 200
+  },
+  "ca2n/vector": {
+    "all_hit": 0.765,
+    "any_hit": 0.87,
+    "units": 15.0,
+    "chars": 21903.955,
+    "articles": 15.0,
+    "visible": 0.9233333684971495,
+    "n_q": 200
+  },
+  "ca2n/bm25": {
+    "all_hit": 0.555,
+    "any_hit": 0.655,
+    "units": 15.0,
+    "chars": 23258.34,
+    "articles": 15.0,
+    "visible": 0.9114822587214979,
+    "n_q": 200
+  },
+  "ca2n/rrf": {
+    "all_hit": 0.75,
+    "any_hit": 0.845,
+    "units": 15.0,
+    "chars": 22825.61,
+    "articles": 15.0,
+    "visible": 0.9310516140276807,
+    "n_q": 200
+  },
+  "ca2n/rrf3": {
+    "all_hit": 0.785,
+    "any_hit": 0.88,
+    "units": 15.0,
+    "chars": 21861.98,
+    "articles": 15.0,
+    "visible": 0.9266605576833541,
+    "n_q": 200
+  }
+}

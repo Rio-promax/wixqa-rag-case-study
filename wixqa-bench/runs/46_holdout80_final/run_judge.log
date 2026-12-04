@@ -1,0 +1,18 @@
+[rejudge] 80/80 待评 | qwen3.8-flash @ https://dashscope.aliyuncs.com/compatible-mode/v1 | F×3 G×3 CR=1
+  rejudge 5/80
+  rejudge 10/80
+  rejudge 15/80
+  rejudge 20/80
+  rejudge 25/80
+  rejudge 30/80
+  rejudge 35/80
+  rejudge 40/80
+  rejudge 45/80
+  rejudge 50/80
+  rejudge 55/80
+  rejudge 60/80
+  rejudge 65/80
+  rejudge 70/80
+  rejudge 75/80
+  rejudge 80/80
+[done] n=80 | F=0.9242 | CR=0.9494 | G=0.9944 | judge_tokens(in=1678513, out=27821, total=1706334) -> runs\46_holdout80_final\holdout80_qwen38.jsonl

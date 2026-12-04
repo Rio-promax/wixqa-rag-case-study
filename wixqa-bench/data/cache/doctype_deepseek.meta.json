@@ -1,0 +1,21 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "n": 6221,
+  "labels": [
+    "howto",
+    "troubleshoot",
+    "overview",
+    "marketing",
+    "policy",
+    "reference"
+  ],
+  "dist": {
+    "overview": 1223,
+    "reference": 1096,
+    "marketing": 135,
+    "howto": 2841,
+    "troubleshoot": 683,
+    "policy": 243
+  },
+  "built_at": "2026-11-24 15:30"
+}

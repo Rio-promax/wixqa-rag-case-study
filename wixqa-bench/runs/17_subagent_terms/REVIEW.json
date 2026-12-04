@@ -1,0 +1,4341 @@
+{
+  "meta": {
+    "terms_file": "runs\\17_subagent_terms\\terms.jsonl",
+    "n_questions": 200,
+    "vocab_size": 44024
+  },
+  "integrity": {
+    "rows": 200,
+    "unique_qid": 200,
+    "problems": [],
+    "dup": 0,
+    "missing": 0,
+    "extra": 0,
+    "expanded_not_containing_question": 0,
+    "empty_terms": 0
+  },
+  "term_stats": {
+    "terms_total": 2337,
+    "terms_unique": 1595,
+    "terms_per_q_median": 12.0,
+    "terms_per_q_min": 7,
+    "terms_per_q_max": 14,
+    "term_oov_rate": 0.0025673940949935813,
+    "token_oov_rate": 0.003225156218504334,
+    "generic_rate": 0.6722436722436722,
+    "idf_mean": 3.1967265943845597,
+    "idf_p50": 3.0241343633530695,
+    "top_repeated": [
+      [
+        "wix payments",
+        18
+      ],
+      [
+        "payment methods",
+        15
+      ],
+      [
+        "wix stores",
+        13
+      ],
+      [
+        "checkout",
+        11
+      ],
+      [
+        "payment provider",
+        11
+      ],
+      [
+        "billing",
+        10
+      ],
+      [
+        "navigation menu",
+        9
+      ],
+      [
+        "transactions",
+        9
+      ],
+      [
+        "payouts",
+        8
+      ],
+      [
+        "identity verification",
+        8
+      ],
+      [
+        "payout",
+        7
+      ],
+      [
+        "wix bookings",
+        7
+      ],
+      [
+        "accepting payments",
+        7
+      ],
+      [
+        "refunds",
+        7
+      ],
+      [
+        "bank account",
+        7
+      ]
+    ]
+  },
+  "summary": {
+    "dense_orig": {
+      "all_hit": 0.725,
+      "any_hit": 0.825,
+      "all_n": 145
+    },
+    "bm25_orig": {
+      "all_hit": 0.535,
+      "any_hit": 0.63,
+      "all_n": 107
+    },
+    "bm25_ds": {
+      "all_hit": 0.7,
+      "any_hit": 0.79,
+      "all_n": 140
+    },
+    "bm25_sub": {
+      "all_hit": 0.735,
+      "any_hit": 0.805,
+      "all_n": 147
+    },
+    "rrf_asym_ds": {
+      "all_hit": 0.8,
+      "any_hit": 0.885,
+      "all_n": 160
+    },
+    "rrf_asym_sub": {
+      "all_hit": 0.825,
+      "any_hit": 0.905,
+      "all_n": 165
+    },
+    "rrf_sub_w15": {
+      "all_hit": 0.815,
+      "any_hit": 0.91,
+      "all_n": 163
+    }
+  },
+  "flip": {
+    "sub_vs_ds_bm25": {
+      "gain": [
+        "expertwritten-0011",
+        "expertwritten-0021",
+        "expertwritten-0038",
+        "expertwritten-0051",
+        "expertwritten-0067",
+        "expertwritten-0085",
+        "expertwritten-0089",
+        "expertwritten-0093",
+        "expertwritten-0103",
+        "expertwritten-0109",
+        "expertwritten-0131",
+        "expertwritten-0148",
+        "expertwritten-0150",
+        "expertwritten-0151",
+        "expertwritten-0152",
+        "expertwritten-0164",
+        "expertwritten-0175",
+        "expertwritten-0199"
+      ],
+      "loss": [
+        "expertwritten-0002",
+        "expertwritten-0004",
+        "expertwritten-0018",
+        "expertwritten-0027",
+        "expertwritten-0032",
+        "expertwritten-0050",
+        "expertwritten-0053",
+        "expertwritten-0054",
+        "expertwritten-0080",
+        "expertwritten-0116",
+        "expertwritten-0159"
+      ]
+    },
+    "sub_vs_ds_rrf": {
+      "gain": [
+        "expertwritten-0000",
+        "expertwritten-0020",
+        "expertwritten-0069",
+        "expertwritten-0089",
+        "expertwritten-0094",
+        "expertwritten-0131",
+        "expertwritten-0143",
+        "expertwritten-0148",
+        "expertwritten-0189",
+        "expertwritten-0199"
+      ],
+      "loss": [
+        "expertwritten-0027",
+        "expertwritten-0080",
+        "expertwritten-0081",
+        "expertwritten-0182",
+        "expertwritten-0198"
+      ]
+    },
+    "sub_vs_dense_rrf": {
+      "gain": [
+        "expertwritten-0004",
+        "expertwritten-0005",
+        "expertwritten-0021",
+        "expertwritten-0049",
+        "expertwritten-0052",
+        "expertwritten-0057",
+        "expertwritten-0058",
+        "expertwritten-0062",
+        "expertwritten-0069",
+        "expertwritten-0072",
+        "expertwritten-0094",
+        "expertwritten-0097",
+        "expertwritten-0103",
+        "expertwritten-0114",
+        "expertwritten-0119",
+        "expertwritten-0125",
+        "expertwritten-0127",
+        "expertwritten-0150",
+        "expertwritten-0151",
+        "expertwritten-0152",
+        "expertwritten-0153",
+        "expertwritten-0159",
+        "expertwritten-0183",
+        "expertwritten-0189",
+        "expertwritten-0196",
+        "expertwritten-0199"
+      ],
+      "loss": [
+        "expertwritten-0040",
+        "expertwritten-0080",
+        "expertwritten-0135",
+        "expertwritten-0149",
+        "expertwritten-0155",
+        "expertwritten-0182"
+      ]
+    }
+  },
+  "rank_move": {
+    "improved": 75,
+    "worsened": 73,
+    "total": 200
+  },
+  "detail": [
+    {
+      "qid": "expertwritten-0000",
+      "n_gold": 1,
+      "question": "Can I start accepting payments on my site while my Wix Payments account is still under verification?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 11
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": null
+      }
+    },
+    {
+      "qid": "expertwritten-0001",
+      "n_gold": 1,
+      "question": "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43": 3
+      },
+      "gold_rank_bm25_ds": {
+        "06535db983ea0ffe0214af14497a1d158f279d92c92f211e87b8820aa95dbe43": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0002",
+      "n_gold": 1,
+      "question": "I'm want to know how much it would cost to upgrade my email plan.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8": 12
+      },
+      "gold_rank_bm25_ds": {
+        "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8": 8
+      }
+    },
+    {
+      "qid": "expertwritten-0003",
+      "n_gold": 2,
+      "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51": 86,
+        "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9": 3
+      },
+      "gold_rank_bm25_ds": {
+        "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51": 25,
+        "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9": 19
+      }
+    },
+    {
+      "qid": "expertwritten-0004",
+      "n_gold": 1,
+      "question": "How can I add discounts to my service prices when customers pay for a plan?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418": 13
+      },
+      "gold_rank_bm25_ds": {
+        "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0005",
+      "n_gold": 3,
+      "question": "I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab": 2,
+        "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8": 1,
+        "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb": 6
+      },
+      "gold_rank_bm25_ds": {
+        "163d579af227160c8072dc465c81d8edea4b507d7e8789078b680f88633aefab": 2,
+        "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8": 1,
+        "f346781bc6cf23c95342ce003927de9d985a99eeb7561c69f03e65da7c10f2fb": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0006",
+      "n_gold": 1,
+      "question": "How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28": 5
+      },
+      "gold_rank_bm25_ds": {
+        "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0007",
+      "n_gold": 2,
+      "question": "I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "65806b123ff355cef16c8abe4301f1df982e2c3bddcd33b81ed446b92a79e336": 4,
+        "db6a6c4be5c11fae531b4fdd546601bab6d4a26b669a8a7ea6063c62a045e9d4": 10
+      },
+      "gold_rank_bm25_ds": {
+        "65806b123ff355cef16c8abe4301f1df982e2c3bddcd33b81ed446b92a79e336": 1,
+        "db6a6c4be5c11fae531b4fdd546601bab6d4a26b669a8a7ea6063c62a045e9d4": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0008",
+      "n_gold": 2,
+      "question": "I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "39158650c97235d1f9b98a71be41c5222ddb3ee3e497cfb1d10ef3bd0bc166cf": 8,
+        "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f": 7
+      },
+      "gold_rank_bm25_ds": {
+        "39158650c97235d1f9b98a71be41c5222ddb3ee3e497cfb1d10ef3bd0bc166cf": 6,
+        "e9366441d1e037a1470c9bad57455dbadc24db0ca931791edd0f3b026ea6a58f": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0009",
+      "n_gold": 2,
+      "question": "I couldn’t link PayPal to my site because the option to connect to PayPal was not available. I confirmed that I have a PayPal Business account and adjusted my business location in the Wix dashboard.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e": null,
+        "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af": 1
+      },
+      "gold_rank_bm25_ds": {
+        "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e": null,
+        "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0010",
+      "n_gold": 1,
+      "question": "I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "bec5870553814db329b6b83e73d059f0a42c2454b5bd4c4989b3b7110e29589c": 4
+      },
+      "gold_rank_bm25_ds": {
+        "bec5870553814db329b6b83e73d059f0a42c2454b5bd4c4989b3b7110e29589c": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0011",
+      "n_gold": 2,
+      "question": "I have created pages in the Wix editor, but they are not showing up on the live site even though I have hit publish. I have made sure the pages are not hidden and they are published, but they are still not showing up on the live site.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "dd6385654e2bc9cc5fcaf350bc944449291fa2377a61e06052035a2f0605c5b5": 10,
+        "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044": 5
+      },
+      "gold_rank_bm25_ds": {
+        "dd6385654e2bc9cc5fcaf350bc944449291fa2377a61e06052035a2f0605c5b5": 20,
+        "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044": 10
+      }
+    },
+    {
+      "qid": "expertwritten-0012",
+      "n_gold": 2,
+      "question": "I have not received my payment in my bank account yet.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 1,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 6
+      },
+      "gold_rank_bm25_ds": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 2,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 8
+      }
+    },
+    {
+      "qid": "expertwritten-0013",
+      "n_gold": 1,
+      "question": "I need assistance with creating custom hours for a staff member in the work schedule.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "2de6c16958d89aee79f3d5e8f44686b80d74cfccf56b02bd14fecf96663e3c06": 2
+      },
+      "gold_rank_bm25_ds": {
+        "2de6c16958d89aee79f3d5e8f44686b80d74cfccf56b02bd14fecf96663e3c06": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0014",
+      "n_gold": 2,
+      "question": "Can you help me understand how to enable guest checkout for my pricing plans on Wix?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab": 1,
+        "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd": 4
+      },
+      "gold_rank_bm25_ds": {
+        "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab": 1,
+        "3407d197c71652bee58835ba148794a8be7e70cf9e25c599044b823c82db29fd": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0015",
+      "n_gold": 2,
+      "question": "I need help managing the categories my booking services are in on my Wix website.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "9b71e0c1c1101d626c050e2209b382430c36eb91644c25dc9016802164ea769f": 1,
+        "0edfb79224593e47a232c58687f04d0534cabe82e36a6af890f92830860b5b72": 61
+      },
+      "gold_rank_bm25_ds": {
+        "9b71e0c1c1101d626c050e2209b382430c36eb91644c25dc9016802164ea769f": 1,
+        "0edfb79224593e47a232c58687f04d0534cabe82e36a6af890f92830860b5b72": 13
+      }
+    },
+    {
+      "qid": "expertwritten-0016",
+      "n_gold": 1,
+      "question": "How do I block off time slots in a staff schedule for a single staff member.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "81815895cb357ab2acbf1da52c91beff481c88fe49d416c853b3fb88a4ae92ea": 1
+      },
+      "gold_rank_bm25_ds": {
+        "81815895cb357ab2acbf1da52c91beff481c88fe49d416c853b3fb88a4ae92ea": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0017",
+      "n_gold": 1,
+      "question": "How can I delete items from a CMS collection?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb": 3
+      },
+      "gold_rank_bm25_ds": {
+        "7f365d820565efdc168e39938b16e965ea0e70a394eaac7e926078ec3b562ceb": 9
+      }
+    },
+    {
+      "qid": "expertwritten-0018",
+      "n_gold": 1,
+      "question": "I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8c2e56296ddb7b441238ff06cfa9b38204aca9e27371386689b1fa4643cdfbff": 11
+      },
+      "gold_rank_bm25_ds": {
+        "8c2e56296ddb7b441238ff06cfa9b38204aca9e27371386689b1fa4643cdfbff": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0019",
+      "n_gold": 1,
+      "question": "I need to add funds to my Wix Payments account in order to issue a refund. Can you guide me on how to do this?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c8a54de5b540e9832be6e6468b5e498d532df9ea6af16ae83fcdcd15647e4c73": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c8a54de5b540e9832be6e6468b5e498d532df9ea6af16ae83fcdcd15647e4c73": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0020",
+      "n_gold": 1,
+      "question": "I need to change my domain name to something that doesnt include \"DBT\" for legal reasons.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd": 65
+      },
+      "gold_rank_bm25_ds": {
+        "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd": null
+      }
+    },
+    {
+      "qid": "expertwritten-0021",
+      "n_gold": 2,
+      "question": "How long will it take for my products to show up in a Wix Google Ads campaign?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0a229edfd466b96f849627494fb95e837c7c603cb7fdc5faeadef815a4d24804": 1,
+        "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8": 5
+      },
+      "gold_rank_bm25_ds": {
+        "0a229edfd466b96f849627494fb95e837c7c603cb7fdc5faeadef815a4d24804": 1,
+        "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8": 12
+      }
+    },
+    {
+      "qid": "expertwritten-0022",
+      "n_gold": 1,
+      "question": "I need to know how to change the order of my products.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809": 3
+      },
+      "gold_rank_bm25_ds": {
+        "b254fcee6b0ae875da5b74071a0d306ab6eabd8ec17634d257638716fb529809": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0023",
+      "n_gold": 1,
+      "question": "I need to know if more information is required for Wix payment verification status for my individual account.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 2
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0024",
+      "n_gold": 1,
+      "question": "I need to know if more information is required for Wix payment verification status for my business account.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 1
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0025",
+      "n_gold": 1,
+      "question": "I need to renew my Premium Business plan after missing the renewal notice. I couldnt find the subscription under my account, but I want to proceed with purchasing a new Premium plan for my site.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098": 91
+      },
+      "gold_rank_bm25_ds": {
+        "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098": null
+      }
+    },
+    {
+      "qid": "expertwritten-0026",
+      "n_gold": 1,
+      "question": "How can I restore some deleted products?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "f353775648c196649a0cf3bf26ddea340192587efe7c0813b798325f1c412d9f": 4
+      },
+      "gold_rank_bm25_ds": {
+        "f353775648c196649a0cf3bf26ddea340192587efe7c0813b798325f1c412d9f": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0027",
+      "n_gold": 2,
+      "question": "Hoe can I restore the selection of projects for my Wix collection?",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "13ae20110f373b7614a4594a0b47cd190eaecba13c74138551ee24f682b43f08": 40,
+        "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f": 38
+      },
+      "gold_rank_bm25_ds": {
+        "13ae20110f373b7614a4594a0b47cd190eaecba13c74138551ee24f682b43f08": 2,
+        "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0028",
+      "n_gold": 3,
+      "question": "How can I set up an automation for a clients birthday to send an email offering a free class?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6": 12,
+        "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1": null,
+        "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8": 30
+      },
+      "gold_rank_bm25_ds": {
+        "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6": 6,
+        "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1": 67,
+        "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8": 24
+      }
+    },
+    {
+      "qid": "expertwritten-0029",
+      "n_gold": 1,
+      "question": "I need to switch my business type from sole prop to LLC in order to use an EIN.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489": 2
+      },
+      "gold_rank_bm25_ds": {
+        "11e6ff65a8bb2f65b29f9d2726561da8f5de81543fe3000fe40668f383c88489": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0030",
+      "n_gold": 1,
+      "question": "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae": 5
+      },
+      "gold_rank_bm25_ds": {
+        "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0031",
+      "n_gold": 1,
+      "question": "I need to track the status of chargeback #1124381935-1.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da": 3
+      },
+      "gold_rank_bm25_ds": {
+        "a4bf9c1cccd5e7ae04d0fc890eaff145b933ab55a52c6cead06a9cd4caa8b6da": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0032",
+      "n_gold": 1,
+      "question": "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 12
+      },
+      "gold_rank_bm25_ds": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0033",
+      "n_gold": 1,
+      "question": "I received a manual payment from the pay button and I am unable to see the payment history.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9": 1
+      },
+      "gold_rank_bm25_ds": {
+        "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0034",
+      "n_gold": 1,
+      "question": "How can I add a personalized name to my automated emails? I was advised to use dynamic values for this.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "2b832f8ff9989b6dede601a3c6452990cb582aed046dabac16fbc38d73e65ffd": 6
+      },
+      "gold_rank_bm25_ds": {
+        "2b832f8ff9989b6dede601a3c6452990cb582aed046dabac16fbc38d73e65ffd": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0035",
+      "n_gold": 1,
+      "question": "How can I add delivery information to my product page?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8": 1
+      },
+      "gold_rank_bm25_ds": {
+        "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0036",
+      "n_gold": 1,
+      "question": "I want to change the currency for my course.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "61ffa2b0a7c68212db74fe792ac05131ccc9a4b25309047f15b1d5f6f4bca55e": 1
+      },
+      "gold_rank_bm25_ds": {
+        "61ffa2b0a7c68212db74fe792ac05131ccc9a4b25309047f15b1d5f6f4bca55e": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0037",
+      "n_gold": 1,
+      "question": "I want to change the header background to black when scrolling in Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "26300cd857c9f66141d42e808c89f5d48534efcfb0c3392eae63a5245df92e8e": 1
+      },
+      "gold_rank_bm25_ds": {
+        "26300cd857c9f66141d42e808c89f5d48534efcfb0c3392eae63a5245df92e8e": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0038",
+      "n_gold": 1,
+      "question": "I want to create a custom sign-up form that links to the members area on my site.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "1609e162350e7c1bb21e17a9e6a3b5e78a34d4dd9ff087188115313cb2d53d86": 4
+      },
+      "gold_rank_bm25_ds": {
+        "1609e162350e7c1bb21e17a9e6a3b5e78a34d4dd9ff087188115313cb2d53d86": 11
+      }
+    },
+    {
+      "qid": "expertwritten-0039",
+      "n_gold": 2,
+      "question": "I want to customize a booking form.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "76ae63aeb65260f8f2735b59718c74b58d2d364a65690e561675eb247b9eae7f": 1,
+        "869c8a200a23aa567dbb783a8461a4f0857ee2ffeb38b296560268911e83b2cc": 2
+      },
+      "gold_rank_bm25_ds": {
+        "76ae63aeb65260f8f2735b59718c74b58d2d364a65690e561675eb247b9eae7f": 1,
+        "869c8a200a23aa567dbb783a8461a4f0857ee2ffeb38b296560268911e83b2cc": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0040",
+      "n_gold": 1,
+      "question": "I want to delete other payment methods and keep Square as my only payment processor.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "7ccd1a9278fc1868865563acc0217c1d235e1ce76037eafcde2c68cef64a8134": null
+      },
+      "gold_rank_bm25_ds": {
+        "7ccd1a9278fc1868865563acc0217c1d235e1ce76037eafcde2c68cef64a8134": null
+      }
+    },
+    {
+      "qid": "expertwritten-0041",
+      "n_gold": 1,
+      "question": "I want to enable customers to personalize shirts on my website by adding their name. I need guidance on adding a custom text field to the product page for this purpose.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0b6d939e9e0d8599e895cad834a336ccec3f5e4c149645def2ea4d4d6091b356": 1
+      },
+      "gold_rank_bm25_ds": {
+        "0b6d939e9e0d8599e895cad834a336ccec3f5e4c149645def2ea4d4d6091b356": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0042",
+      "n_gold": 1,
+      "question": "I want to know how to add a subscribe form to my site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3": 3
+      },
+      "gold_rank_bm25_ds": {
+        "19cddc977e2dd448d6403b8fe556b2b49d482a160120d7ee807c908cd57016f3": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0043",
+      "n_gold": 1,
+      "question": "I want to know how to add or mark a certain item as low in stock in my Wix shoe store.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c71c2c71e9442d4007e45716aa6e8f4826f19a00e850c8b742bd10aa6090a1e5": 3
+      },
+      "gold_rank_bm25_ds": {
+        "c71c2c71e9442d4007e45716aa6e8f4826f19a00e850c8b742bd10aa6090a1e5": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0044",
+      "n_gold": 1,
+      "question": "I want to know how to do tests with orders in Wix Stores.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744": 1
+      },
+      "gold_rank_bm25_ds": {
+        "674a8ee961c87e71e35bc7f786673c780ab0b522230ff5806aed8dac13989744": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0045",
+      "n_gold": 1,
+      "question": "I want to know more about the \"Right Click Protect App\" to prevent visitors from copying my website content.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "9127986712d7e0b33baf120a91ba5ea476a3b62e99269a561dd5e530db3df2b0": 3
+      },
+      "gold_rank_bm25_ds": {
+        "9127986712d7e0b33baf120a91ba5ea476a3b62e99269a561dd5e530db3df2b0": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0046",
+      "n_gold": 1,
+      "question": "I want to know where to find Marketing Integrations in my sites dashboard to connect tools like Google Tag Manager and Google Analytics.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "3a7ba684b5e7faa2655c89d099e584de6ee63108a373400a59695da8167db572": 1
+      },
+      "gold_rank_bm25_ds": {
+        "3a7ba684b5e7faa2655c89d099e584de6ee63108a373400a59695da8167db572": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0047",
+      "n_gold": 1,
+      "question": "I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04": 3
+      },
+      "gold_rank_bm25_ds": {
+        "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0048",
+      "n_gold": 2,
+      "question": "I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a": 76,
+        "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8": null
+      },
+      "gold_rank_bm25_ds": {
+        "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a": 59,
+        "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8": null
+      }
+    },
+    {
+      "qid": "expertwritten-0049",
+      "n_gold": 1,
+      "question": "I want to take the home page of my copy site and make it the home page on my current site.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 8
+      }
+    },
+    {
+      "qid": "expertwritten-0050",
+      "n_gold": 2,
+      "question": "I want to transfer my domain to another host.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "caa8c4985acb151b210db3cf155fab9318119c9bf80eaef6ad5c1cd971e675ae": 16,
+        "5097c7944bbd290a11bf9dbf7624d475139d109ed0b33bc0449f53e8583be1f3": 2
+      },
+      "gold_rank_bm25_ds": {
+        "caa8c4985acb151b210db3cf155fab9318119c9bf80eaef6ad5c1cd971e675ae": 7,
+        "5097c7944bbd290a11bf9dbf7624d475139d109ed0b33bc0449f53e8583be1f3": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0051",
+      "n_gold": 1,
+      "question": "I want to unfreeze the header on my Wix site.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "83dafaa7fb8598367f32ef2d9fb39c1aa49650ca2f64f1509f7823fc117b664a": 4
+      },
+      "gold_rank_bm25_ds": {
+        "83dafaa7fb8598367f32ef2d9fb39c1aa49650ca2f64f1509f7823fc117b664a": 11
+      }
+    },
+    {
+      "qid": "expertwritten-0052",
+      "n_gold": 1,
+      "question": "I want to update the picture that appears when I share my website link with someone using my editor.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 1
+      },
+      "gold_rank_bm25_ds": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0053",
+      "n_gold": 1,
+      "question": "I would like to change my billing cycle from 2 years to monthly payments.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0": 14
+      },
+      "gold_rank_bm25_ds": {
+        "c5d82d4a0741f072da98db371148bfb349e37561fd94b32c1326dd77d44a4ca0": 9
+      }
+    },
+    {
+      "qid": "expertwritten-0054",
+      "n_gold": 1,
+      "question": "I would like to download the reports of my website visits from December 15 to January 15.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "44ac80104f2840a040407f38c3c6ed70d6b93277419d8a5b16d34d60ed86423b": 18
+      },
+      "gold_rank_bm25_ds": {
+        "44ac80104f2840a040407f38c3c6ed70d6b93277419d8a5b16d34d60ed86423b": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0055",
+      "n_gold": 1,
+      "question": "I would like to know how many options Wix offers per product.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15": 1
+      },
+      "gold_rank_bm25_ds": {
+        "979c6547854102876ed45799be73f2318ec3d52c2705586f883e9d5f9b204a15": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0056",
+      "n_gold": 1,
+      "question": "I would like to know how many sites I can have.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe": 3
+      },
+      "gold_rank_bm25_ds": {
+        "78dc0abf7cd09064c04990aea88a340dffa118def85ee43bf18ec4eb315d47fe": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0057",
+      "n_gold": 1,
+      "question": "I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336": 6
+      },
+      "gold_rank_bm25_ds": {
+        "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0058",
+      "n_gold": 2,
+      "question": "I'd like to see what items my customers added to their cart, and how items were sold",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "3c497f685ef01dea8fc0e5b2e4f848ed5306b1ebe2c6b291477269a4266d6d98": 3,
+        "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970": 1
+      },
+      "gold_rank_bm25_ds": {
+        "3c497f685ef01dea8fc0e5b2e4f848ed5306b1ebe2c6b291477269a4266d6d98": 2,
+        "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0059",
+      "n_gold": 1,
+      "question": "I would like to know the cost of 1 business starter Google Workspace email.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4": 2
+      },
+      "gold_rank_bm25_ds": {
+        "bb528ecfbf28534c702f7e30e97e1709741bb421299f376de6cb2bc8d8226fc4": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0060",
+      "n_gold": 1,
+      "question": "I would like to unpublish my site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08": 1
+      },
+      "gold_rank_bm25_ds": {
+        "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0061",
+      "n_gold": 3,
+      "question": "I would like to view my invoices.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f": 24,
+        "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9": 12,
+        "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf": 1
+      },
+      "gold_rank_bm25_ds": {
+        "8001def9f1cf8810f2685ae0f68ee4b4bca089212d77a99e0a129a1feb80370f": 17,
+        "4c851bd1efd1009bb75a387d406fb7914e906fda9016127529184916bd23aaf9": 11,
+        "040613a5d53923efc2955eb8cfaf4573d7543dd0236bf90be63e40613359e4cf": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0062",
+      "n_gold": 2,
+      "question": "I'm attempting to redesign the product page of my Wix Store. I need guidance on customizing the layout, image display & button text.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91": 1,
+        "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551": 2
+      },
+      "gold_rank_bm25_ds": {
+        "e4b87cd9f38d652e0a018619be5ab7f6065f07e1bd2556d629fb34e693feff91": 1,
+        "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0063",
+      "n_gold": 1,
+      "question": "How can I customize my wishlist page?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "13b7554664bd39da1825c1d396cefbb0afd2d9989c1a15659dd158b0a46b916c": 1
+      },
+      "gold_rank_bm25_ds": {
+        "13b7554664bd39da1825c1d396cefbb0afd2d9989c1a15659dd158b0a46b916c": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0064",
+      "n_gold": 1,
+      "question": "I'm interested in customizing the layout of my products in a grid gallery",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551": 1
+      },
+      "gold_rank_bm25_ds": {
+        "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0065",
+      "n_gold": 1,
+      "question": "I'm a sole trader in the UK. What account type is best for me?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 2
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0066",
+      "n_gold": 2,
+      "question": "Im encountering an error with Wix Payments regarding region or currency.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78": null,
+        "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9": 5
+      },
+      "gold_rank_bm25_ds": {
+        "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78": null,
+        "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9": null
+      }
+    },
+    {
+      "qid": "expertwritten-0067",
+      "n_gold": 2,
+      "question": "Im encountering an issue with my payment settings on my unpublished website. The error message says that payouts are on hold.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 2,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 3
+      },
+      "gold_rank_bm25_ds": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 42,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 79
+      }
+    },
+    {
+      "qid": "expertwritten-0068",
+      "n_gold": 2,
+      "question": "Im experiencing an issue with my website automation. Despite receiving form submissions, the trigger for my automation is not working. The automation is set to trigger immediately after the form submission.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed": 1,
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 2
+      },
+      "gold_rank_bm25_ds": {
+        "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed": 1,
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0069",
+      "n_gold": 1,
+      "question": "Im experiencing trouble with the website editor. Theres a stray logo on the published version that doesnt show up in the editor, making it impossible to correct.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e": 26
+      },
+      "gold_rank_bm25_ds": {
+        "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e": 99
+      }
+    },
+    {
+      "qid": "expertwritten-0070",
+      "n_gold": 1,
+      "question": "Im having trouble applying a 50% off coupon in Wix Stores. Its not applying the discount, and I need assistance with this issue.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "dbe0a26325502a70afa42a8484e6e062fc31132896f4319cb0fc34f834551ee0": 18
+      },
+      "gold_rank_bm25_ds": {
+        "dbe0a26325502a70afa42a8484e6e062fc31132896f4319cb0fc34f834551ee0": 15
+      }
+    },
+    {
+      "qid": "expertwritten-0071",
+      "n_gold": 2,
+      "question": "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9": null,
+        "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8": 11
+      },
+      "gold_rank_bm25_ds": {
+        "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9": null,
+        "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0072",
+      "n_gold": 1,
+      "question": "Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be": 2
+      },
+      "gold_rank_bm25_ds": {
+        "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0073",
+      "n_gold": 2,
+      "question": "Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951": 4,
+        "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8": 2
+      },
+      "gold_rank_bm25_ds": {
+        "261156aa199b397241f9cee31209331949be17ff75a2a42e53c561f2fd676951": 5,
+        "79455d545b2391bcf2def8c7df43ee5d3ae9aab18a36e789313c94e1f8765be8": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0074",
+      "n_gold": 1,
+      "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04": 3
+      },
+      "gold_rank_bm25_ds": {
+        "8cb92704d3a87aa92be4860f006c3f7a959143b5f8cf4f962940508288b0dc04": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0075",
+      "n_gold": 1,
+      "question": "Im having trouble resizing the gallery widget in the desktop editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "be7dc55f18f09992ba827908f0e022346f4e05c76aabd81090798aa28714ff0d": 1
+      },
+      "gold_rank_bm25_ds": {
+        "be7dc55f18f09992ba827908f0e022346f4e05c76aabd81090798aa28714ff0d": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0076",
+      "n_gold": 1,
+      "question": "Im having trouble updating the terms & conditions checkbox at checkout in Wix Stores. I confirmed that I have a \"Products\" section in my sites dashboard.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "2dc662f80a2af9aa209981a6aba1962f140573cba262184f4240b67a1d26772a": 4
+      },
+      "gold_rank_bm25_ds": {
+        "2dc662f80a2af9aa209981a6aba1962f140573cba262184f4240b67a1d26772a": 8
+      }
+    },
+    {
+      "qid": "expertwritten-0077",
+      "n_gold": 1,
+      "question": "Im having trouble with a popup that says \"You cant order this plan at the moment\" on my Wix site. When I cancel the popup, I can see the plan with a \"buy\" button. I would like instructions on how to enable guest checkout for my pricing plans.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab": 2
+      },
+      "gold_rank_bm25_ds": {
+        "8309620f90a06cbd6b28930591ae59e9f479687ecac060543c69b26214815aab": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0078",
+      "n_gold": 1,
+      "question": "Im having trouble with my site not being indexed by Google. Ive checked that my site is published and not password protected, but its still not being indexed.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617": 29
+      },
+      "gold_rank_bm25_ds": {
+        "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617": 45
+      }
+    },
+    {
+      "qid": "expertwritten-0079",
+      "n_gold": 1,
+      "question": "Im having trouble with the verification process for my Wix Payments account. Specifically, my documents arent being accepted.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0080",
+      "n_gold": 1,
+      "question": "What are the collection limits in Wix Store?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "80f713366c2599da0c718797a8174799885289c8c050fccccb21442a90f0c03a": null
+      },
+      "gold_rank_bm25_ds": {
+        "80f713366c2599da0c718797a8174799885289c8c050fccccb21442a90f0c03a": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0081",
+      "n_gold": 2,
+      "question": "How do the payment processing fees for credit card, PayPal, and Apple Pay work in Canada?",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "db8689fb79cbb114d40d38ef89019ee4ee0498e18d25fcd9d53fc2fa42a27f80": 1,
+        "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af": 9
+      },
+      "gold_rank_bm25_ds": {
+        "db8689fb79cbb114d40d38ef89019ee4ee0498e18d25fcd9d53fc2fa42a27f80": 1,
+        "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0082",
+      "n_gold": 2,
+      "question": "What is the pricing for email marketing on Wix?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "1403e3db0171995eea2a0db5b92dd93976f60c48784dbe752b45b337a386adf5": null,
+        "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8": 14
+      },
+      "gold_rank_bm25_ds": {
+        "1403e3db0171995eea2a0db5b92dd93976f60c48784dbe752b45b337a386adf5": null,
+        "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0083",
+      "n_gold": 1,
+      "question": "Im inquiring about the duration for Wix payment verification for my account.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 3
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0084",
+      "n_gold": 1,
+      "question": "Im inquiring about the refund policy for canceling my Premium Light account.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8": 1
+      },
+      "gold_rank_bm25_ds": {
+        "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0085",
+      "n_gold": 1,
+      "question": "Im interested in finding a Wix Partner to help redesign and update my existing website.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c260289b0947792bce0e1eac376a70ecf0d3482c1cde01fa22d8f44e6f7c0ee0": 7
+      },
+      "gold_rank_bm25_ds": {
+        "c260289b0947792bce0e1eac376a70ecf0d3482c1cde01fa22d8f44e6f7c0ee0": 14
+      }
+    },
+    {
+      "qid": "expertwritten-0086",
+      "n_gold": 1,
+      "question": "Im looking to create an automation for a standard Wix form.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c767f27f3884550a922260527f188d9b32ded399a5f36d4f0b060253348764ed": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0087",
+      "n_gold": 2,
+      "question": "I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc": 1,
+        "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c": null
+      },
+      "gold_rank_bm25_ds": {
+        "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc": 2,
+        "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c": null
+      }
+    },
+    {
+      "qid": "expertwritten-0088",
+      "n_gold": 2,
+      "question": "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc": 1,
+        "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c": null
+      },
+      "gold_rank_bm25_ds": {
+        "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc": 1,
+        "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c": null
+      }
+    },
+    {
+      "qid": "expertwritten-0089",
+      "n_gold": 2,
+      "question": "Im looking to set up an option for free shipping when the customer buys more.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866": 1,
+        "571ab41fb9e80c99d0f10cfceae8b71ed3d426c5b13c9745655925b4161e8fd4": 9
+      },
+      "gold_rank_bm25_ds": {
+        "6ac11c077e31c980c3de33be613fa8af2af6f78ed5da96ede5644a7195a1e866": 5,
+        "571ab41fb9e80c99d0f10cfceae8b71ed3d426c5b13c9745655925b4161e8fd4": 15
+      }
+    },
+    {
+      "qid": "expertwritten-0090",
+      "n_gold": 2,
+      "question": "Im not seeing a payment reflected in my Chase account from a payout through Wix. The payout status is fine, and it has been 4 days since it was sent.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 1,
+        "62b26d2236aba83295c706d5285e063a5fa09be6fc2d892d642540a04b1c4d85": 5
+      },
+      "gold_rank_bm25_ds": {
+        "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018": 1,
+        "62b26d2236aba83295c706d5285e063a5fa09be6fc2d892d642540a04b1c4d85": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0091",
+      "n_gold": 1,
+      "question": "Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 1
+      },
+      "gold_rank_bm25_ds": {
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0092",
+      "n_gold": 1,
+      "question": "Im trying to add a hamburger menu to my desktop site in the Wix Editor, but its not listed.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "21d0c4a48a5cb926c651d84555c943756b3c980010fff778098ebd5758e8dd10": 6
+      },
+      "gold_rank_bm25_ds": {
+        "21d0c4a48a5cb926c651d84555c943756b3c980010fff778098ebd5758e8dd10": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0093",
+      "n_gold": 1,
+      "question": "Im trying to connect my domain to the correct website on Wix. The domain is already added to my Wix account but for some reason, its attached to another website.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7f54f872dcefc45fec8d7bcaabce47769bccfd8f4efa5ffe8e8232fe11aa24c0": 2
+      },
+      "gold_rank_bm25_ds": {
+        "7f54f872dcefc45fec8d7bcaabce47769bccfd8f4efa5ffe8e8232fe11aa24c0": 13
+      }
+    },
+    {
+      "qid": "expertwritten-0094",
+      "n_gold": 2,
+      "question": "Im trying to set up events with my Meta Pixel for Wix Bookings. I need guidance on how to track events related to service views and bookings.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "7d8d492c5a4e6bf7d47764f9674e840b6fc652c98689d1791c3442f306478613": 9,
+        "68cbfcb0aff2ca1fdf344999c66e4d87d40a216564a892512ff8018cf2bfe253": 1
+      },
+      "gold_rank_bm25_ds": {
+        "7d8d492c5a4e6bf7d47764f9674e840b6fc652c98689d1791c3442f306478613": 10,
+        "68cbfcb0aff2ca1fdf344999c66e4d87d40a216564a892512ff8018cf2bfe253": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0095",
+      "n_gold": 1,
+      "question": "Im unable to access the Google Maps element in the footer of my Wix site. Im having trouble removing it, and I dont know where the overlapping items feature is located.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e": 2
+      },
+      "gold_rank_bm25_ds": {
+        "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0096",
+      "n_gold": 1,
+      "question": "I'd like to know how to customize the cart page on the mobile version of my site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa": 1
+      },
+      "gold_rank_bm25_ds": {
+        "fbe2efc44cd56402c42a2b443b654fc9332e94cc2bb5bcf5b206971ea1fe32aa": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0097",
+      "n_gold": 2,
+      "question": "Im using Wix Payments and Im trying to figure out where my payments are going.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b": 2,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 4
+      },
+      "gold_rank_bm25_ds": {
+        "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b": 2,
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 10
+      }
+    },
+    {
+      "qid": "expertwritten-0098",
+      "n_gold": 1,
+      "question": "My automated emails triggered by form submissions are not sending.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 4
+      },
+      "gold_rank_bm25_ds": {
+        "91eeefd48d7dcfda197a6162b7259e942579b5e6a53f50def1b09fecaad9ee1d": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0099",
+      "n_gold": 2,
+      "question": "My banking information for payouts hasnt been updated for a couple of weeks. I need help with identifying if theres an issue with the verification process for my individual account or if the details were not updated correctly.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 1,
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 4
+      },
+      "gold_rank_bm25_ds": {
+        "04997ca3b0a1736557e6895e2eecc51ccd581a1982afa647b5ebf835e68d4deb": 1,
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0100",
+      "n_gold": 1,
+      "question": "My business email in GMAIL suite is suspended and I dont know why or how to reactivate it. It says \"suspended by reseller.\"",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "fa04af5bc8c305f900f1f6bcea2fe66b5a4e6b1a84450b1f6a980084d3d4addc": 1
+      },
+      "gold_rank_bm25_ds": {
+        "fa04af5bc8c305f900f1f6bcea2fe66b5a4e6b1a84450b1f6a980084d3d4addc": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0101",
+      "n_gold": 1,
+      "question": "My customers are unable to complete orders with the message \"Sorry, we are not accepting orders.\" I am using cash on delivery as the payment method and do not have a premium plan. If I want to receive manual payments, do I have to buy a plan?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa": 42
+      },
+      "gold_rank_bm25_ds": {
+        "51aca93604e8d423b3a87c0126335c5864f343205d7441aa23171523bb26c7aa": 16
+      }
+    },
+    {
+      "qid": "expertwritten-0102",
+      "n_gold": 2,
+      "question": "My emails sent through Wix Email Marketing are being marked as spam or not received by clients, leading to delivery issues.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a591b77f0a070d2ba56e5ec94f24cfbbe9890bb5260b49a533de802033741aa5": 2,
+        "917dc0f5c250da8787fde5f21c192cd6906aa239bd4d2c499277c2606a93c974": 4
+      },
+      "gold_rank_bm25_ds": {
+        "a591b77f0a070d2ba56e5ec94f24cfbbe9890bb5260b49a533de802033741aa5": 3,
+        "917dc0f5c250da8787fde5f21c192cd6906aa239bd4d2c499277c2606a93c974": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0103",
+      "n_gold": 3,
+      "question": "My old website pages are still showing on Google despite updating the SEO. I have already tried removing the old URLs and submitting the updated sitemap to Google, but the issue persists.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 3,
+        "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171": 5,
+        "24953d9f24a1cd711d55a2a3729dd74257e6de98ea882b8a9ae49e2d2720d1fa": 7
+      },
+      "gold_rank_bm25_ds": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 4,
+        "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171": 1,
+        "24953d9f24a1cd711d55a2a3729dd74257e6de98ea882b8a9ae49e2d2720d1fa": 13
+      }
+    },
+    {
+      "qid": "expertwritten-0104",
+      "n_gold": 1,
+      "question": "My Premium plan auto-renewed, and Im seeking a refund. The renewal occurred within the last 14 days, so I may be eligible for a refund.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8": 1
+      },
+      "gold_rank_bm25_ds": {
+        "5641574289f2768293891471cfcc69b935623ef2723abd28fcb9dddf430ce5e8": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0105",
+      "n_gold": 1,
+      "question": "My site is unable to provide a secure connection.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782": 1
+      },
+      "gold_rank_bm25_ds": {
+        "8a5d43f98c713e756106a2550c8ead9e4a16c91d2b55f9a240f82bb75fd12782": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0106",
+      "n_gold": 1,
+      "question": "My website does not appear in search engine results. I need help with indexing and optimizing my site's SEO to ensure it gets listed.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 2
+      },
+      "gold_rank_bm25_ds": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0107",
+      "n_gold": 1,
+      "question": "My website stopped working, and I received a DNS_PROBE_FINISHED_NXDOMAIN error. I havent made any changes to the domain, and its connected to Wix. I also encountered an error with ID 7809 and the opcode QUERY.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417": 12
+      },
+      "gold_rank_bm25_ds": {
+        "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417": 11
+      }
+    },
+    {
+      "qid": "expertwritten-0108",
+      "n_gold": 1,
+      "question": "My Wix Payments account verification documents have been denied, specifically the company details.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0109",
+      "n_gold": 1,
+      "question": "Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "d44da9f63404b7f277086f617efa87e65efc5cb8fd237e6d9470ffdcd38c9e46": 10
+      },
+      "gold_rank_bm25_ds": {
+        "d44da9f63404b7f277086f617efa87e65efc5cb8fd237e6d9470ffdcd38c9e46": 33
+      }
+    },
+    {
+      "qid": "expertwritten-0110",
+      "n_gold": 1,
+      "question": "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80": 1
+      },
+      "gold_rank_bm25_ds": {
+        "d43e89aeb2f79d5105520f40f84f47ad11f15dcf092e5fe3376bc368dd152b80": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0111",
+      "n_gold": 1,
+      "question": "The user is inquiring about connecting Google Analytics 4 with their Wix site.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "e63fe24104428cb2bb94d1087fbb7a9c7136f0c028f7a441bbfeb33357069d25": 1
+      },
+      "gold_rank_bm25_ds": {
+        "e63fe24104428cb2bb94d1087fbb7a9c7136f0c028f7a441bbfeb33357069d25": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0112",
+      "n_gold": 2,
+      "question": "The user is inquiring about how the billing works with Google Ads.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 2,
+        "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855": 1
+      },
+      "gold_rank_bm25_ds": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 1,
+        "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0113",
+      "n_gold": 1,
+      "question": "I would like to know how to sell products on my site",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51": 3
+      },
+      "gold_rank_bm25_ds": {
+        "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0114",
+      "n_gold": 1,
+      "question": "User is inquiring about adding more menu titles to show in the header on their website.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "df9f74cf9a89d202a31987b14b341e2568b71e795d65c737c3cc7c8b1f19061a": 5
+      },
+      "gold_rank_bm25_ds": {
+        "df9f74cf9a89d202a31987b14b341e2568b71e795d65c737c3cc7c8b1f19061a": 10
+      }
+    },
+    {
+      "qid": "expertwritten-0115",
+      "n_gold": 1,
+      "question": "User is inquiring about setting up the website to require an account for placing orders.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8355a228e57d0a766b3bdfd591d86a12b060f7e7f7d4fd19c468cb8f1c336721": 14
+      },
+      "gold_rank_bm25_ds": {
+        "8355a228e57d0a766b3bdfd591d86a12b060f7e7f7d4fd19c468cb8f1c336721": 30
+      }
+    },
+    {
+      "qid": "expertwritten-0116",
+      "n_gold": 1,
+      "question": "User is requesting assistance with adjusting the menu layout on the mobile site.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "82e09fe1f4ab70ddd74290b51b6f3182ea71e460664d48ba6d550961e312bfd8": 11
+      },
+      "gold_rank_bm25_ds": {
+        "82e09fe1f4ab70ddd74290b51b6f3182ea71e460664d48ba6d550961e312bfd8": 9
+      }
+    },
+    {
+      "qid": "expertwritten-0117",
+      "n_gold": 1,
+      "question": "I am experiencing issues with fonts not displaying correctly on the mobile version of my website. The fonts I am using are default fonts provided by Wix.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "6d5d61b21e2981893d50b1c101694cddc3c88c93e4f2b14b02143c0f19038687": 1
+      },
+      "gold_rank_bm25_ds": {
+        "6d5d61b21e2981893d50b1c101694cddc3c88c93e4f2b14b02143c0f19038687": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0118",
+      "n_gold": 1,
+      "question": "Can I get information about the 2-step methods verification on Wix?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "50d02c7ce566adb08742f7cc810bfceab55f9a7c43fcd7fe73f932c2cd8c88b1": 1
+      },
+      "gold_rank_bm25_ds": {
+        "50d02c7ce566adb08742f7cc810bfceab55f9a7c43fcd7fe73f932c2cd8c88b1": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0119",
+      "n_gold": 2,
+      "question": "I need help adding new bank details to Wix Payments.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51": 15,
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 5
+      },
+      "gold_rank_bm25_ds": {
+        "3b3edb8700d3099ded98be8cb0c41785b964f5fc4c21db11cd1c6f96250b8f51": 5,
+        "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3": 12
+      }
+    },
+    {
+      "qid": "expertwritten-0120",
+      "n_gold": 2,
+      "question": "I would like to know how to change my payment provider for my Wix site after funds have been sent for an order.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926": null,
+        "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4": null
+      },
+      "gold_rank_bm25_ds": {
+        "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926": null,
+        "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4": null
+      }
+    },
+    {
+      "qid": "expertwritten-0121",
+      "n_gold": 1,
+      "question": "I am not satisfied with the product and would like to request a refund for my Google Ads campaign.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855": 1
+      },
+      "gold_rank_bm25_ds": {
+        "01e329b27ef95b8d6da00ab4ef5edde1b08837190925fefaaa23a1cbbc5bf855": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0122",
+      "n_gold": 1,
+      "question": "I am trying to cancel my Premium subscription within the 14-day period, but I cant find the cancel feature.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be": 2
+      },
+      "gold_rank_bm25_ds": {
+        "ac52db95f0cfec00e71b43d37c7428fb694f9bc262cd7f2770fe661de581c8be": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0123",
+      "n_gold": 1,
+      "question": "I need help enabling customers to purchase multiple quantities of the same product at a discounted rate. For example, \"Buy 3 hats, get 20% off\".",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36": 1
+      },
+      "gold_rank_bm25_ds": {
+        "fff4ccf96f0bf0a2c3b82d0734f384299bd9a621212087f9268941acd38f8d36": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0124",
+      "n_gold": 2,
+      "question": "I need to know how to reinstall the blog app to improve the loading issue on Wix.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2": null,
+        "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3": 13
+      },
+      "gold_rank_bm25_ds": {
+        "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2": null,
+        "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0125",
+      "n_gold": 2,
+      "question": "I need help with our Google Ads campaign. I cant see our paid ad in the campaign list and Im wondering if it will appear after its been reviewed. Also, I want to know if the payment for our campaign will be automatically deducted from our credit card or if we need to top up the credit.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 4,
+        "1d9d696fc7b02666984ce70a49e3b106ce8bf6f4fefe351d2cd4d1ec98253aac": 1
+      },
+      "gold_rank_bm25_ds": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 1,
+        "1d9d696fc7b02666984ce70a49e3b106ce8bf6f4fefe351d2cd4d1ec98253aac": 6
+      }
+    },
+    {
+      "qid": "expertwritten-0126",
+      "n_gold": 1,
+      "question": "How can I rename web links?",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "e5d4d43fc8badaf4ce4f7f3a548fbda56f60f10e1dcc73c0a408d154c3a3608d": null
+      },
+      "gold_rank_bm25_ds": {
+        "e5d4d43fc8badaf4ce4f7f3a548fbda56f60f10e1dcc73c0a408d154c3a3608d": 27
+      }
+    },
+    {
+      "qid": "expertwritten-0127",
+      "n_gold": 1,
+      "question": "I tried updating the picture that shows up when sharing my website link, but it didnt work.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a64cacf41053234604e05d45255bae13d63974acbfe808ee003ee480107d14d8": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a64cacf41053234604e05d45255bae13d63974acbfe808ee003ee480107d14d8": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0128",
+      "n_gold": 1,
+      "question": "I want to know how to go back to the history of my Wix site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "cca1a826035f2460c3bcd3e68d4b52927f10be5f289de310f592625890e6f520": 1
+      },
+      "gold_rank_bm25_ds": {
+        "cca1a826035f2460c3bcd3e68d4b52927f10be5f289de310f592625890e6f520": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0129",
+      "n_gold": 1,
+      "question": "I need to know how to clear my browser cache.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "67b2ea3d053a9791a200c8dbdded565fa8ccccb50d375cca1c745ecefba17e88": 1
+      },
+      "gold_rank_bm25_ds": {
+        "67b2ea3d053a9791a200c8dbdded565fa8ccccb50d375cca1c745ecefba17e88": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0130",
+      "n_gold": 1,
+      "question": "Im having an issue with changing the name of a menu item on my site using the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26": 1
+      },
+      "gold_rank_bm25_ds": {
+        "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0131",
+      "n_gold": 1,
+      "question": "I need to know how to transfer the edited page from the copy version of my site to the original version.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": null
+      }
+    },
+    {
+      "qid": "expertwritten-0132",
+      "n_gold": 1,
+      "question": "Im having trouble removing a lightbox I added for subscriptions in the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7be79d27b2ef237124f1629a4f23d8b41c90ebf31dc773ca90e86aadb95fa09f": 3
+      },
+      "gold_rank_bm25_ds": {
+        "7be79d27b2ef237124f1629a4f23d8b41c90ebf31dc773ca90e86aadb95fa09f": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0133",
+      "n_gold": 2,
+      "question": "I accidentally erased something in the Wix Editor and I need to add it back on.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 5,
+        "ef059ae18c89167addcdbf182f654898434af7b6ca75577fdc7e006c65568be1": 18
+      },
+      "gold_rank_bm25_ds": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 1,
+        "ef059ae18c89167addcdbf182f654898434af7b6ca75577fdc7e006c65568be1": 24
+      }
+    },
+    {
+      "qid": "expertwritten-0134",
+      "n_gold": 1,
+      "question": "Im trying to connect my business Instagram account to my Wix site.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "73962a6c69a291d8a5d108b0a2116dd29341275b37c155084612574eb649c8d7": 7
+      },
+      "gold_rank_bm25_ds": {
+        "73962a6c69a291d8a5d108b0a2116dd29341275b37c155084612574eb649c8d7": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0135",
+      "n_gold": 1,
+      "question": "I want to update the Wix Editor to the new Wix Studio Editor.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514": null
+      },
+      "gold_rank_bm25_ds": {
+        "59d93fe87c11976a1762f5f0b66281fa3abaa794311b4797740eb2fc17a04514": null
+      }
+    },
+    {
+      "qid": "expertwritten-0136",
+      "n_gold": 3,
+      "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58": null,
+        "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738": 4,
+        "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4": 25
+      },
+      "gold_rank_bm25_ds": {
+        "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58": null,
+        "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738": 38,
+        "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4": null
+      }
+    },
+    {
+      "qid": "expertwritten-0137",
+      "n_gold": 1,
+      "question": "I want to make a duplicate version in the dashboard of my site for testing and trying new things.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2": 2
+      },
+      "gold_rank_bm25_ds": {
+        "860274d1352a93de212e60fd6460b0bf658a82e9945ab967bc4069eec5f831e2": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0138",
+      "n_gold": 1,
+      "question": "I need to block access to my website from countries other than the UK. Can you provide information on how to achieve this?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0f62233f56e2ec9872da8bf74fda8cf9af0dad4b186d40e3cd8284495d2027a3": 6
+      },
+      "gold_rank_bm25_ds": {
+        "0f62233f56e2ec9872da8bf74fda8cf9af0dad4b186d40e3cd8284495d2027a3": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0139",
+      "n_gold": 1,
+      "question": "I need help setting up an email for website messages to go to instead of mine.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "63feacd4199e7305e277fb785d3ee7a86252a753036d619d4a940b4cc36d5f82": 4
+      },
+      "gold_rank_bm25_ds": {
+        "63feacd4199e7305e277fb785d3ee7a86252a753036d619d4a940b4cc36d5f82": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0140",
+      "n_gold": 1,
+      "question": "I need help with switching my websites template to a new design.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c8ecc53ea0624b4a821db3a01ce700772ef6415db04a456ed9f06bd55e1d1fe6": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c8ecc53ea0624b4a821db3a01ce700772ef6415db04a456ed9f06bd55e1d1fe6": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0141",
+      "n_gold": 1,
+      "question": "I need help putting an anchor on a page using the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7702378a3ae3fe2d928d1610769855c7f506efa705b43039177cfcd85e93766a": 5
+      },
+      "gold_rank_bm25_ds": {
+        "7702378a3ae3fe2d928d1610769855c7f506efa705b43039177cfcd85e93766a": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0142",
+      "n_gold": 1,
+      "question": "I accidentally deleted a photo from the Wix Editor and lost all my work. Im still in the editor and dont know how to undo the deletion.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 3
+      },
+      "gold_rank_bm25_ds": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0143",
+      "n_gold": 1,
+      "question": "I created a website using the Wix Editor, but it’s not responsive.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7": 69
+      },
+      "gold_rank_bm25_ds": {
+        "10d6ad17a475d203890657d1d3bde15f4e5534bc4b0c1f87ca79bd29f73fd2a7": 70
+      }
+    },
+    {
+      "qid": "expertwritten-0144",
+      "n_gold": 1,
+      "question": "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0145",
+      "n_gold": 1,
+      "question": "Im having trouble connecting my Instagram business account to my Wix site. The instructions are saying to clear cookies if there are issues.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "8f75535d9e4da125f409c551a9606beda8b8475d6c1351f783dd13914103962f": 3
+      },
+      "gold_rank_bm25_ds": {
+        "8f75535d9e4da125f409c551a9606beda8b8475d6c1351f783dd13914103962f": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0146",
+      "n_gold": 1,
+      "question": "I'm experiencing slow performance and unresponsive pages in the Wix Editor. How do I open my browser in incognito mode to troubleshoot this issue?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "b1294bb659f5a89d919117c0b9b00387752d0e8cbfdc681113616775aae5ef9b": 3
+      },
+      "gold_rank_bm25_ds": {
+        "b1294bb659f5a89d919117c0b9b00387752d0e8cbfdc681113616775aae5ef9b": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0147",
+      "n_gold": 1,
+      "question": "Im experiencing a 404 error when trying to access my store page. It occurs on multiple platforms and with other users.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "77c054b29c894610643f474b8ddf92ab5d587006d3e23d13d38da92df7944d8e": 1
+      },
+      "gold_rank_bm25_ds": {
+        "77c054b29c894610643f474b8ddf92ab5d587006d3e23d13d38da92df7944d8e": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0148",
+      "n_gold": 1,
+      "question": "I want to know how to transfer the edited page from the copy version to my original site without overwriting the original page.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09": 41
+      }
+    },
+    {
+      "qid": "expertwritten-0149",
+      "n_gold": 1,
+      "question": "Im experiencing an issue with my image on the website. When I try to resize it, the image gets cut off and then multiplies.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "82536ac2af6aa83c87762d382aa1e3d223101ddaca264de4e98e7d229b15e398": 63
+      },
+      "gold_rank_bm25_ds": {
+        "82536ac2af6aa83c87762d382aa1e3d223101ddaca264de4e98e7d229b15e398": null
+      }
+    },
+    {
+      "qid": "expertwritten-0150",
+      "n_gold": 2,
+      "question": "Im encountering an Error 403 \"We Looked Everywhere For This Page\" while trying to modify my website.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a3c3c5e722dc8315970e6716f6437f346b313e57b347f50df990006cea519384": 1,
+        "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06": 9
+      },
+      "gold_rank_bm25_ds": {
+        "a3c3c5e722dc8315970e6716f6437f346b313e57b347f50df990006cea519384": 1,
+        "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06": 22
+      }
+    },
+    {
+      "qid": "expertwritten-0151",
+      "n_gold": 1,
+      "question": "Im having trouble adding a page to the horizontal menu on my website.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "76f467a6f07dedfe956e5c2587bdfbc6d1e75e955efafb23605310cb93b2a658": 4
+      },
+      "gold_rank_bm25_ds": {
+        "76f467a6f07dedfe956e5c2587bdfbc6d1e75e955efafb23605310cb93b2a658": 12
+      }
+    },
+    {
+      "qid": "expertwritten-0152",
+      "n_gold": 1,
+      "question": "I want to change the preview picture that shows when using my URL.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 3
+      },
+      "gold_rank_bm25_ds": {
+        "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456": 14
+      }
+    },
+    {
+      "qid": "expertwritten-0153",
+      "n_gold": 1,
+      "question": "I want to use pre-set Wix website designs.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8": 36
+      },
+      "gold_rank_bm25_ds": {
+        "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8": 32
+      }
+    },
+    {
+      "qid": "expertwritten-0154",
+      "n_gold": 1,
+      "question": "Im having trouble adjusting the page height in the Wix Editor for a page without a footer. The section will not moving as expected.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb": 3
+      },
+      "gold_rank_bm25_ds": {
+        "869eb0229f712d95946eba23a8eb9aa28569a8c0122194b342135ced4d59c1fb": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0155",
+      "n_gold": 2,
+      "question": "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "dd1291f6b0918036ef572c2420931b0f24a2936fcdad9b187567cac915b00b33": null,
+        "c1e76a9137405f2f62ea51a52f42bbf9fea7cb9b16938168117fd534a5ebb314": 1
+      },
+      "gold_rank_bm25_ds": {
+        "dd1291f6b0918036ef572c2420931b0f24a2936fcdad9b187567cac915b00b33": null,
+        "c1e76a9137405f2f62ea51a52f42bbf9fea7cb9b16938168117fd534a5ebb314": 17
+      }
+    },
+    {
+      "qid": "expertwritten-0156",
+      "n_gold": 1,
+      "question": "My website displays correctly on PC and smartphone, but not on a tablet. The words on the page are off the screen.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "fc00aa38975e2ccdb0406699909a3fd7a4b50bbdba6bcdad41c83e28db994ab4": 8
+      },
+      "gold_rank_bm25_ds": {
+        "fc00aa38975e2ccdb0406699909a3fd7a4b50bbdba6bcdad41c83e28db994ab4": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0157",
+      "n_gold": 1,
+      "question": "I am struggling with adjusting section heights in the Wix Editor. I need assistance with this issue.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "f9cf92b16b6d02aa90ad11d717bbd3f75ff35b0fd1b9f8043f751413ff06a7ef": 37
+      },
+      "gold_rank_bm25_ds": {
+        "f9cf92b16b6d02aa90ad11d717bbd3f75ff35b0fd1b9f8043f751413ff06a7ef": 26
+      }
+    },
+    {
+      "qid": "expertwritten-0158",
+      "n_gold": 2,
+      "question": "How can I use the Toolbar and Layers Panel in the Wix Editor to adjust the positioning of my images?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5": 10,
+        "75dba4f7b4602675735dcc63a86d7fc11c1b3005f66adfc2b4b346e7bf35dc7f": 1
+      },
+      "gold_rank_bm25_ds": {
+        "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5": 3,
+        "75dba4f7b4602675735dcc63a86d7fc11c1b3005f66adfc2b4b346e7bf35dc7f": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0159",
+      "n_gold": 1,
+      "question": "I want to undo the latest change in my site design.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 11
+      },
+      "gold_rank_bm25_ds": {
+        "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0160",
+      "n_gold": 1,
+      "question": "I want to unpublish my site on Wix using the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08": 1
+      },
+      "gold_rank_bm25_ds": {
+        "0cb65c6c64d2b1d3c54f04b08cd7c801334d1984fc5f07e6e1396b12fb9e1a08": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0161",
+      "n_gold": 1,
+      "question": "Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072": 1
+      },
+      "gold_rank_bm25_ds": {
+        "61aecb220fb63759dba4322f38aee10901bd2b2e1634d2602a0a6077b18da072": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0162",
+      "n_gold": 1,
+      "question": "I need help adding a button with a link in the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "68ab3d953de53475aa5aac38c7e91c4c3db4364376bab1b1909747ffe2ddbeb1": 30
+      },
+      "gold_rank_bm25_ds": {
+        "68ab3d953de53475aa5aac38c7e91c4c3db4364376bab1b1909747ffe2ddbeb1": 21
+      }
+    },
+    {
+      "qid": "expertwritten-0163",
+      "n_gold": 1,
+      "question": "Im using the Wix website editor and Im experiencing free space on the edges of my site on larger screens. I need to understand why this is happening and how to correct it.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "153d5a847abdb50f5a761f9051a4dd86544d59b3df8535dd1b0181fdad85b3ce": 4
+      },
+      "gold_rank_bm25_ds": {
+        "153d5a847abdb50f5a761f9051a4dd86544d59b3df8535dd1b0181fdad85b3ce": 9
+      }
+    },
+    {
+      "qid": "expertwritten-0164",
+      "n_gold": 1,
+      "question": "I would like to change the text size.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "708a5fa702a563c41598a4d2b446735e9e382ecec5b1e8a9b63a23c20fca6b47": 1
+      },
+      "gold_rank_bm25_ds": {
+        "708a5fa702a563c41598a4d2b446735e9e382ecec5b1e8a9b63a23c20fca6b47": 15
+      }
+    },
+    {
+      "qid": "expertwritten-0165",
+      "n_gold": 1,
+      "question": "I am inquiring about the steps to publish my website in the real world.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274": 2
+      },
+      "gold_rank_bm25_ds": {
+        "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0166",
+      "n_gold": 1,
+      "question": "How can I edit a published website?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "31b175af682a7a0437661ebdca352fb3a8bb648ca4b2c165ea92f9b6dc26b71f": 8
+      },
+      "gold_rank_bm25_ds": {
+        "31b175af682a7a0437661ebdca352fb3a8bb648ca4b2c165ea92f9b6dc26b71f": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0167",
+      "n_gold": 1,
+      "question": "Im experiencing unwanted gaps at the bottom of my page when I publish it on the desktop version using the Wix Editor.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06": 98
+      },
+      "gold_rank_bm25_ds": {
+        "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06": 50
+      }
+    },
+    {
+      "qid": "expertwritten-0168",
+      "n_gold": 2,
+      "question": "I need info on third-party POS solutions that would work for businesses in the UK.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400": 4,
+        "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8": 5
+      },
+      "gold_rank_bm25_ds": {
+        "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400": 1,
+        "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0169",
+      "n_gold": 2,
+      "question": "I would like to know how to set up all available POS solutions in the UK",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400": 3,
+        "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8": 5
+      },
+      "gold_rank_bm25_ds": {
+        "64c2cd062c241c4f313d58c772508e30fe3b4d4a66a210a9f32661c22ad0b400": 1,
+        "e21d28bf471b3d8bff54d979e90a89561cc441d8e64f700edb9a90083b7fa4a8": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0170",
+      "n_gold": 1,
+      "question": "I am unable to open the Wix Editor on Google Chrome, even in incognito mode. This issue persists across different devices.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "2c1cfbdffd686c067c718ba09df4f1be69152ef1944991c80ef7eee8502cc946": 15
+      },
+      "gold_rank_bm25_ds": {
+        "2c1cfbdffd686c067c718ba09df4f1be69152ef1944991c80ef7eee8502cc946": 14
+      }
+    },
+    {
+      "qid": "expertwritten-0171",
+      "n_gold": 2,
+      "question": "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but the \"Connect site to Google Chrome Console\" in the SEO Setup Checklist is still showing as incomplete.  Any ideas on what to do?\n\n\n",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c104d7065faf024029b59ab7eebe751d7c7b4a7a4b613d377a90ee7bf266a12d": 4,
+        "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45": 1
+      },
+      "gold_rank_bm25_ds": {
+        "c104d7065faf024029b59ab7eebe751d7c7b4a7a4b613d377a90ee7bf266a12d": 3,
+        "37cb430372ab6f7343a726511cd84bb5657e8e536267aeaa653735240c20dd45": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0172",
+      "n_gold": 1,
+      "question": "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn’t showing up in Google searches, even for specific queries, and I’ve checked that it’s indexed and can be crawled. Any ideas on what to do?\n",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 1
+      },
+      "gold_rank_bm25_ds": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0173",
+      "n_gold": 1,
+      "question": "How can I get a printed receipt for Wix Mobile POS.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "bd86afd5b4d032ce688e73d1d115f85b9ab1c811e5f87b02ae6b2ddb8174a2db": 1
+      },
+      "gold_rank_bm25_ds": {
+        "bd86afd5b4d032ce688e73d1d115f85b9ab1c811e5f87b02ae6b2ddb8174a2db": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0174",
+      "n_gold": 1,
+      "question": "I need to update the inventory for over 100 product selections with 3 different options each.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "69d173b727fb562910b949feaa4c69f6d0281dd20c0bdbecbe7414b74915f2c5": 3
+      },
+      "gold_rank_bm25_ds": {
+        "69d173b727fb562910b949feaa4c69f6d0281dd20c0bdbecbe7414b74915f2c5": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0175",
+      "n_gold": 1,
+      "question": "I want to completely remove the login bar and anything associated with it from my site.",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "21b52231b7ae64ad316d4558d1972af4e12c9986a8ba096e466f9e033e31eb9a": 6
+      },
+      "gold_rank_bm25_ds": {
+        "21b52231b7ae64ad316d4558d1972af4e12c9986a8ba096e466f9e033e31eb9a": 14
+      }
+    },
+    {
+      "qid": "expertwritten-0176",
+      "n_gold": 2,
+      "question": "How can I set up a flat rate shipping fee in Wix Stores.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "72b0e7a5966ce8cf8a16163fecc8ee33133e4cc5e72b04d3e108f004c6e622c3": 5,
+        "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8": 1
+      },
+      "gold_rank_bm25_ds": {
+        "72b0e7a5966ce8cf8a16163fecc8ee33133e4cc5e72b04d3e108f004c6e622c3": 4,
+        "b4717557702f3383d3d4d7bf071c2ab5558b34fc62860d2879f9d48f86ec2de8": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0177",
+      "n_gold": 3,
+      "question": "Im experiencing issues with the mobile view of my site. Elements are misplaced and some are overlapping.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90": 4,
+        "8eb9087663e148864e022b06c70b4c81bda356bdf88cc2ba28dcf874ceff1d2c": 31,
+        "386e74ab93c52d0695c73f765d338c795de37dffd976c98b932bcd6a89fc3248": 2
+      },
+      "gold_rank_bm25_ds": {
+        "89bd8fb2548fafd8d6efe52f176c2b81df7e40aa83b04cc87efc31ffe44ecc90": 24,
+        "8eb9087663e148864e022b06c70b4c81bda356bdf88cc2ba28dcf874ceff1d2c": 25,
+        "386e74ab93c52d0695c73f765d338c795de37dffd976c98b932bcd6a89fc3248": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0178",
+      "n_gold": 1,
+      "question": "I need to connect the elements on my dynamic item page to the correct fields in my CMS collection. Im looking for guidance on how to do this in Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "79dc16843d8a0dfd5b12f8e260801c1f27e02c813cff37b75e04f023b01cee8c": 9
+      },
+      "gold_rank_bm25_ds": {
+        "79dc16843d8a0dfd5b12f8e260801c1f27e02c813cff37b75e04f023b01cee8c": 6
+      }
+    },
+    {
+      "qid": "expertwritten-0179",
+      "n_gold": 1,
+      "question": "I need to know how to prevent an item in my CMS collection from being published to my website before its completed while using the Wix Editor.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "32b870b67f3290a2bc22e736b2e2e84c3e5837be7ee447d88bd4efb73d4e8b00": 1
+      },
+      "gold_rank_bm25_ds": {
+        "32b870b67f3290a2bc22e736b2e2e84c3e5837be7ee447d88bd4efb73d4e8b00": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0180",
+      "n_gold": 1,
+      "question": "Im having trouble getting my dynamic list page to show items alphabetically on the published site, even though I have set up the sort conditions in the dataset settings.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "3e67c7354f82374d09126f1c6dbbd0cc6faf8b4f4ffda2f9dd8dd941a94900ce": 1
+      },
+      "gold_rank_bm25_ds": {
+        "3e67c7354f82374d09126f1c6dbbd0cc6faf8b4f4ffda2f9dd8dd941a94900ce": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0181",
+      "n_gold": 1,
+      "question": "Im having trouble with my URL not indexing on Google. The URL inspection says the URL is available to Google and can be indexed, but its still not indexing.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 4
+      },
+      "gold_rank_bm25_ds": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0182",
+      "n_gold": 1,
+      "question": "How users can check my calendar on the website?",
+      "dense_orig": true,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "bdcb95cf95836b146655fa214e21f1efbed7d11994679cba47d3b93230107c37": null
+      },
+      "gold_rank_bm25_ds": {
+        "bdcb95cf95836b146655fa214e21f1efbed7d11994679cba47d3b93230107c37": 13
+      }
+    },
+    {
+      "qid": "expertwritten-0183",
+      "n_gold": 1,
+      "question": "I want to know how to set up a table and connect it to my collection in Wix Studio.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013": 4
+      },
+      "gold_rank_bm25_ds": {
+        "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013": 7
+      }
+    },
+    {
+      "qid": "expertwritten-0184",
+      "n_gold": 1,
+      "question": "I want to add and format text in a Rich Text field in the CMS.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "80fcb5fecede003f96127d01abb7581d7064e1794c279cb679d2df6fa20085e6": 2
+      },
+      "gold_rank_bm25_ds": {
+        "80fcb5fecede003f96127d01abb7581d7064e1794c279cb679d2df6fa20085e6": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0185",
+      "n_gold": 2,
+      "question": "Im looking for the autoplay toggle for a video.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "0818abadd5ad83b3f396db90f9b5720cda7b873449c63b9e0518e668992f8545": 3,
+        "b4b30ce184e3ca7b78c04b615831ebaee8d5a029b95c2ea42fb30bdb2262e697": 37
+      },
+      "gold_rank_bm25_ds": {
+        "0818abadd5ad83b3f396db90f9b5720cda7b873449c63b9e0518e668992f8545": 1,
+        "b4b30ce184e3ca7b78c04b615831ebaee8d5a029b95c2ea42fb30bdb2262e697": null
+      }
+    },
+    {
+      "qid": "expertwritten-0186",
+      "n_gold": 2,
+      "question": "I want to create a new domain name and website with Wix.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc": null,
+        "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b": 33
+      },
+      "gold_rank_bm25_ds": {
+        "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc": 100,
+        "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b": 32
+      }
+    },
+    {
+      "qid": "expertwritten-0187",
+      "n_gold": 1,
+      "question": "I want to customize the email template for my thank you emails in automations.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a": 1
+      },
+      "gold_rank_bm25_ds": {
+        "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0188",
+      "n_gold": 1,
+      "question": "Im experiencing an issue with a strangely large space between the footer and the bottom of the page that cannot be fixed.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37": 2
+      },
+      "gold_rank_bm25_ds": {
+        "21c80886fc0ad5a0111af4ff34c8ceb490538aaad0023beefe9febe5a623ca37": 4
+      }
+    },
+    {
+      "qid": "expertwritten-0189",
+      "n_gold": 1,
+      "question": "Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5": 6
+      },
+      "gold_rank_bm25_ds": {
+        "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5": 10
+      }
+    },
+    {
+      "qid": "expertwritten-0190",
+      "n_gold": 1,
+      "question": "Im having trouble updating a PDF on my website using the dashboard CMS. After replacing the PDF in the collection, it doesnt update on the website. I need guidance on enabling sandbox collections and syncing them with live collections to resolve this issue.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "bf96e8499d7d40177f154c45cd2a0d6b030ce05011680f948720cac228907870": 2
+      },
+      "gold_rank_bm25_ds": {
+        "bf96e8499d7d40177f154c45cd2a0d6b030ce05011680f948720cac228907870": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0191",
+      "n_gold": 1,
+      "question": "How does the pricing for Google Ads work?",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 4
+      },
+      "gold_rank_bm25_ds": {
+        "7e10270b7ecd05d2573050a9ca7541e71edcb7b2b82220e5079404417d10d7dd": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0192",
+      "n_gold": 1,
+      "question": "I want to retry a subscription payment using the same card.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597": 1
+      },
+      "gold_rank_bm25_ds": {
+        "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0193",
+      "n_gold": 1,
+      "question": "My website isnt showing up on Google. I checked if its indexed and nothing showed up. I need help with allowing search engines to index my site and submitting my sitemap to Google.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 3
+      },
+      "gold_rank_bm25_ds": {
+        "568140964e5e7c1628d295e9991367ed4d3c2090a79105d435231030b620a506": 2
+      }
+    },
+    {
+      "qid": "expertwritten-0194",
+      "n_gold": 1,
+      "question": "Im having trouble verifying my business Wix Account to receive payments. The error message says my company couldnt be verified based on the Company number I provided. Its asking me to re-enter the Company number and upload a matching company document.",
+      "dense_orig": true,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 1
+      },
+      "gold_rank_bm25_ds": {
+        "49d9e88fadbf11fa4e685c847590078ff9394c2fe7566094f504f53ca4aca465": 1
+      }
+    },
+    {
+      "qid": "expertwritten-0195",
+      "n_gold": 2,
+      "question": "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6": 2,
+        "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd": 1
+      },
+      "gold_rank_bm25_ds": {
+        "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6": 5,
+        "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd": 3
+      }
+    },
+    {
+      "qid": "expertwritten-0196",
+      "n_gold": 1,
+      "question": "Im having trouble resizing the image and adding text to a new section I added to my site on Wix editor.",
+      "dense_orig": false,
+      "bm25_orig": true,
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "cb6b0342764eae6b79f220a5c257bd78c798cf2d3bb048b30f513593a44cd99c": 1
+      },
+      "gold_rank_bm25_ds": {
+        "cb6b0342764eae6b79f220a5c257bd78c798cf2d3bb048b30f513593a44cd99c": 5
+      }
+    },
+    {
+      "qid": "expertwritten-0197",
+      "n_gold": 1,
+      "question": "Im having a glitch on my site where the text on one of my menu items wont update.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": false,
+      "gold_rank_bm25_sub": {
+        "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26": 83
+      },
+      "gold_rank_bm25_ds": {
+        "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26": null
+      }
+    },
+    {
+      "qid": "expertwritten-0198",
+      "n_gold": 1,
+      "question": "I want to start a new website design from scratch using the Wix Editor.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_ds": true,
+      "rrf_asym_sub": false,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8": 19
+      },
+      "gold_rank_bm25_ds": {
+        "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8": 14
+      }
+    },
+    {
+      "qid": "expertwritten-0199",
+      "n_gold": 1,
+      "question": "Im trying to remove a menu from the header of my Wix site.",
+      "dense_orig": false,
+      "bm25_orig": false,
+      "bm25_ds": false,
+      "bm25_sub": true,
+      "rrf_asym_ds": false,
+      "rrf_asym_sub": true,
+      "rrf_sub_w15": true,
+      "gold_rank_bm25_sub": {
+        "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa": 8
+      },
+      "gold_rank_bm25_ds": {
+        "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa": 85
+      }
+    }
+  ],
+  "sample": [
+    {
+      "qid": "expertwritten-0187",
+      "question": "I want to customize the email template for my thank you emails in automations.",
+      "terms": [
+        "Automations: Customizing Thank You Email Templates",
+        "triggered emails",
+        "email marketing",
+        "Wix Automations",
+        "editing email templates",
+        "email design",
+        "autoresponder",
+        "follow-up emails",
+        "email content",
+        "personalizing emails"
+      ],
+      "gold": [
+        [
+          "90eae85f4fbd197949ba2e9df3bf31e05d40e77ffa0aa9022e4b1b0e44e5739a",
+          "The New Automation Builder: Customizing Automated Emails"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "The New Automation Builder: Customizing Automated Emails",
+        "Wix Automations: Customizing Automated Emails",
+        "Wix Hotels by HotelRunner: Customizing Your Email Templates",
+        "Wix Bookings: Managing Your Outbound Client Emails",
+        "Wix Forms: Creating Automated Responses for Form Submissions",
+        "Wix Automations: An Overview",
+        "Wix Studio: Managing Your Automations",
+        "Wix Automations: Managing Your Automations",
+        "The New Automation Builder: Managing Your Automations",
+        "Wix Automations: Creating a New Automation"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0132",
+      "question": "Im having trouble removing a lightbox I added for subscriptions in the Wix Editor.",
+      "terms": [
+        "Wix Editor: Deleting a Lightbox",
+        "Deleting",
+        "Lightboxes",
+        "Pop-up",
+        "Overlay",
+        "Pricing Plans",
+        "Wix Pricing Plans",
+        "Hiding",
+        "Elements",
+        "Layers"
+      ],
+      "gold": [
+        [
+          "7be79d27b2ef237124f1629a4f23d8b41c90ebf31dc773ca90e86aadb95fa09f",
+          "Wix Editor: Managing Your Lightboxes"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Studio Editor: Using Lightboxes",
+        "Wix Editor: Adding and Setting up a Lightbox",
+        "Wix Editor: Managing Your Lightboxes",
+        "Editor X: Using Lightboxes",
+        "Wix Editor: Lightbox Ideas and Inspiration",
+        "Wix Editor: Showing and Customizing Lightboxes on Your Mobile Site",
+        "Wix Editor Request: Adding a Mobile Pop-up With a Get Subscribers Form",
+        "ADI: Adding and Setting Up a Lightbox",
+        "Wix Editor: Customizing Your Lightbox",
+        "Wix Editor: Creating a Full Screen Pop-Up Menu"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0032",
+      "question": "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.",
+      "terms": [
+        "Wix SEO: Setting Up Social Share",
+        "social share",
+        "Open Graph",
+        "Facebook share image",
+        "updating social share",
+        "social share settings",
+        "social preview",
+        "link preview",
+        "Instagram link preview",
+        "social share image"
+      ],
+      "gold": [
+        [
+          "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456",
+          "Wix Editor: Changing Your Og:Image"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Customizing the Social Share Settings for Your Site's Pages",
+        "Wix Forum: Sharing Forum Posts on Social Media",
+        "Wix Blog: Sharing a Blog Post on Social Media",
+        "Social Media Marketing: Creating and Publishing Your Social Posts",
+        "Wix Bookings: Promoting Your Services",
+        "Wix Blog: Sharing a Blog Category on Social Media",
+        "Wix Bookings: Creating and Managing Shareable Links",
+        "Wix Stores: Sharing Products on Social Media",
+        "Social Media Marketing: Best Practices for Writing Social Posts",
+        "Wix Editor: About Social Sharing"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": false,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0072",
+      "question": "Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?",
+      "terms": [
+        "Wix Hotels: Adding a Physical Address",
+        "property address",
+        "hotel address",
+        "location details",
+        "room types",
+        "editing rooms",
+        "managing rooms",
+        "accommodation address",
+        "business address",
+        "contact information",
+        "updating address"
+      ],
+      "gold": [
+        [
+          "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be",
+          "Renting Multiple Properties in Different Locations"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Wix Hotels by HotelRunner: Adding and Setting up Your Hotel",
+        "Renting Multiple Properties in Different Locations",
+        "Wix Hotels by HotelRunner: Managing Your Reservation Settings",
+        "Adding and Managing Room Types in Wix Hotels",
+        "Adding and Setting Up Wix Hotels",
+        "Wix Hotels by HotelRunner: Connecting Airbnb iCal to Your Site",
+        "Wix Hotels by HotelRunner: Connecting Expedia to Your Site",
+        "Wix Hotels by HotelRunner: Adding Room Types",
+        "Wix Hotels by HotelRunner: Connecting Pitchup.com to Your Site",
+        "Wix Hotels by HotelRunner: Connecting Agoda to Your Site"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0189",
+      "question": "Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.",
+      "terms": [
+        "Wix Editor: Hiding and Showing Elements",
+        "Layers panel",
+        "Collapsible Text box",
+        "deleting",
+        "hiding",
+        "element layers",
+        "Show/Hide",
+        "right-click menu",
+        "Arrange",
+        "toolbar"
+      ],
+      "gold": [
+        [
+          "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5",
+          "Wix Editor: Using the Layers Panel"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Studio Editor: Working With Layers",
+        "Editor X: Using the Layers Panel",
+        "Wix Editor: Hidden Elements in Your Mobile Editor",
+        "Wix Editor: Viewing and Selecting Overlapping Elements",
+        "Editor X: Working With Layers on Your Page",
+        "Wix Editor: Using the Layers Panel",
+        "Wix Editor: Using the Editor Menus",
+        "Wix Editor: Troubleshooting an Unresponsive Mobile Menu",
+        "Wix Editor: Using the Editor Tools",
+        "Wix Editor: Troubleshooting Buttons"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0043",
+      "question": "I want to know how to add or mark a certain item as low in stock in my Wix shoe store.",
+      "terms": [
+        "Wix Stores",
+        "inventory management",
+        "Managing Inventory",
+        "tracking inventory",
+        "stock levels",
+        "out of stock",
+        "inventory alerts",
+        "low stock notifications",
+        "product inventory",
+        "quantity",
+        "variants",
+        "inventory status",
+        "updating inventory",
+        "product availability"
+      ],
+      "gold": [
+        [
+          "c71c2c71e9442d4007e45716aa6e8f4826f19a00e850c8b742bd10aa6090a1e5",
+          "Wix Stores: Managing Inventory Using the Wix App"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Wix Stores: Setting How You Manage Inventory for a Product",
+        "Wix Restaurants: Tracking Your Inventory with Square POS",
+        "Wix Stores: Managing Inventory Using the Wix App",
+        "Wix Stores: Updating Inventory",
+        "Wix Retail POS: Managing Out-of-Stock Inventory",
+        "Wix Stores: Allowing Customers to Pre-Order Products",
+        "Wix Stores: Adding and Customizing Product Options",
+        "Wix Stores POS: Managing Inventory for Mobile POS Sales",
+        "Wix Retail POS: About Purchase Orders",
+        "Wix Stores: Receiving Inventory Ordered with a Purchase Order"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0111",
+      "question": "The user is inquiring about connecting Google Analytics 4 with their Wix site.",
+      "terms": [
+        "GA4",
+        "Tracking ID",
+        "Measurement ID",
+        "Analytics integration",
+        "Marketing Integrations",
+        "tracking code",
+        "gtag",
+        "conversion tracking",
+        "ecommerce tracking",
+        "reports",
+        "traffic"
+      ],
+      "gold": [
+        [
+          "e63fe24104428cb2bb94d1087fbb7a9c7136f0c028f7a441bbfeb33357069d25",
+          "Upgrading Universal Analytics to Google Analytics 4 (GA4)"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Upgrading Universal Analytics to Google Analytics 4 (GA4)",
+        "Setting Up Google Ads Remarketing & Conversion Tracking on Your Wix Site",
+        "Tracking Events on Your Wix Site with a Google Analytics Property",
+        "Tracking Google Ads Conversions Using Wix Custom Code",
+        "Troubleshooting Google Analytics",
+        "Checklist for Migrating from Universal Analytics to Google Analytics 4",
+        "Setting Up Google Tag Manager with Wix",
+        "Setting Up Business Events with Google Tag Manager",
+        "About Marketing Integrations",
+        "Event Tracking by Service"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": false
+    },
+    {
+      "qid": "expertwritten-0030",
+      "question": "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.",
+      "terms": [
+        "Wix Mobile App",
+        "Quick Actions",
+        "Hiding",
+        "Showing",
+        "Mobile Editor",
+        "Toggle",
+        "Visibility",
+        "Buttons",
+        "Action Buttons",
+        "Mobile Layout",
+        "Element Visibility",
+        "Hiding Elements",
+        "Mobile-Friendly"
+      ],
+      "gold": [
+        [
+          "bce5e3d829fe6eebd5fb2585b008cac096b48072d7cc5971ff31e72941fef5ae",
+          "Wix Editor: Managing Your Quick Action Bar"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Wix Editor: About the Mobile Editor",
+        "Wix Member Apps: Adding and Managing Buttons in Your App",
+        "Wix Editor: Managing Your Pages in the Mobile Editor",
+        "Wix Member Apps: Customizing Your Site on the Member Apps",
+        "Wix Editor: Managing Your Quick Action Bar",
+        "Tracking Quick Action Bar Events with Google Analytics",
+        "Wix Editor: Showing a Page on Your Mobile Site Only",
+        "Wix Editor: About the Mobile Version of Your Site",
+        "Wix Editor: Adding and Setting Up the Quick Action Bar on Your Mobile Site",
+        "Wix App: Showing or Hiding Elements on Different Mobile Operating Systems"
+      ],
+      "bm25_ds": true,
+      "bm25_sub": true,
+      "rrf_asym_sub": true
+    },
+    {
+      "qid": "expertwritten-0071",
+      "question": "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+      "terms": [
+        "Payment Providers",
+        "Accepting Payments",
+        "Payouts",
+        "Transactions",
+        "Payment History",
+        "Merchant Account",
+        "Multiple Payment Accounts",
+        "Disconnecting",
+        "Switching",
+        "PayPal Business",
+        "Payment Methods",
+        "Order Payments"
+      ],
+      "gold": [
+        [
+          "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+          "Using a Different Account with the Same Payment Provider"
+        ],
+        [
+          "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+          "Getting an Overview of Your Payments"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Connecting PayPal as a Payment Provider",
+        "Connecting MONEI as a Payment Provider",
+        "Troubleshooting Pending PayPal Payments",
+        "Connecting PayWay by Hrvatski Telekom as a Payment Provider",
+        "Wix App: Connecting a Payment Method",
+        "Accepting Payments by Credit Card",
+        "Connecting Pay TR as a Payment Provider",
+        "Connecting UAPay as a Payment Provider",
+        "Connecting PayPlus as a Payment Provider",
+        "Accepting Donation Payments"
+      ],
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_sub": false
+    },
+    {
+      "qid": "expertwritten-0120",
+      "question": "I would like to know how to change my payment provider for my Wix site after funds have been sent for an order.",
+      "terms": [
+        "Wix Payments",
+        "payment providers",
+        "Changing Payment Providers",
+        "third-party payment providers",
+        "payout",
+        "payouts",
+        "orders",
+        "Wix Stores",
+        "Accepting Payments",
+        "payment methods",
+        "connected payment provider",
+        "switching providers",
+        "refunds"
+      ],
+      "gold": [
+        [
+          "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926",
+          "Changing Your Payment Provider for Accepting Credit Card Payments"
+        ],
+        [
+          "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4",
+          "Setting up Your Payment Method in Wix Hotels"
+        ]
+      ],
+      "top10_bm25_sub": [
+        "Connecting a Payment Provider",
+        "Connecting Tranzila as a Payment Provider for Card, Google Pay and bit Payments",
+        "Connecting Oceanpayment as a Payment Provider",
+        "Payze No Longer Available to Connect as a Payment Provider",
+        "Connecting Exactly as a Payment Provider",
+        "Connecting Mollie as a Payment Provider",
+        "Connecting Pelecard as a Payment Provider",
+        "Connecting Priority Payments as a Payment Provider",
+        "Connecting FIBONATIX as a Payment Provider",
+        "Connecting payabl. as a Payment Provider"
+      ],
+      "bm25_ds": false,
+      "bm25_sub": false,
+      "rrf_asym_sub": false
+    }
+  ]
+}

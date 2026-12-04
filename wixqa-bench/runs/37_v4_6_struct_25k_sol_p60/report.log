@@ -1,0 +1,163 @@
+-> runs\37_v4_6_struct_25k_sol_p60\paired_report.md
+-> runs\37_v4_6_struct_25k_sol_p60\metrics.json
+{
+  "qc": {
+    "n": 60,
+    "err": 0,
+    "empty_answer": 0,
+    "missing_judge": 0,
+    "trunc": 0
+  },
+  "main": {
+    "n": 60,
+    "factuality": 0.8526,
+    "context_recall": 0.8863,
+    "groundedness": 0.9627,
+    "retrieval_hit": 0.8667,
+    "retrieval_recall": 0.9028,
+    "prompt_chars": 23301.0,
+    "total_tokens": 9827.45,
+    "latency_ms": 30024.3883,
+    "avg_docs": 9.7833,
+    "avg_segments": 9.7833,
+    "err": 0,
+    "missing_judge": 0,
+    "judge_samples": [
+      3
+    ],
+    "judge_model": [
+      "gpt-6.1-sol"
+    ],
+    "answer_model": [
+      "gpt-6.1-sol"
+    ]
+  },
+  "paired": {
+    "R36-v4.5": {
+      "dF": 0.0016,
+      "dF_ci90": [
+        -0.0157,
+        0.0176
+      ],
+      "dCR": -0.0192,
+      "dCR_ci90": [
+        -0.0325,
+        -0.007
+      ],
+      "win": 24,
+      "lose": 19,
+      "tie": 17,
+      "hit_main": 52,
+      "hit_base": 52,
+      "hit_both": 52,
+      "hit_main_only": 0,
+      "hit_base_only": 0,
+      "dF_verdict": "无差异（跨 0）",
+      "dCR_verdict": "失败"
+    },
+    "R35-deep_v2": {
+      "dF": 0.0217,
+      "dF_ci90": [
+        -0.0151,
+        0.0558
+      ],
+      "dCR": null,
+      "dCR_ci90": null,
+      "win": 23,
+      "lose": 21,
+      "tie": 16,
+      "hit_main": 52,
+      "hit_base": 52,
+      "hit_both": 52,
+      "hit_main_only": 0,
+      "hit_base_only": 0,
+      "dF_verdict": "无差异（跨 0）",
+      "dCR_verdict": "n/a"
+    },
+    "R32-v4.4": {
+      "dF": 0.1152,
+      "dF_ci90": [
+        0.0646,
+        0.1655
+      ],
+      "dCR": 0.0537,
+      "dCR_ci90": [
+        0.025,
+        0.0857
+      ],
+      "win": 35,
+      "lose": 14,
+      "tie": 11,
+      "hit_main": 52,
+      "hit_base": 52,
+      "hit_both": 52,
+      "hit_main_only": 0,
+      "hit_base_only": 0,
+      "dF_verdict": "通过",
+      "dCR_verdict": "通过"
+    },
+    "R30-deep": {
+      "dF": 0.1039,
+      "dF_ci90": [
+        0.0583,
+        0.1517
+      ],
+      "dCR": null,
+      "dCR_ci90": null,
+      "win": 35,
+      "lose": 14,
+      "tie": 11,
+      "hit_main": 52,
+      "hit_base": 51,
+      "hit_both": 51,
+      "hit_main_only": 1,
+      "hit_base_only": 0,
+      "dF_verdict": "通过",
+      "dCR_verdict": "n/a"
+    },
+    "R14-4": {
+      "dF": 0.1324,
+      "dF_ci90": [
+        0.0743,
+        0.1912
+      ],
+      "dCR": 0.0475,
+      "dCR_ci90": [
+        -0.0005,
+        0.099
+      ],
+      "win": 35,
+      "lose": 13,
+      "tie": 12,
+      "hit_main": 52,
+      "hit_base": 44,
+      "hit_both": 42,
+      "hit_main_only": 10,
+      "hit_base_only": 2,
+      "dF_verdict": "通过",
+      "dCR_verdict": "无差异（跨 0）"
+    },
+    "R06-R0": {
+      "dF": 0.2316,
+      "dF_ci90": [
+        0.1678,
+        0.3006
+      ],
+      "dCR": 0.0912,
+      "dCR_ci90": [
+        0.0263,
+        0.1578
+      ],
+      "win": 40,
+      "lose": 9,
+      "tie": 11,
+      "hit_main": 52,
+      "hit_base": 37,
+      "hit_both": 35,
+      "hit_main_only": 17,
+      "hit_base_only": 2,
+      "dF_verdict": "通过",
+      "dCR_verdict": "通过"
+    }
+  }
+}

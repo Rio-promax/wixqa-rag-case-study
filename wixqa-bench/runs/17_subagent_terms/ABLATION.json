@@ -1,0 +1,182 @@
+{
+  "summary": {
+    "sub_full": {
+      "all_hit": 0.735,
+      "any_hit": 0.805,
+      "n": 147
+    },
+    "sub_dedup": {
+      "all_hit": 0.735,
+      "any_hit": 0.825,
+      "n": 147
+    },
+    "sub_title_only": {
+      "all_hit": 0.655,
+      "any_hit": 0.75,
+      "n": 131
+    },
+    "sub_first3": {
+      "all_hit": 0.705,
+      "any_hit": 0.795,
+      "n": 141
+    },
+    "sub_no_brand": {
+      "all_hit": 0.715,
+      "any_hit": 0.81,
+      "n": 143
+    },
+    "ds_full": {
+      "all_hit": 0.7,
+      "any_hit": 0.79,
+      "n": 140
+    },
+    "dense": {
+      "all_hit": 0.725,
+      "any_hit": 0.825,
+      "n": 145
+    },
+    "sub_full_rrf": {
+      "all_hit": 0.825,
+      "n": 165
+    },
+    "ds_full_rrf": {
+      "all_hit": 0.8,
+      "n": 160
+    }
+  },
+  "significance": {
+    "sub_full_vs_ds_full": {
+      "delta_pp": 3.5,
+      "gain": 18,
+      "loss": 11,
+      "mcnemar_p": 0.2649,
+      "boot95": [
+        -1.5,
+        9.0
+      ],
+      "significant": false
+    },
+    "sub_full_rrf_vs_ds_full_rrf": {
+      "delta_pp": 2.5,
+      "gain": 10,
+      "loss": 5,
+      "mcnemar_p": 0.3018,
+      "boot95": [
+        -1.0,
+        6.5
+      ],
+      "significant": false
+    },
+    "sub_full_vs_dense": {
+      "delta_pp": 1.0,
+      "gain": 26,
+      "loss": 24,
+      "mcnemar_p": 0.8877,
+      "boot95": [
+        -6.0,
+        8.0
+      ],
+      "significant": false
+    }
+  },
+  "strata": {
+    "single": {
+      "n": 148,
+      "dense": 0.831,
+      "bm25_sub": 0.791,
+      "bm25_ds": 0.77,
+      "rrf_sub": 0.905,
+      "rrf_ds": 0.872
+    },
+    "multi": {
+      "n": 52,
+      "dense": 0.423,
+      "bm25_sub": 0.577,
+      "bm25_ds": 0.5,
+      "rrf_sub": 0.596,
+      "rrf_ds": 0.596
+    }
+  },
+  "title_reproduction": {
+    "exact_ge_0.95": 5,
+    "near_0.6_0.95": 21,
+    "low_lt_0.3": 97,
+    "examples": [
+      {
+        "qid": "expertwritten-0002",
+        "best_jaccard": 0.6,
+        "pair": [
+          "Upgrading Email Plan",
+          "Email Marketing: Upgrading Your Email Marketing Plan"
+        ],
+        "n_gold": 1
+      },
+      {
+        "qid": "expertwritten-0003",
+        "best_jaccard": 0.6666666666666666,
+        "pair": [
+          "Wix Bookings",
+          "Wix Bookings: About Wix Bookings"
+        ],
+        "n_gold": 2
+      },
+      {
+        "qid": "expertwritten-0008",
+        "best_jaccard": 1.0,
+        "pair": [
+          "Wix Account: Recovering Your Account",
+          "Recovering Your Wix Account"
+        ],
+        "n_gold": 2
+      },
+      {
+        "qid": "expertwritten-0015",
+        "best_jaccard": 0.625,
+        "pair": [
+          "Wix Bookings: Creating and Managing Service Categories",
+          "Wix Bookings: Managing Services and Categories"
+        ],
+        "n_gold": 2
+      },
+      {
+        "qid": "expertwritten-0017",
+        "best_jaccard": 0.6666666666666666,
+        "pair": [
+          "CMS: Deleting Collection Items",
+          "CMS: Deleting Items in a Collection"
+        ],
+        "n_gold": 1
+      },
+      {
+        "qid": "expertwritten-0019",
+        "best_jaccard": 0.7,
+        "pair": [
+          "Wix Payments: Adding Funds to Your Account",
+          "Adding Funds to Cover Refunds in Your Wix Payments Account"
+        ],
+        "n_gold": 1
+      },
+      {
+        "qid": "expertwritten-0026",
+        "best_jaccard": 0.8333333333333334,
+        "pair": [
+          "Wix Stores: Restoring Deleted Products",
+          "Wix Stores Request: Restoring Deleted Products"
+        ],
+        "n_gold": 1
+      },
+      {
+        "qid": "expertwritten-0047",
+        "best_jaccard": 0.75,
+        "pair": [
+          "Wix Payments: Refunding Payments",
+          "Wix Payments: Refunding Customers"
+        ],
+        "n_gold": 1
+      }
+    ]
+  },
+  "terms_per_q": {
+    "ds_full_rrf": 11.685
+  }
+}

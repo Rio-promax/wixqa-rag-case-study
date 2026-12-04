@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errors": [],
+  "n": 2,
+  "n_error": 0,
+  "n_empty_answer": 0,
+  "n_trunc": 0,
+  "n_missing_judge": 0,
+  "n_judge_error": 0,
+  "max_effective_chars": 21106,
+  "avg_prompt_chars": 18740.0,
+  "avg_total_tokens": 4775.5,
+  "avg_latency_ms": 12968.75
+}

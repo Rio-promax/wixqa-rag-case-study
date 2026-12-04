@@ -1,0 +1,84 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=562d2b4fb0c0
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_5_top5_25k_p60.jsonl
+[orig] qids-file 指定 60 题（跳过用 --limit/--offset）
+[1/60]       18531ms (r0/g18531)  5362tok ctx=10  914c Can I start accepting payments on my site wh
+[2/60]       36872ms (r0/g36872)  9653tok ctx=10 1123c I want to know if the Wix store function wor
+[3/60]       24930ms (r0/g24930)  6014tok ctx=10 1801c I have created pages in the Wix editor, but 
+[4/60]       23526ms (r0/g23526)  6021tok ctx=10 1738c I need assistance with creating custom hours
+[5/60]       13565ms (r0/g13565) 10259tok ctx=10 2498c I need to know how to change the order of my
+[6/60]       42915ms (r0/g42915)  5686tok ctx=10  709c Hoe can I restore the selection of projects 
+[7/60]       20599ms (r0/g20599)  4483tok ctx=3 1183c I need to switch my business type from sole 
+[8/60]       10296ms (r0/g10296) 10164tok ctx=10 1366c I need to update the og:image for my entire 
+[9/60]       26551ms (r0/g26551)  5664tok ctx=9 1711c How can I add a personalized name to my auto
+[10/60]       10007ms (r0/g10007) 10107tok ctx=10 1592c How can I add delivery information to my pro
+[11/60]        9065ms (r0/g9065)  9582tok ctx=10 1206c I want to delete other payment methods and k
+[12/60]       26532ms (r0/g26531)  5902tok ctx=10 1142c I would like to download the reports of my w
+[13/60]       18916ms (r0/g18916)  3038tok ctx=10  401c I would like to know how many options Wix of
+[14/60]       22839ms (r0/g22839)  5631tok ctx=10 1545c I'd like to see what items my customers adde
+[15/60]       17440ms (r0/g17439)  5747tok ctx=10  943c I would like to view my invoices.
+[16/60]       15978ms (r0/g15978)  8730tok ctx=10 3368c Im experiencing trouble with the website edi
+[17/60]       17506ms (r0/g17506)  5564tok ctx=10  560c Im having trouble resizing the gallery widge
+[18/60]       20936ms (r0/g20936)  5593tok ctx=10 1021c Im having trouble updating the terms & condi
+[19/60]       22002ms (r0/g22002) 10574tok ctx=10 5831c Im having trouble with the verification proc
+[20/60]       25968ms (r0/g25968)  5730tok ctx=10  759c What are the collection limits in Wix Store?
+[21/60] esc?  21006ms (r0/g21006)  5902tok ctx=10 1052c Im inquiring about the refund policy for can
+[22/60]       36084ms (r0/g36084)  6031tok ctx=10 3732c I would like to know how to customize the te
+[23/60]       21764ms (r0/g21764)  4953tok ctx=10  849c Im not seeing a payment reflected in my Chas
+[24/60]      1339905ms (r0/g1339905)     0tok ctx=10    0c Im trying to connect my domain to the correc  !! APIConnectionError: Connection error.
+[25/60]        3428ms (r0/g3428)     0tok ctx=10    0c Im trying to set up events with my Meta Pixe  !! APIConnectionError: Connection error.
+[26/60]        3710ms (r0/g3710)     0tok ctx=10    0c I'd like to know how to customize the cart p  !! APIConnectionError: Connection error.
+[27/60]        3569ms (r0/g3569)     0tok ctx=9    0c My automated emails triggered by form submis  !! APIConnectionError: Connection error.
+[28/60]        3570ms (r0/g3570)     0tok ctx=10    0c My emails sent through Wix Email Marketing a  !! APIConnectionError: Connection error.
+[29/60]        3528ms (r0/g3528)     0tok ctx=10    0c My old website pages are still showing on Go  !! APIConnectionError: Connection error.
+[30/60]        3589ms (r0/g3589)     0tok ctx=10    0c My website does not appear in search engine   !! APIConnectionError: Connection error.
+[31/60]        3613ms (r0/g3612)     0tok ctx=10    0c My website stopped working, and I received a  !! APIConnectionError: Connection error.
+[32/60]        3746ms (r0/g3746)     0tok ctx=10    0c My Wix Payments account verification documen  !! APIConnectionError: Connection error.
+[33/60]        3600ms (r0/g3599)     0tok ctx=8    0c The picture on my mobile site is dark. Its a  !! APIConnectionError: Connection error.
+[34/60]        3446ms (r0/g3446)     0tok ctx=10    0c I would like to know how to sell products on  !! APIConnectionError: Connection error.
+[35/60]        3940ms (r0/g3940)     0tok ctx=10    0c I am experiencing issues with fonts not disp  !! APIConnectionError: Connection error.
+[36/60]        3983ms (r38/g3945)     0tok ctx=10    0c I need help adding new bank details to Wix P  !! APIConnectionError: Connection error.
+[37/60]        3718ms (r0/g3718)     0tok ctx=10    0c I am trying to cancel my Premium subscriptio  !! APIConnectionError: Connection error.
+[38/60]        3779ms (r0/g3779)     0tok ctx=10    0c How can I rename web links?  !! APIConnectionError: Connection error.
+[39/60]        4562ms (r0/g4562)     0tok ctx=10    0c Im having trouble removing a lightbox I adde  !! APIConnectionError: Connection error.
+[40/60]        3865ms (r0/g3865)     0tok ctx=10    0c I accidentally erased something in the Wix E  !! APIConnectionError: Connection error.
+[41/60]        3685ms (r0/g3685)     0tok ctx=10    0c Im trying to connect my business Instagram a  !! APIConnectionError: Connection error.
+[42/60]        3952ms (r0/g3952)     0tok ctx=10    0c I need help with switching my websites templ  !! APIConnectionError: Connection error.
+[43/60]        3915ms (r0/g3915)     0tok ctx=10    0c Im experiencing a 404 error when trying to a  !! APIConnectionError: Connection error.
+[44/60]        3892ms (r0/g3892)     0tok ctx=10    0c I want to know how to transfer the edited pa  !! APIConnectionError: Connection error.
+[45/60]        3716ms (r0/g3716)     0tok ctx=10    0c Im experiencing an issue with my image on th  !! APIConnectionError: Connection error.
+[46/60]        3662ms (r0/g3662)     0tok ctx=10    0c Im encountering an Error 403 "We Looked Ever  !! APIConnectionError: Connection error.
+[47/60]        3922ms (r0/g3922)     0tok ctx=9    0c I want to use pre-set Wix website designs.  !! APIConnectionError: Connection error.
+[48/60]        3689ms (r0/g3689)     0tok ctx=10    0c I would like to change the text size.  !! APIConnectionError: Connection error.
+[49/60]       17275ms (r0/g17275)  9657tok ctx=10 2676c Im experiencing unwanted gaps at the bottom 
+[50/60]       10294ms (r0/g10294)  9752tok ctx=10 1806c I need info on third-party POS solutions tha
+[51/60]       10817ms (r0/g10817) 10162tok ctx=10 2022c I am unable to open the Wix Editor on Google
+[52/60]       29236ms (r0/g29235)  6206tok ctx=10 1611c How can I get a printed receipt for Wix Mobi
+[53/60]       11785ms (r0/g11785) 10400tok ctx=10 2150c How can I set up a flat rate shipping fee in
+[54/60]       15028ms (r0/g15028)  8253tok ctx=10 3320c Im experiencing issues with the mobile view 
+[55/60]       11518ms (r0/g11518) 10155tok ctx=9 2149c I need to connect the elements on my dynamic
+[56/60]       40966ms (r0/g40966)  9960tok ctx=10 1860c How users can check my calendar on the websi
+[57/60]       37429ms (r0/g37429)  9932tok ctx=10 1225c I want to add and format text in a Rich Text
+[58/60]       14865ms (r0/g14865)  9376tok ctx=10 2536c I want to retry a subscription payment using
+[59/60]      2558014ms (r0/g2558014) 10472tok ctx=10 2164c Im having trouble resizing the image and add
+[60/60]        8203ms (r0/g8203)  9490tok ctx=10 1219c I want to start a new website design from sc
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 4
+  judge 1/60  judge 2/60  judge 3/60  judge 4/60  judge 5/60  judge 6/60  judge 7/60  judge 8/60  judge 9/60  judge 10/60  judge 11/60  judge 12/60  judge 13/60  judge 14/60  judge 15/60  judge 16/60  judge 17/60  judge 18/60  judge 19/60  judge 20/60  judge 21/60  judge 22/60  judge 23/60  judge 24/60  judge 25/60  judge 26/60  judge 27/60  judge 28/60  judge 29/60  judge 30/60  judge 31/60  judge 32/60  judge 33/60  judge 34/60  judge 35/60  judge 36/60  judge 37/60  judge 38/60  judge 39/60  judge 40/60  judge 41/60  judge 42/60  judge 43/60  judge 44/60  judge 45/60  judge 46/60  judge 47/60  judge 48/60  judge 49/60  judge 50/60  judge 51/60  judge 52/60  judge 53/60  judge 54/60  judge 55/60  judge 56/60  judge 57/60  judge 58/60  judge 59/60  judge 60/60
+
+[summary] n=60  err=25
+  Factuality      0.500
+  ContextRecall   0.906
+  Groundedness    0.959
+  judge tokens    in=1397246 out=27392 total=1424638
+  retrieval_hit   0.867
+  retrieval_recall0.903
+  F1              0.243
+  escalated       0  would_escalate 1  truncated 0
+  avg tokens      4503
+  avg latency     78321 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\36_v4_5_top5_25k_sol_p60\v4_5_top5_25k_sol_deepv2.jsonl

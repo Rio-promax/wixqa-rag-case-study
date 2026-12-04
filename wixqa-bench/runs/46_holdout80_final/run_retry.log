@@ -1,0 +1,25 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 80 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_7_compact_struct_holdout80.jsonl
+[orig] qids-file 指定 7 题（跳过用 --limit/--offset）
+[1/7]       19655ms (r0/g19655)  9408tok ctx=10 1117c I want to enable customers to personalize sh
+[2/7]       23024ms (r0/g23024)  9520tok ctx=10 2509c I want to know how to add a subscribe form t
+[3/7]       20350ms (r0/g20350)  9513tok ctx=10 1959c I want to know how to add or mark a certain 
+[4/7]       24893ms (r0/g24893)  9105tok ctx=10 1608c I want to update the Wix Editor to the new W
+[5/7]       21809ms (r0/g21809)  9519tok ctx=10 1786c Im having trouble adding a page to the horiz
+[6/7]       45016ms (r0/g45016)  8796tok ctx=10 2727c Im using the Wix website editor and Im exper
+[7/7]       21811ms (r0/g21811)  9343tok ctx=10 1916c Hey! I finished the "Verifying Your Site wit
+
+[summary] n=7  err=0
+  retrieval_hit   1.000
+  retrieval_recall1.000
+  F1              0.366
+  escalated       0  would_escalate 0  truncated 0
+  avg tokens      9315
+  avg latency     25223 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\46_holdout80_final\holdout80_answers_retry.jsonl

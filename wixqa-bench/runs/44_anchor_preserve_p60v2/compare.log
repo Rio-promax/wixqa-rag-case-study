@@ -1,0 +1,26 @@
+# v4.7 vs seed-preserving candidate: actual context audit
+
+Read-only offline comparison of `data/cache/ctx_v4_7_compact_struct_p60v2.jsonl` and this run's `candidate.jsonl`.
+No model, retrieval, re-ranking, or gold-guided in-article selection was used.
+
+- Questions: 60; exact qid/order match with `probe60_v2`: **True**.
+- Retrieved article IDs and order: unchanged on all questions: **True**.
+- Overview strings: unchanged: **True**; inherited from v4.7 (`OVERVIEW_PENALTY=0.03`).
+- Original body text retained verbatim as each candidate body's prefix: **True**.
+- Every added segment matches a complete source sentence/segment in the same KB article: **True**.
+- Added body segments: 20 across 6 document bodies / 6 questions.
+- Body budget: maximum **19,998 / 20,000**; over-budget questions **0**.
+- Total context budget: maximum **21,473 / 22,000**; over-budget questions **0**.
+
+## Three requested evidence checks
+
+| qid | Refusal status labels in Doc 1 (7) / all contexts | Customer Care in Doc 1 | Full Read/Read & Write sentence | Assessment |
+|---|---:|---|---|---|
+| 0031 | 0/7; 0/7 | �� | �� | FAIL |
+| 0023 | �� | ���� | �� | PASS |
+| 0180 | �� | �� | ���� | PASS |
+
+0031 status labels checked: `Expires in`, `Expired`, `Final`, `Accepted`, `Disputed`, `Lost`, `Won`.
+The 0031 Doc 1 article is type `overview`; `Expires in` first occurs at KB body offset 7,005.
+0031 Doc 1 seed is 3,408 chars; its candidate is 3,789 chars. The v4.7 overview soft cap is 3,800 chars per overview article. The whole question's body grows 15,469��15,850, leaving 4,150 aggregate body chars, but the fixed per-overview cap blocks contiguous expansion from the seed to the status section.
+report=D:\Codex\ѧϰ\wixqa-bench\runs\44_anchor_preserve_p60v2\offline_compare.md

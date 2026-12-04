@@ -1,0 +1,4 @@
+[rejudge] 6/6 待评 | gpt-6.1-sol @ https://api.dwai.cloud/v1 | F×3 G×1 CR=1
+  rejudge 5/6
+  rejudge 6/6
+[done] n=6 | F=0.6633 | CR=0.7500 | G=0.8733 | judge_tokens(in=177145, out=1502, total=178647) -> runs\index\rejudge_gpt61sol\retry2_14_4_p60_sol.jsonl

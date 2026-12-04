@@ -1,0 +1,105 @@
+-> runs\39_v4_8_anchor_struct_p60v2\paired_report.md
+-> runs\39_v4_8_anchor_struct_p60v2\metrics.json
+{
+  "qc": {
+    "R39 (v4.8)": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    },
+    "Arm B (v4.7)": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    },
+    "Arm A (v4.4)": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    }
+  },
+  "paired_v48_minus_v47": {
+    "dF": -0.0082,
+    "dF_ci90": [
+      -0.0375,
+      0.0193
+    ],
+    "dCR": 0.0145,
+    "dCR_ci90": [
+      -0.0072,
+      0.0392
+    ],
+    "win": 17,
+    "lose": 15,
+    "tie": 28,
+    "hit_main": 52,
+    "hit_base": 52,
+    "hit_both": 52,
+    "hit_main_only": 0,
+    "hit_base_only": 0,
+    "dF_verdict": "无差异（CI 跨 0）",
+    "dCR_verdict": "无差异（CI 跨 0）",
+    "dG": 0.0087,
+    "dG_ci90": [
+      0.0028,
+      0.0153
+    ],
+    "dG_verdict": "通过",
+    "dPromptChars": -51.6,
+    "dPromptChars_ci90": [
+      -194.2442,
+      84.0042
+    ],
+    "dTokens": -6.8,
+    "dTokens_ci90": [
+      -40.4358,
+      26.475
+    ],
+    "dTokens_pct": -0.1
+  },
+  "paired_v48_minus_v44": {
+    "dF": 0.022,
+    "dF_ci90": [
+      -0.0106,
+      0.0562
+    ],
+    "dCR": 0.0613,
+    "dCR_ci90": [
+      0.0298,
+      0.0947
+    ],
+    "win": 23,
+    "lose": 8,
+    "tie": 29,
+    "hit_main": 52,
+    "hit_base": 52,
+    "hit_both": 52,
+    "hit_main_only": 0,
+    "hit_base_only": 0,
+    "dF_verdict": "无差异（CI 跨 0）",
+    "dCR_verdict": "通过",
+    "dG": 0.0037,
+    "dG_ci90": [
+      -0.0025,
+      0.0098
+    ],
+    "dG_verdict": "无差异（CI 跨 0）",
+    "dPromptChars": 6871.5,
+    "dPromptChars_ci90": [
+      6400.2925,
+      7339.0792
+    ],
+    "dTokens": 1624.8,
+    "dTokens_ci90": [
+      1520.4325,
+      1732.0367
+    ],
+    "dTokens_pct": 22.9
+  }
+}

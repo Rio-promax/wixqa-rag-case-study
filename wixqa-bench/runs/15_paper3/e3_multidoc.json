@@ -1,0 +1,2118 @@
+{
+  "summary": {
+    "all": {
+      "n_q": 200,
+      "all_hit": 0.725,
+      "any_hit": 0.825,
+      "missing_articles": 67,
+      "in_pool100_share": 0.7611940298507462,
+      "in_pool100_best_share": 0.8656716417910447,
+      "in_top30_share": 0.4626865671641791,
+      "buckets": {
+        "<=1000": 6,
+        "<=20": 10,
+        "<=50": 25,
+        "<=300": 13,
+        "<=100": 9,
+        "<=3000": 1,
+        ">3000": 3
+      },
+      "median_rank_vector": 45.0
+    },
+    "single": {
+      "n_q": 148,
+      "all_hit": 0.831081081081081,
+      "any_hit": 0.831081081081081,
+      "missing_articles": 25,
+      "in_pool100_share": 0.96,
+      "in_pool100_best_share": 1.0,
+      "in_top30_share": 0.52,
+      "buckets": {
+        "<=20": 4,
+        "<=300": 3,
+        "<=50": 13,
+        "<=100": 4,
+        "<=3000": 1
+      },
+      "median_rank_vector": 42.0
+    },
+    "multi": {
+      "n_q": 52,
+      "all_hit": 0.4230769230769231,
+      "any_hit": 0.8076923076923077,
+      "missing_articles": 42,
+      "in_pool100_share": 0.6428571428571429,
+      "in_pool100_best_share": 0.7857142857142857,
+      "in_top30_share": 0.42857142857142855,
+      "buckets": {
+        "<=1000": 6,
+        "<=50": 12,
+        "<=100": 5,
+        "<=20": 6,
+        "<=300": 10,
+        ">3000": 3
+      },
+      "median_rank_vector": 62.0
+    }
+  },
+  "rows": [
+    {
+      "qid": "expertwritten-0000",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0001",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0002",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0003",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9",
+          "rank_vector": 542,
+          "rank_bm25": 1386,
+          "rank_bm25_best": 16,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0004",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "8cc75fbcc571336d1ef1768e7727bd9d1e6c1333f22eeb5366232b9a1a066418",
+          "rank_vector": 13,
+          "rank_bm25": 2699,
+          "rank_bm25_best": 29,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0005",
+      "n_gold": 3,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "2df694686b70b35ed389ff590354cfaf19aafc07659b12b02078f2ebcf015ac8",
+          "rank_vector": 40,
+          "rank_bm25": 4,
+          "rank_bm25_best": 2,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0006",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "5f02fc2f8937d16a4d8cdca47da36ae34429e0b279fb0cc56af72e2d91991a28",
+          "rank_vector": 116,
+          "rank_bm25": 16,
+          "rank_bm25_best": 11,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0007",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0008",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0009",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+          "rank_vector": 308,
+          "rank_bm25": 408,
+          "rank_bm25_best": 164,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0010",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0011",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0012",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0013",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0014",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0015",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "0edfb79224593e47a232c58687f04d0534cabe82e36a6af890f92830860b5b72",
+          "rank_vector": 89,
+          "rank_bm25": 529,
+          "rank_bm25_best": 206,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0016",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0017",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0018",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0019",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0020",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0021",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "035b36b995402d769a3117eb0ad63257a662e2eeef678b16ba740925985e7ef8",
+          "rank_vector": 38,
+          "rank_bm25": 208,
+          "rank_bm25_best": 7,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0022",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0023",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0024",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0025",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "42494683352ccb36b16ef52dc0b32ff1aab64f5f3a6fe90827c33e0252a59098",
+          "rank_vector": 13,
+          "rank_bm25": 568,
+          "rank_bm25_best": 107,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0026",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0027",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "0d6bacf2646098a55162336b12fc8eeb56c6618febc7ad94a9c7d5d9bb71ba3f",
+          "rank_vector": 96,
+          "rank_bm25": 6,
+          "rank_bm25_best": 5,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0028",
+      "n_gold": 3,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1",
+          "rank_vector": 948,
+          "rank_bm25": 247,
+          "rank_bm25_best": 373,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        },
+        {
+          "article_id": "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6",
+          "rank_vector": 18,
+          "rank_bm25": 142,
+          "rank_bm25_best": 7,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0029",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0030",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0031",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0032",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0033",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0034",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0035",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0036",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0037",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0038",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0039",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0040",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0041",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0042",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0043",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0044",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0045",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0046",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0047",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0048",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a",
+          "rank_vector": 530,
+          "rank_bm25": 294,
+          "rank_bm25_best": 100,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        },
+        {
+          "article_id": "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+          "rank_vector": 184,
+          "rank_bm25": null,
+          "rank_bm25_best": 292,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0049",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "a58c7cf097e081353986990a4ed90f8045245be5295358d7e81a7475f1204e09",
+          "rank_vector": 43,
+          "rank_bm25": 34,
+          "rank_bm25_best": 17,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0050",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "caa8c4985acb151b210db3cf155fab9318119c9bf80eaef6ad5c1cd971e675ae",
+          "rank_vector": 40,
+          "rank_bm25": 130,
+          "rank_bm25_best": 9,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0051",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0052",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456",
+          "rank_vector": 38,
+          "rank_bm25": 1040,
+          "rank_bm25_best": 10,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0053",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0054",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0055",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0056",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0057",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "fee90bfe3add5c0b9da4bf8c8c34b2d0ef79e802d7b8410b961c46df370ce336",
+          "rank_vector": 23,
+          "rank_bm25": 3,
+          "rank_bm25_best": 3,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0058",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "33dfa4eb3abc1c459f4b8f24cb14757f39c1b9c7c13f598cf904b9d395cc6970",
+          "rank_vector": 17,
+          "rank_bm25": 93,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        },
+        {
+          "article_id": "3c497f685ef01dea8fc0e5b2e4f848ed5306b1ebe2c6b291477269a4266d6d98",
+          "rank_vector": 32,
+          "rank_bm25": 92,
+          "rank_bm25_best": 4,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0059",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0060",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0061",
+      "n_gold": 3,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0062",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "1c468e44c3b2e17cc74bea4b83e6037bfd26c1b527d04f9641dd61c8fe54f551",
+          "rank_vector": 35,
+          "rank_bm25": 3,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0063",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0064",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0065",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0066",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78",
+          "rank_vector": 276,
+          "rank_bm25": 451,
+          "rank_bm25_best": 131,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        },
+        {
+          "article_id": "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+          "rank_vector": 115,
+          "rank_bm25": 41,
+          "rank_bm25_best": 45,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0067",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0068",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0069",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "be8f488cde5a1ed4c46d21398144c082d689a03c700094b17d1c9ebb1ee6902e",
+          "rank_vector": 69,
+          "rank_bm25": 1023,
+          "rank_bm25_best": 917,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0070",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0071",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+          "rank_vector": 151,
+          "rank_bm25": null,
+          "rank_bm25_best": 79,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0072",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "b3e00d9ee8731d8ba3a2b6a598661814748800e26861ceae1043dd13aedcf7be",
+          "rank_vector": 30,
+          "rank_bm25": 45,
+          "rank_bm25_best": 7,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0073",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0074",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0075",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0076",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "2dc662f80a2af9aa209981a6aba1962f140573cba262184f4240b67a1d26772a",
+          "rank_vector": 2100,
+          "rank_bm25": 11,
+          "rank_bm25_best": 10,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0077",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0078",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "5fbc47de05f77213b05973a3ad35aa082c84b11e939a70914ed66ab02fc8b617",
+          "rank_vector": 77,
+          "rank_bm25": 49,
+          "rank_bm25_best": 39,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0079",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0080",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0081",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+          "rank_vector": 44,
+          "rank_bm25": 18,
+          "rank_bm25_best": 6,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0082",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "1403e3db0171995eea2a0db5b92dd93976f60c48784dbe752b45b337a386adf5",
+          "rank_vector": 30,
+          "rank_bm25": 84,
+          "rank_bm25_best": 88,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        },
+        {
+          "article_id": "de6e96935f0b3321cf29416ec164482247b5035f1d2e12b36e203be8126ca8b8",
+          "rank_vector": null,
+          "rank_bm25": 41,
+          "rank_bm25_best": 5,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0083",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0084",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0085",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0086",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0087",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c",
+          "rank_vector": null,
+          "rank_bm25": null,
+          "rank_bm25_best": 453,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        },
+        {
+          "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+          "rank_vector": 16,
+          "rank_bm25": 11,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0088",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c",
+          "rank_vector": null,
+          "rank_bm25": 1843,
+          "rank_bm25_best": 538,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        },
+        {
+          "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+          "rank_vector": 27,
+          "rank_bm25": 13,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0089",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0090",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0091",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0092",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0093",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0094",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "7d8d492c5a4e6bf7d47764f9674e840b6fc652c98689d1791c3442f306478613",
+          "rank_vector": 124,
+          "rank_bm25": 20,
+          "rank_bm25_best": 10,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0095",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0096",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0097",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "36e7c2a0419b630ed12f12697c3aa35b21e52ef790c3ce2bbce45a67fb04c52b",
+          "rank_vector": 12,
+          "rank_bm25": 20,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0098",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0099",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0100",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0101",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0102",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0103",
+      "n_gold": 3,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "7a2a95eef86788654dd78c208baa0f8adc5ba65cdf05d27b90ebf747d87ca171",
+          "rank_vector": 24,
+          "rank_bm25": 3,
+          "rank_bm25_best": 3,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0104",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0105",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0106",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0107",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0108",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0109",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0110",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0111",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "e63fe24104428cb2bb94d1087fbb7a9c7136f0c028f7a441bbfeb33357069d25",
+          "rank_vector": 186,
+          "rank_bm25": 2,
+          "rank_bm25_best": 2,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0112",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0113",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0114",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "df9f74cf9a89d202a31987b14b341e2568b71e795d65c737c3cc7c8b1f19061a",
+          "rank_vector": 46,
+          "rank_bm25": 148,
+          "rank_bm25_best": 46,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0115",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0116",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0117",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0118",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0119",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "c8783e7cee11b09c015c396cebcd60a7c1c93a4be6d73383d41d11369527cde3",
+          "rank_vector": 62,
+          "rank_bm25": 11,
+          "rank_bm25_best": 8,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0120",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926",
+          "rank_vector": 13,
+          "rank_bm25": 337,
+          "rank_bm25_best": 157,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        },
+        {
+          "article_id": "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4",
+          "rank_vector": 752,
+          "rank_bm25": null,
+          "rank_bm25_best": 411,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0121",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0122",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0123",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0124",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2",
+          "rank_vector": 546,
+          "rank_bm25": 375,
+          "rank_bm25_best": 46,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0125",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "1d9d696fc7b02666984ce70a49e3b106ce8bf6f4fefe351d2cd4d1ec98253aac",
+          "rank_vector": 94,
+          "rank_bm25": 49,
+          "rank_bm25_best": 3,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0126",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "e5d4d43fc8badaf4ce4f7f3a548fbda56f60f10e1dcc73c0a408d154c3a3608d",
+          "rank_vector": 85,
+          "rank_bm25": null,
+          "rank_bm25_best": 42,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0127",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "a64cacf41053234604e05d45255bae13d63974acbfe808ee003ee480107d14d8",
+          "rank_vector": 40,
+          "rank_bm25": 1036,
+          "rank_bm25_best": 2,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0128",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0129",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0130",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0131",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0132",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0133",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0134",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0135",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0136",
+      "n_gold": 3,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
+          "rank_vector": 289,
+          "rank_bm25": 2479,
+          "rank_bm25_best": 2623,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        },
+        {
+          "article_id": "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58",
+          "rank_vector": 142,
+          "rank_bm25": 318,
+          "rank_bm25_best": 547,
+          "in_pool100": false,
+          "in_pool100_best": false,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0137",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0138",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0139",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0140",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0141",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0142",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0143",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0144",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0145",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0146",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0147",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0148",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0149",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0150",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "a3c3c5e722dc8315970e6716f6437f346b313e57b347f50df990006cea519384",
+          "rank_vector": 60,
+          "rank_bm25": 1,
+          "rank_bm25_best": 1,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        },
+        {
+          "article_id": "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+          "rank_vector": 21,
+          "rank_bm25": 3,
+          "rank_bm25_best": 6,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0151",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "76f467a6f07dedfe956e5c2587bdfbc6d1e75e955efafb23605310cb93b2a658",
+          "rank_vector": 19,
+          "rank_bm25": 26,
+          "rank_bm25_best": 15,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0152",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "7a2109a7643cefe52eaad4779d868dd6fc845b8ab32bc8f131c4c63d53cb7456",
+          "rank_vector": 42,
+          "rank_bm25": null,
+          "rank_bm25_best": 131,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0153",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+          "rank_vector": 23,
+          "rank_bm25": null,
+          "rank_bm25_best": 756,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0154",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0155",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0156",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0157",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0158",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0159",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "93b0b3e9143597ad88074cb36a60e73fc02d9d5e7ebe707b1537847cda6f2cb1",
+          "rank_vector": 17,
+          "rank_bm25": 2,
+          "rank_bm25_best": 2,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0160",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0161",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0162",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0163",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0164",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0165",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0166",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0167",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "0585250f004dcd17b373021e5e3b007fe355250034fe47d554a98b3c448a5f06",
+          "rank_vector": 50,
+          "rank_bm25": 119,
+          "rank_bm25_best": 431,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0168",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0169",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0170",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0171",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0172",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0173",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0174",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0175",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0176",
+      "n_gold": 2,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0177",
+      "n_gold": 3,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "8eb9087663e148864e022b06c70b4c81bda356bdf88cc2ba28dcf874ceff1d2c",
+          "rank_vector": 22,
+          "rank_bm25": 86,
+          "rank_bm25_best": 8,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0178",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0179",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0180",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0181",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0182",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0183",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "c847ec20daef72ad69151d50ab17df712f69a345d67ad325f3cb79c7af1dd013",
+          "rank_vector": 88,
+          "rank_bm25": 1,
+          "rank_bm25_best": 24,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0184",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0185",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": true,
+      "missing": [
+        {
+          "article_id": "b4b30ce184e3ca7b78c04b615831ebaee8d5a029b95c2ea42fb30bdb2262e697",
+          "rank_vector": 34,
+          "rank_bm25": 53,
+          "rank_bm25_best": 36,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0186",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "09f8a53674e864e3be35ec5133836085b662e5518598ccbf290d1f59ad8685dc",
+          "rank_vector": 145,
+          "rank_bm25": 77,
+          "rank_bm25_best": 44,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        },
+        {
+          "article_id": "01955178e4945f1c3254dd5819a9233ae17067c36da95e37c3c13be636a47e7b",
+          "rank_vector": 13,
+          "rank_bm25": 6,
+          "rank_bm25_best": 10,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0187",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0188",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0189",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "0c7a0fe78a0902c8b6c608792cd420cad12d1930769664eb7cd6fbc776a5eef5",
+          "rank_vector": 47,
+          "rank_bm25": 57,
+          "rank_bm25_best": 7,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0190",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0191",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0192",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0193",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0194",
+      "n_gold": 1,
+      "all_hit": true,
+      "any_hit": true,
+      "missing": []
+    },
+    {
+      "qid": "expertwritten-0195",
+      "n_gold": 2,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6",
+          "rank_vector": 119,
+          "rank_bm25": 1916,
+          "rank_bm25_best": 83,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        },
+        {
+          "article_id": "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+          "rank_vector": 204,
+          "rank_bm25": 578,
+          "rank_bm25_best": 48,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0196",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "cb6b0342764eae6b79f220a5c257bd78c798cf2d3bb048b30f513593a44cd99c",
+          "rank_vector": 34,
+          "rank_bm25": 14,
+          "rank_bm25_best": 2,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0197",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26",
+          "rank_vector": 103,
+          "rank_bm25": 169,
+          "rank_bm25_best": 78,
+          "in_pool100": false,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0198",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "da2dea4c3119a1a60712c89c0a28e6364574434e36bf8a40621a5f4af08da9a8",
+          "rank_vector": 25,
+          "rank_bm25": 66,
+          "rank_bm25_best": 77,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": true
+        }
+      ]
+    },
+    {
+      "qid": "expertwritten-0199",
+      "n_gold": 1,
+      "all_hit": false,
+      "any_hit": false,
+      "missing": [
+        {
+          "article_id": "05734f0dc85daaba58f0356dbeaef40fa9e715d1d780a6da1d91538d96aea9aa",
+          "rank_vector": 32,
+          "rank_bm25": 409,
+          "rank_bm25_best": 209,
+          "in_pool100": true,
+          "in_pool100_best": true,
+          "in_top30": false
+        }
+      ]
+    }
+  ]
+}

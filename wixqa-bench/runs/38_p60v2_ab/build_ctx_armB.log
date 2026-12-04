@@ -1,0 +1,15 @@
+=== v4.7 离线关卡 ctx_v4_7_compact_struct_p60v2 ===
+[PASS] n == 60: 60
+[PASS] 双臂 all_hit 一致: Arm A 52/60 vs Arm B 52/60 (article_id 集合逐题一致，Top-10 内 overview 软降权 0.03)
+[PASS] 全部 body_chars <= 20000: 超预算 0 题, max=19998
+[PASS] 全部 effective_chars <= 22000: 超限 0 题, max=21473, 触发 metrics.py 24,000 截断 0 题
+[PASS] 同篇区间重叠 == 0: max=0
+missing_doctype    = 0/583
+avg_total_chars    = 18,160.3 (包含目录与边界)
+avg_body_chars     = 16,938.3 (纯正文)
+avg_overview_chars = 594.8
+avg_gold_body      = 3,305.5 (纯金标正文，含金量 19.5%)
+avg_ret_recall     = 0.8917
+B 类（金标短文<=2500字且进 v4.4 Top-10）20 题 / 涉及 21 篇金标短文：题级金标全文覆盖 v4.4 13/20 (65.0%) -> v4.7 19/20 (95.0%)
+扩充统计: full 143 篇, partial 50 篇, fallback 13 篇, Top-1~3 受限 doctype 跳过 5 篇
+-> data\cache\ctx_v4_7_compact_struct_p60v2.jsonl

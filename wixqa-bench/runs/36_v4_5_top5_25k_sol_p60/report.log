@@ -1,0 +1,138 @@
+-> runs\36_v4_5_top5_25k_sol_p60\v4_5_top5_25k_sol_deepv2_final.jsonl（补跑替换 25 题；主 run 原文件未改动）
+-> runs\36_v4_5_top5_25k_sol_p60\paired_report.md
+{
+  "main": {
+    "n": 60,
+    "factuality": 0.851,
+    "context_recall": 0.9055,
+    "groundedness": 0.972,
+    "retrieval_hit": 0.8667,
+    "retrieval_recall": 0.9028,
+    "prompt_chars": 23060.0333,
+    "total_tokens": 8393.15,
+    "latency_ms": 63842.0583,
+    "avg_docs": 9.7833,
+    "avg_segments": 9.7833,
+    "err": 0,
+    "missing_judge": 0,
+    "judge_samples": [
+      3
+    ],
+    "judge_model": [
+      "gpt-6.1-sol"
+    ],
+    "answer_model": [
+      "gpt-6.1-sol"
+    ]
+  },
+  "ci90": {
+    "F": [
+      0.7978,
+      0.8987
+    ],
+    "CR": [
+      0.8597,
+      0.9452
+    ],
+    "G": [
+      0.9595,
+      0.9827
+    ]
+  },
+  "paired": {
+    "R32-v4.4": {
+      "dF": 0.1136,
+      "dF_ci90": [
+        0.0648,
+        0.1617
+      ],
+      "dCR": 0.0728,
+      "dCR_ci90": [
+        0.0438,
+        0.1055
+      ],
+      "win": 35,
+      "lose": 11,
+      "tie": 14,
+      "hit_main": 52,
+      "hit_base": 52,
+      "hit_both": 52,
+      "hit_main_only": 0,
+      "hit_base_only": 0
+    },
+    "R14-4": {
+      "dF": 0.1308,
+      "dF_ci90": [
+        0.0732,
+        0.1886
+      ],
+      "dCR": 0.0667,
+      "dCR_ci90": [
+        0.0198,
+        0.1173
+      ],
+      "win": 32,
+      "lose": 11,
+      "tie": 17,
+      "hit_main": 52,
+      "hit_base": 44,
+      "hit_both": 42,
+      "hit_main_only": 10,
+      "hit_base_only": 2
+    },
+    "R35-sol-deepv2": {
+      "dF": 0.0201,
+      "dF_ci90": [
+        -0.0162,
+        0.0539
+      ],
+      "dCR": null,
+      "dCR_ci90": null,
+      "win": 18,
+      "lose": 21,
+      "tie": 21,
+      "hit_main": 52,
+      "hit_base": 52,
+      "hit_both": 52,
+      "hit_main_only": 0,
+      "hit_base_only": 0
+    },
+    "R30-deep": {
+      "dF": 0.1024,
+      "dF_ci90": [
+        0.0582,
+        0.1483
+      ],
+      "dCR": null,
+      "dCR_ci90": null,
+      "win": 31,
+      "lose": 13,
+      "tie": 16,
+      "hit_main": 52,
+      "hit_base": 51,
+      "hit_both": 51,
+      "hit_main_only": 1,
+      "hit_base_only": 0
+    },
+    "R06-R0": {
+      "dF": 0.2301,
+      "dF_ci90": [
+        0.167,
+        0.2958
+      ],
+      "dCR": 0.1103,
+      "dCR_ci90": [
+        0.0438,
+        0.1795
+      ],
+      "win": 39,
+      "lose": 10,
+      "tie": 11,
+      "hit_main": 52,
+      "hit_base": 37,
+      "hit_both": 35,
+      "hit_main_only": 17,
+      "hit_base_only": 2
+    }
+  }
+}

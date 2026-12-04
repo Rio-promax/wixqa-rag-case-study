@@ -1,0 +1,134 @@
+[
+  {
+    "qid": "expertwritten-0056",
+    "arm": "B",
+    "rep": 1,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_B_r1.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_B_r1.log",
+    "prompt_chars": 11945,
+    "answer_chars": 715
+  },
+  {
+    "qid": "expertwritten-0056",
+    "arm": "B",
+    "rep": 2,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_B_r2.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_B_r2.log",
+    "prompt_chars": 11945,
+    "answer_chars": 684
+  },
+  {
+    "qid": "expertwritten-0056",
+    "arm": "B",
+    "rep": 3,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_B_r3.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_B_r3.log",
+    "prompt_chars": 11945,
+    "answer_chars": 752
+  },
+  {
+    "qid": "expertwritten-0056",
+    "arm": "R39",
+    "rep": 1,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r1.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r1.log",
+    "prompt_chars": 12415,
+    "answer_chars": 804
+  },
+  {
+    "qid": "expertwritten-0056",
+    "arm": "R39",
+    "rep": 2,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r2.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r2.log",
+    "prompt_chars": 12415,
+    "answer_chars": 745
+  },
+  {
+    "qid": "expertwritten-0056",
+    "arm": "R39",
+    "rep": 3,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r3.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0056_R39_r3.log",
+    "prompt_chars": 12415,
+    "answer_chars": 915
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "B",
+    "rep": 1,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_B_r1.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_B_r1.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2542
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "B",
+    "rep": 2,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_B_r2.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_B_r2.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2602
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "B",
+    "rep": 3,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_B_r3.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_B_r3.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2399
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "R39",
+    "rep": 1,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r1.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r1.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2398
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "R39",
+    "rep": 2,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r2.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r2.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2340
+  },
+  {
+    "qid": "expertwritten-0181",
+    "arm": "R39",
+    "rep": 3,
+    "ok": true,
+    "exit": 0,
+    "out": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r3.jsonl",
+    "log": "runs\\41_offline_penalty_diag\\repeat_0181_R39_r3.log",
+    "prompt_chars": 13927,
+    "answer_chars": 2632
+  }
+]

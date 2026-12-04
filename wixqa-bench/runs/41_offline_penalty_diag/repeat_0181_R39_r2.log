@@ -1,0 +1,21 @@
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 1 题的离线上下文 -> D:\Codex\学习\wixqa-bench\runs\41_offline_penalty_diag\ctx_sub_0181_R39.jsonl
+[orig] qids-file 指定 1 题（跳过用 --limit/--offset）
+[1/1]       20462ms (r0/g20462)  7854tok ctx=10 2340c Im having trouble with my URL not indexing o
+
+[summary] n=1  err=0
+  retrieval_hit   1.000
+  retrieval_recall1.000
+  F1              0.444
+  escalated       0  would_escalate 0  truncated 0
+  avg tokens      7854
+  avg latency     20462 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\41_offline_penalty_diag\repeat_0181_R39_r2.jsonl
+
+--- STDERR ---
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer

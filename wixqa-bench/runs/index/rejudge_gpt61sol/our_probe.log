@@ -1,0 +1,1 @@
+PROBE_HTTP_ERROR 502 {"error":{"message":"Upstream service temporarily unavailable","type":"upstream_error"}} sec=2.85

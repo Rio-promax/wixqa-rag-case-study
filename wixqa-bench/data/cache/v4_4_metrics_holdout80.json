@@ -1,0 +1,4467 @@
+{
+  "probe": "holdout80",
+  "budget": 13000,
+  "v44": true,
+  "use_jev": false,
+  "chunks_source": "chunks_struct_v3_t300.jsonl",
+  "slices_source": "data/cache/v4_slices.jsonl",
+  "short_article_max": 0,
+  "merge_root_intro": false,
+  "v43_switches": {
+    "editor_ortho": true,
+    "step_a_trim": true,
+    "tight_reserve": false,
+    "twin_split": false,
+    "rank45_expand": false
+  },
+  "slices": {
+    "n": 27773,
+    "n_articles": 6192,
+    "mean_text_chars": 561.8,
+    "mean_body_chars": 486.0,
+    "condition": {}
+  },
+  "rerank_cache": "rerank_v4_4_holdout80.jsonl",
+  "intra_rerank_cache": "rerank_v4_4_intra_holdout80.jsonl",
+  "metrics": {
+    "n": 80,
+    "hit@10": 0.95,
+    "all_hit@10": 0.85,
+    "retrieval_recall": 0.8958,
+    "avg_segments": 9.78,
+    "avg_chars": 11192.3,
+    "avg_unique_articles": 9.72
+  },
+  "diag": [
+    {
+      "qid": "expertwritten-0001",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11082,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 169,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0002",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10002,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 162,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0004",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 10,
+      "total_chars": 12950,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 151,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0006",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10520,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 145,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0008",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12075,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 151,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0010",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 7874,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 160,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0012",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10086,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 166,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0016",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12804,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 135,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0017",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12590,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 154,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0020",
+      "mode": "multi",
+      "n_docs": 5,
+      "n_segments": 5,
+      "total_chars": 5766,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 162,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0021",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11928,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 161,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0024",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12535,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 132,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0025",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 7310,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 165,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Wix Payments"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0028",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 10,
+      "total_chars": 12976,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 155,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0033",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11592,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 168,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Wix Invoices",
+        "accepting payments"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0037",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 9948,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 164,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0041",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12000,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 171,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0042",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12842,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 140,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0043",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12469,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 141,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0046",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11022,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 159,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0047",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12556,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 151,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0048",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11305,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 141,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0049",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 9654,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 162,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0051",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12592,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 150,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0052",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11817,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 177,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0057",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12962,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 163,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0059",
+      "mode": "single",
+      "n_docs": 6,
+      "n_segments": 6,
+      "total_chars": 7004,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 138,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0064",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12984,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 154,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0065",
+      "mode": "multi",
+      "n_docs": 3,
+      "n_segments": 3,
+      "total_chars": 3200,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 140,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0066",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11777,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 150,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0071",
+      "mode": "single",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11230,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 175,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Accepting Payments"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0072",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10626,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 159,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0073",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12376,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 136,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0074",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11181,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 155,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0082",
+      "mode": "single",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10591,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 173,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Pricing Plans"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0083",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10776,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 156,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0086",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12972,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 152,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Wix Automations"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0087",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12213,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 158,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0091",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12243,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 140,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0092",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11845,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 156,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0097",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10774,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 184,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0099",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10694,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "intra_2slice"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 161,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0100",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 8695,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 152,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0101",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12018,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 181,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0104",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11010,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 161,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0109",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11427,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 181,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0115",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 9081,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 171,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0116",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 10,
+      "total_chars": 12866,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 158,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0121",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 9,
+      "total_chars": 9154,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 147,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0123",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 10,
+      "total_chars": 12664,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "h2_head_prepend",
+        "intra_2slice"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 160,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0124",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11419,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 155,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0125",
+      "mode": "single",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11598,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 137,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0128",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11158,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 171,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0131",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12886,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 163,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0135",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11555,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 158,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0136",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11874,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 181,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0137",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10993,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 178,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0139",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11564,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 158,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0143",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12908,
+      "truncated": true,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 173,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0146",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11501,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 164,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0151",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11550,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 155,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0154",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 10732,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 166,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0155",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12492,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 153,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0156",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12196,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 3,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 170,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0157",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12380,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 175,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0158",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12012,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 169,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0161",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 8169,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 174,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0162",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12615,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 171,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0163",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 9523,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 172,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0166",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 7912,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 4,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 182,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0169",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12370,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 169,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [
+        "Wix mobile app",
+        "accepting payments"
+      ],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0171",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12144,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 148,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0172",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12893,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 146,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0174",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12360,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": true,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "intra_2slice",
+        "lexical_floor",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 146,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0175",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11726,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 161,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0179",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12069,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 1,
+      "jev_pruned": 0,
+      "expanded": [
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 176,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0185",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 12322,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 141,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0188",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 9217,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "action_bind",
+        "full_article",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 159,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0189",
+      "mode": "multi",
+      "n_docs": 10,
+      "n_segments": 10,
+      "total_chars": 11082,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 2,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 166,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    },
+    {
+      "qid": "expertwritten-0191",
+      "mode": "multi",
+      "n_docs": 9,
+      "n_segments": 9,
+      "total_chars": 11507,
+      "truncated": false,
+      "overlap_pairs": 0,
+      "lexical_floor_used": false,
+      "clones_folded": 0,
+      "jev_pruned": 0,
+      "expanded": [
+        "h2_head_prepend",
+        "intra_2slice",
+        "pyramid_expand"
+      ],
+      "pool": 100,
+      "dense_floor": 15,
+      "bm25_floor": 15,
+      "channel_sizes": {
+        "dense_slice": 200,
+        "dense_l0": 143,
+        "dense_skel": 100,
+        "bm25_article": 100,
+        "bm25_slice": 150
+      },
+      "dropped_terms": [],
+      "glossary_extra": []
+    }
+  ],
+  "exp_guard": {
+    "expertwritten-0001": {
+      "expanded": "Connecting a Domain Premium Plans domain coupon coupons Redeeming a Domain Voucher Assigning a Domain Upgrading a Site domain credits Domains page I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?",
+      "kept_terms": [
+        "Connecting a Domain",
+        "Premium Plans",
+        "domain coupon",
+        "coupons",
+        "Redeeming a Domain Voucher",
+        "Assigning a Domain",
+        "Upgrading a Site",
+        "domain credits",
+        "Domains page"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0002": {
+      "expanded": "Wix Email Email Marketing Upgrading Email Plan Pricing Plans Subscription Plans Billing Payment Methods Renewing Subscriptions Plan Comparison Changing Plans Upgrading Subscriptions Email Packages Premium Plans I'm want to know how much it would cost to upgrade my email plan.",
+      "kept_terms": [
+        "Wix Email",
+        "Email Marketing",
+        "Upgrading Email Plan",
+        "Pricing Plans",
+        "Subscription Plans",
+        "Billing",
+        "Payment Methods",
+        "Renewing Subscriptions",
+        "Plan Comparison",
+        "Changing Plans",
+        "Upgrading Subscriptions",
+        "Email Packages",
+        "Premium Plans"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Email Marketing",
+        "Pricing Plans"
+      ],
+      "p16": [
+        "Email Marketing",
+        "Pricing Plans"
+      ],
+      "p17": [
+        "Email Marketing",
+        "Pricing Plans"
+      ]
+    },
+    "expertwritten-0004": {
+      "expanded": "Wix Bookings: Creating Discounts Wix Pricing Plans pricing plans coupons coupon codes promo codes discount codes offering discounts applying coupons plan pricing subscription discounts membership plans checkout How can I add discounts to my service prices when customers pay for a plan?",
+      "kept_terms": [
+        "Wix Bookings: Creating Discounts",
+        "Wix Pricing Plans",
+        "pricing plans",
+        "coupons",
+        "coupon codes",
+        "promo codes",
+        "discount codes",
+        "offering discounts",
+        "applying coupons",
+        "plan pricing",
+        "subscription discounts",
+        "membership plans",
+        "checkout"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Pricing Plans"
+      ],
+      "p16": [
+        "Pricing Plans"
+      ],
+      "p17": [
+        "Pricing Plans"
+      ]
+    },
+    "expertwritten-0006": {
+      "expanded": "Wix Hotels: Syncing Your Calendar Wix Hotels Wix Bookings iCal iCal link calendar sync syncing calendars importing calendars exporting calendars availability room availability booking calendar reservations Airbnb How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?",
+      "kept_terms": [
+        "Wix Hotels: Syncing Your Calendar",
+        "Wix Hotels",
+        "Wix Bookings",
+        "iCal",
+        "iCal link",
+        "calendar sync",
+        "syncing calendars",
+        "importing calendars",
+        "exporting calendars",
+        "availability",
+        "room availability",
+        "booking calendar",
+        "reservations",
+        "Airbnb"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Hotels"
+      ],
+      "p16": [
+        "Wix Hotels"
+      ],
+      "p17": [
+        "Wix Hotels"
+      ]
+    },
+    "expertwritten-0008": {
+      "expanded": "Wix Account: Recovering Your Account resetting password two-step verification login verification security code SMS code phone verification forgotten password reset password link email verification identity verification I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.",
+      "kept_terms": [
+        "Wix Account: Recovering Your Account",
+        "resetting password",
+        "two-step verification",
+        "login verification",
+        "security code",
+        "SMS code",
+        "phone verification",
+        "forgotten password",
+        "reset password link",
+        "email verification",
+        "identity verification"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0010": {
+      "expanded": "Wix Account: Resetting Your Password Wix Login Email Address Login Email Account Owner Password Recovery Verification Code Security Two-Factor Authentication Changing Login Email Multiple Accounts I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?",
+      "kept_terms": [
+        "Wix Account: Resetting Your Password",
+        "Wix Login",
+        "Email Address",
+        "Login Email",
+        "Account Owner",
+        "Password Recovery",
+        "Verification Code",
+        "Security",
+        "Two-Factor Authentication",
+        "Changing Login Email",
+        "Multiple Accounts"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0012": {
+      "expanded": "Wix Payments: Payouts payout payouts payout schedule payout delay pending payout bank transfer receiving payments payment status transaction transactions payment provider Wix Payments I have not received my payment in my bank account yet.",
+      "kept_terms": [
+        "Wix Payments: Payouts",
+        "payout",
+        "payouts",
+        "payout schedule",
+        "payout delay",
+        "pending payout",
+        "bank transfer",
+        "receiving payments",
+        "payment status",
+        "transaction",
+        "transactions",
+        "payment provider",
+        "Wix Payments"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Invoices",
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0016": {
+      "expanded": "Wix Bookings Staff Members Working Hours Availability Blocking Time Calendar Appointments Sessions Editing Staff Unavailable How do I block off time slots in a staff schedule for a single staff member.",
+      "kept_terms": [
+        "Wix Bookings",
+        "Staff Members",
+        "Working Hours",
+        "Availability",
+        "Blocking Time",
+        "Calendar",
+        "Appointments",
+        "Sessions",
+        "Editing Staff",
+        "Unavailable"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0017": {
+      "expanded": "CMS: Deleting Collection Items CMS Collections Content Manager Deleting Items Remove Items Bulk Delete Delete Multiple Items Content Manager Collection Managing Collection Content Deleting Content Records How can I delete items from a CMS collection?",
+      "kept_terms": [
+        "CMS: Deleting Collection Items",
+        "CMS Collections",
+        "Content Manager",
+        "Deleting Items",
+        "Remove Items",
+        "Bulk Delete",
+        "Delete Multiple Items",
+        "Content Manager Collection",
+        "Managing Collection Content",
+        "Deleting Content",
+        "Records"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0020": {
+      "expanded": "Changing a Domain Name custom domain transferring a domain domain alias redirecting a domain Wix domains domain management purchasing a domain connecting a domain domain registrar DNS records domain renewal I need to change my domain name to something that doesnt include \"DBT\" for legal reasons.",
+      "kept_terms": [
+        "Changing a Domain Name",
+        "custom domain",
+        "transferring a domain",
+        "domain alias",
+        "redirecting a domain",
+        "Wix domains",
+        "domain management",
+        "purchasing a domain",
+        "connecting a domain",
+        "domain registrar",
+        "DNS records",
+        "domain renewal"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0021": {
+      "expanded": "Connecting Google Ads product feed product sync feed update Google Merchant Center product catalog syncing products approval review process product status Wix Stores How long will it take for my products to show up in a Wix Google Ads campaign?",
+      "kept_terms": [
+        "Connecting Google Ads",
+        "product feed",
+        "product sync",
+        "feed update",
+        "Google Merchant Center",
+        "product catalog",
+        "syncing products",
+        "approval",
+        "review process",
+        "product status",
+        "Wix Stores"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0024": {
+      "expanded": "Wix Payments: Verifying Your Business identity verification document upload pending verification additional information business documents proof of address Wix Payments I need to know if more information is required for Wix payment verification status for my business account.",
+      "kept_terms": [
+        "Wix Payments: Verifying Your Business",
+        "identity verification",
+        "document upload",
+        "pending verification",
+        "additional information",
+        "business documents",
+        "proof of address",
+        "Wix Payments"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0025": {
+      "expanded": "subscriptions billing renewals expired plan plan upgrade purchasing plans checkout payment methods site dashboard plan cancellation auto-renewal billing cycle I need to renew my Premium Business plan after missing the renewal notice. I couldnt find the subscription under my account, but I want to proceed with purchasing a new Premium plan for my site.",
+      "kept_terms": [
+        "subscriptions",
+        "billing",
+        "renewals",
+        "expired plan",
+        "plan upgrade",
+        "purchasing plans",
+        "checkout",
+        "payment methods",
+        "site dashboard",
+        "plan cancellation",
+        "auto-renewal",
+        "billing cycle"
+      ],
+      "dropped_terms": [
+        "Wix Payments"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0028": {
+      "expanded": "Wix Automations triggered emails birthday automations Wix Bookings booking form customer fields contact fields scheduled trigger date-based trigger sending emails email marketing Wix Email Marketing automations How can I set up an automation for a clients birthday to send an email offering a free class?",
+      "kept_terms": [
+        "Wix Automations",
+        "triggered emails",
+        "birthday automations",
+        "Wix Bookings",
+        "booking form",
+        "customer fields",
+        "contact fields",
+        "scheduled trigger",
+        "date-based trigger",
+        "sending emails",
+        "email marketing",
+        "Wix Email Marketing",
+        "automations"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Email Marketing",
+        "Wix Automations"
+      ],
+      "p16": [
+        "Email Marketing",
+        "Wix Automations",
+        "Wix Contacts"
+      ],
+      "p17": [
+        "Email Marketing",
+        "Wix Automations"
+      ]
+    },
+    "expertwritten-0033": {
+      "expanded": "Wix Payments manual payments offline payments transactions order history payment records viewing payments tracking payments invoices payment status I received a manual payment from the pay button and I am unable to see the payment history.",
+      "kept_terms": [
+        "Wix Payments",
+        "manual payments",
+        "offline payments",
+        "transactions",
+        "order history",
+        "payment records",
+        "viewing payments",
+        "tracking payments",
+        "invoices",
+        "payment status"
+      ],
+      "dropped_terms": [
+        "Wix Invoices",
+        "accepting payments"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Inbox",
+        "Wix Payments"
+      ],
+      "p17": [
+        "Accepting Payments",
+        "Wix Invoices",
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0037": {
+      "expanded": "Wix Editor: Changing Your Header Design sticky header fixed header scroll transparent header color page background header settings freeze header pin header I want to change the header background to black when scrolling in Wix Editor.",
+      "kept_terms": [
+        "Wix Editor: Changing Your Header Design",
+        "sticky header",
+        "fixed header",
+        "scroll",
+        "transparent header",
+        "color",
+        "page background",
+        "header settings",
+        "freeze header",
+        "pin header"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0041": {
+      "expanded": "product options product variants personalization text box character limit Add to Cart customization product details personalizing I want to enable customers to personalize shirts on my website by adding their name. I need guidance on adding a custom text field to the product page for this purpose.",
+      "kept_terms": [
+        "product options",
+        "product variants",
+        "personalization",
+        "text box",
+        "character limit",
+        "Add to Cart",
+        "customization",
+        "product details",
+        "personalizing"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0042": {
+      "expanded": "Wix Forms Adding Newsletter Email Marketing Mailing List Subscribers Signup Form Contact List Wix Email Marketing Lead Capture Form Element Add Elements I want to know how to add a subscribe form to my site.",
+      "kept_terms": [
+        "Wix Forms",
+        "Adding",
+        "Newsletter",
+        "Email Marketing",
+        "Mailing List",
+        "Subscribers",
+        "Signup Form",
+        "Contact List",
+        "Wix Email Marketing",
+        "Lead Capture",
+        "Form Element",
+        "Add Elements"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Email Marketing",
+        "Wix Forms"
+      ],
+      "p16": [
+        "Email Marketing",
+        "Wix Blog",
+        "Wix Forms"
+      ],
+      "p17": [
+        "Email Marketing",
+        "Wix Forms"
+      ]
+    },
+    "expertwritten-0043": {
+      "expanded": "Wix Stores inventory management Managing Inventory tracking inventory stock levels out of stock inventory alerts low stock notifications product inventory quantity variants inventory status updating inventory product availability I want to know how to add or mark a certain item as low in stock in my Wix shoe store.",
+      "kept_terms": [
+        "Wix Stores",
+        "inventory management",
+        "Managing Inventory",
+        "tracking inventory",
+        "stock levels",
+        "out of stock",
+        "inventory alerts",
+        "low stock notifications",
+        "product inventory",
+        "quantity",
+        "variants",
+        "inventory status",
+        "updating inventory",
+        "product availability"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0046": {
+      "expanded": "Connecting Marketing Tools tracking tools third-party integrations analytics tracking Connecting Integrations tracking codes site dashboard integrations panel Adding Integrations I want to know where to find Marketing Integrations in my sites dashboard to connect tools like Google Tag Manager and Google Analytics.",
+      "kept_terms": [
+        "Connecting Marketing Tools",
+        "tracking tools",
+        "third-party integrations",
+        "analytics tracking",
+        "Connecting Integrations",
+        "tracking codes",
+        "site dashboard",
+        "integrations panel",
+        "Adding Integrations"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0047": {
+      "expanded": "Wix Payments: Refunding Payments refunding refunds subscriptions subscription payments charging customers payment history transactions issuing refunds partial refunds refund status payment dashboard I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.",
+      "kept_terms": [
+        "Wix Payments: Refunding Payments",
+        "refunding",
+        "refunds",
+        "subscriptions",
+        "subscription payments",
+        "charging customers",
+        "payment history",
+        "transactions",
+        "issuing refunds",
+        "partial refunds",
+        "refund status",
+        "payment dashboard"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0048": {
+      "expanded": "Connecting a Domain Transferring a Domain Changing a Domain Assigning a Domain Premium Plan Connecting a Purchased Domain Domain Manager Reassigning a Domain Upgrading a Plan Domain Connection Changing a Site's Domain Domain Renewal I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.",
+      "kept_terms": [
+        "Connecting a Domain",
+        "Transferring a Domain",
+        "Changing a Domain",
+        "Assigning a Domain",
+        "Premium Plan",
+        "Connecting a Purchased Domain",
+        "Domain Manager",
+        "Reassigning a Domain",
+        "Upgrading a Plan",
+        "Domain Connection",
+        "Changing a Site's Domain",
+        "Domain Renewal"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0049": {
+      "expanded": "Wix Editor: Copying Pages Between Sites duplicating pages transferring pages moving pages set as homepage site design template pages panel site structure publish site copy paste I want to take the home page of my copy site and make it the home page on my current site.",
+      "kept_terms": [
+        "Wix Editor: Copying Pages Between Sites",
+        "duplicating pages",
+        "transferring pages",
+        "moving pages",
+        "set as homepage",
+        "site design",
+        "template",
+        "pages panel",
+        "site structure",
+        "publish site",
+        "copy paste"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0051": {
+      "expanded": "Wix Editor: Unfreezing Headers unfreezing frozen header headers pinning pinned scroll scrolling page header header section fixed position editing header I want to unfreeze the header on my Wix site.",
+      "kept_terms": [
+        "Wix Editor: Unfreezing Headers",
+        "unfreezing",
+        "frozen header",
+        "headers",
+        "pinning",
+        "pinned",
+        "scroll",
+        "scrolling",
+        "page header",
+        "header section",
+        "fixed position",
+        "editing header"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Editor X",
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0052": {
+      "expanded": "Wix Editor: Changing Your Site's Social Share Image social share image social image Open Graph og:image thumbnail preview image sharing Facebook social media link preview updating uploading image I want to update the picture that appears when I share my website link with someone using my editor.",
+      "kept_terms": [
+        "Wix Editor: Changing Your Site's Social Share Image",
+        "social share image",
+        "social image",
+        "Open Graph",
+        "og:image",
+        "thumbnail",
+        "preview image",
+        "sharing",
+        "Facebook",
+        "social media",
+        "link preview",
+        "updating",
+        "uploading",
+        "image"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0057": {
+      "expanded": "Wix Stores: Creating a Terms and Conditions Checkbox terms and conditions Terms & Conditions Setting Up legal policies privacy policy store checkout cart page required checkbox consent agreements checkout settings I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.",
+      "kept_terms": [
+        "Wix Stores: Creating a Terms and Conditions Checkbox",
+        "terms and conditions",
+        "Terms & Conditions",
+        "Setting Up",
+        "legal policies",
+        "privacy policy",
+        "store checkout",
+        "cart page",
+        "required checkbox",
+        "consent",
+        "agreements",
+        "checkout settings"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0059": {
+      "expanded": "pricing plans subscriptions upgrading mailbox custom email domain email email accounts Google Workspace plans purchasing billing I would like to know the cost of 1 business starter Google Workspace email.",
+      "kept_terms": [
+        "pricing",
+        "plans",
+        "subscriptions",
+        "upgrading",
+        "mailbox",
+        "custom email",
+        "domain email",
+        "email accounts",
+        "Google Workspace plans",
+        "purchasing",
+        "billing"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0064": {
+      "expanded": "Wix Stores Product Gallery Changing Layout Product Page Displaying Products Product Grid Sorting Products Reordering Products Gallery Settings Product List Editing Gallery I'm interested in customizing the layout of my products in a grid gallery",
+      "kept_terms": [
+        "Wix Stores",
+        "Product Gallery",
+        "Changing Layout",
+        "Product Page",
+        "Displaying Products",
+        "Product Grid",
+        "Sorting Products",
+        "Reordering Products",
+        "Gallery Settings",
+        "Product List",
+        "Editing Gallery"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0065": {
+      "expanded": "Wix Payments payment provider business account individual account account types upgrading account verifying account Connecting Wix Payments Setting Up Payments payouts bank account business details tax information I'm a sole trader in the UK. What account type is best for me?",
+      "kept_terms": [
+        "Wix Payments",
+        "payment provider",
+        "business account",
+        "individual account",
+        "account types",
+        "upgrading account",
+        "verifying account",
+        "Connecting Wix Payments",
+        "Setting Up Payments",
+        "payouts",
+        "bank account",
+        "business details",
+        "tax information"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0066": {
+      "expanded": "Wix Payments: Troubleshooting Region and Currency Errors payment methods currencies supported countries country error message payment provider payout bank account changing currency adding payment methods Im encountering an error with Wix Payments regarding region or currency.",
+      "kept_terms": [
+        "Wix Payments: Troubleshooting Region and Currency Errors",
+        "payment methods",
+        "currencies",
+        "supported countries",
+        "country",
+        "error message",
+        "payment provider",
+        "payout",
+        "bank account",
+        "changing currency",
+        "adding payment methods"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0071": {
+      "expanded": "Payment Providers Payouts Transactions Payment History Merchant Account Multiple Payment Accounts Disconnecting Switching PayPal Business Payment Methods Order Payments Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+      "kept_terms": [
+        "Payment Providers",
+        "Payouts",
+        "Transactions",
+        "Payment History",
+        "Merchant Account",
+        "Multiple Payment Accounts",
+        "Disconnecting",
+        "Switching",
+        "PayPal Business",
+        "Payment Methods",
+        "Order Payments"
+      ],
+      "dropped_terms": [
+        "Accepting Payments"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Accepting Payments"
+      ]
+    },
+    "expertwritten-0072": {
+      "expanded": "Wix Hotels: Adding a Physical Address property address hotel address location details room types editing rooms managing rooms accommodation address business address contact information updating address Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?",
+      "kept_terms": [
+        "Wix Hotels: Adding a Physical Address",
+        "property address",
+        "hotel address",
+        "location details",
+        "room types",
+        "editing rooms",
+        "managing rooms",
+        "accommodation address",
+        "business address",
+        "contact information",
+        "updating address"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Hotels"
+      ],
+      "allowed_product_lines": [
+        "Wix Hotels"
+      ],
+      "p16": [
+        "Wix Hotels"
+      ],
+      "p17": [
+        "Wix Hotels"
+      ]
+    },
+    "expertwritten-0073": {
+      "expanded": "Wix Editor: Slideshow Navigation Arrows Wix Slideshows Backgrounds Slideshow Settings Navigation Arrows Show Arrows Hiding Arrows Slideshow Design Media Background Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.",
+      "kept_terms": [
+        "Wix Editor: Slideshow Navigation Arrows",
+        "Wix Slideshows",
+        "Backgrounds",
+        "Slideshow Settings",
+        "Navigation Arrows",
+        "Show Arrows",
+        "Hiding Arrows",
+        "Slideshow Design",
+        "Media Background"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0074": {
+      "expanded": "Wix Payments: Refunding Payments refunding payments refunds subscription payments payment history transactions issuing refunds payment details recurring plans canceling subscriptions Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+      "kept_terms": [
+        "Wix Payments: Refunding Payments",
+        "refunding payments",
+        "refunds",
+        "subscription payments",
+        "payment history",
+        "transactions",
+        "issuing refunds",
+        "payment details",
+        "recurring plans",
+        "canceling subscriptions"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0082": {
+      "expanded": "Premium Plans Upgrading Subscriptions Email Campaigns Newsletter Automated Emails Plan Comparison Billing Purchasing Renewing Cost What is the pricing for email marketing on Wix?",
+      "kept_terms": [
+        "Premium Plans",
+        "Upgrading",
+        "Subscriptions",
+        "Email Campaigns",
+        "Newsletter",
+        "Automated Emails",
+        "Plan Comparison",
+        "Billing",
+        "Purchasing",
+        "Renewing",
+        "Cost"
+      ],
+      "dropped_terms": [
+        "Pricing Plans"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Email Marketing"
+      ],
+      "allowed_product_lines": [
+        "Email Marketing"
+      ],
+      "p16": [
+        "Ascend by Wix",
+        "Email Marketing",
+        "Pricing Plans"
+      ],
+      "p17": [
+        "Pricing Plans"
+      ]
+    },
+    "expertwritten-0083": {
+      "expanded": "Wix Payments: Payment Verification verifying payments payment verification time verification process bank account verification identity verification payout payouts payment methods connecting payment provider Wix Payments setup verification status pending verification Im inquiring about the duration for Wix payment verification for my account.",
+      "kept_terms": [
+        "Wix Payments: Payment Verification",
+        "verifying payments",
+        "payment verification time",
+        "verification process",
+        "bank account verification",
+        "identity verification",
+        "payout",
+        "payouts",
+        "payment methods",
+        "connecting payment provider",
+        "Wix Payments setup",
+        "verification status",
+        "pending verification"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0086": {
+      "expanded": "Wix Forms: Creating Automations form submissions triggers actions automated emails notifications workflows Wix Forms submission responses connecting setting up Im looking to create an automation for a standard Wix form.",
+      "kept_terms": [
+        "Wix Forms: Creating Automations",
+        "form submissions",
+        "triggers",
+        "actions",
+        "automated emails",
+        "notifications",
+        "workflows",
+        "Wix Forms",
+        "submission",
+        "responses",
+        "connecting",
+        "setting up"
+      ],
+      "dropped_terms": [
+        "Wix Automations"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Forms"
+      ],
+      "allowed_product_lines": [
+        "Wix Forms"
+      ],
+      "p16": [
+        "Wix Automations",
+        "Wix Forms",
+        "Wix Studio"
+      ],
+      "p17": [
+        "Wix Automations",
+        "Wix Forms"
+      ]
+    },
+    "expertwritten-0087": {
+      "expanded": "Wix Bookings: Customizing Automated Emails email templates notifications reminder emails editing email content email editor customizing notifications session reminders booking notifications email customization I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+      "kept_terms": [
+        "Wix Bookings: Customizing Automated Emails",
+        "email templates",
+        "notifications",
+        "reminder emails",
+        "editing email content",
+        "email editor",
+        "customizing notifications",
+        "session reminders",
+        "booking notifications",
+        "email customization"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Automations"
+      ],
+      "p17": []
+    },
+    "expertwritten-0091": {
+      "expanded": "Wix Automations Triggered Emails Form Submission Trigger Troubleshooting Automations Email Notifications Sending Emails Automation Flows Wix Forms Submissions Email Campaigns Automation Status Deactivated Automations Spam Filters Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.",
+      "kept_terms": [
+        "Wix Automations",
+        "Triggered Emails",
+        "Form Submission Trigger",
+        "Troubleshooting Automations",
+        "Email Notifications",
+        "Sending Emails",
+        "Automation Flows",
+        "Wix Forms",
+        "Submissions",
+        "Email Campaigns",
+        "Automation Status",
+        "Deactivated Automations",
+        "Spam Filters"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Automations",
+        "Wix Forms"
+      ],
+      "p16": [
+        "Email Marketing",
+        "Wix Automations",
+        "Wix Forms"
+      ],
+      "p17": [
+        "Wix Automations",
+        "Wix Forms"
+      ]
+    },
+    "expertwritten-0092": {
+      "expanded": "Wix Editor: Adding a Menu mobile menu navigation menu menu element Adding Menus header menu icon responsive menu menu design menu items Im trying to add a hamburger menu to my desktop site in the Wix Editor, but its not listed.",
+      "kept_terms": [
+        "Wix Editor: Adding a Menu",
+        "mobile menu",
+        "navigation menu",
+        "menu element",
+        "Adding Menus",
+        "header",
+        "menu icon",
+        "responsive menu",
+        "menu design",
+        "menu items"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0097": {
+      "expanded": "Wix Payments: Viewing Payouts payouts payout schedule payout history payment transfers bank account receiving payments payment dashboard transactions payment reports Wix Payments dashboard balance funds Im using Wix Payments and Im trying to figure out where my payments are going.",
+      "kept_terms": [
+        "Wix Payments: Viewing Payouts",
+        "payouts",
+        "payout schedule",
+        "payout history",
+        "payment transfers",
+        "bank account",
+        "receiving payments",
+        "payment dashboard",
+        "transactions",
+        "payment reports",
+        "Wix Payments dashboard",
+        "balance",
+        "funds"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Wix Payments"
+      ],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0099": {
+      "expanded": "Wix Payments: Updating Your Bank Account Information payout methods bank details verifying bank account payout verification payment verification Wix Payments dashboard updating payout information bank account verification payout settings payment provider identity verification failed payouts pending payouts My banking information for payouts hasnt been updated for a couple of weeks. I need help with identifying if theres an issue with the verification process for my individual account or if the details were not updated correctly.",
+      "kept_terms": [
+        "Wix Payments: Updating Your Bank Account Information",
+        "payout methods",
+        "bank details",
+        "verifying bank account",
+        "payout verification",
+        "payment verification",
+        "Wix Payments dashboard",
+        "updating payout information",
+        "bank account verification",
+        "payout settings",
+        "payment provider",
+        "identity verification",
+        "failed payouts",
+        "pending payouts"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0100": {
+      "expanded": "Google Workspace Reactivating Reinstating Restoring Domain Mailbox Admin console Subscription Renewing Google Workspace reseller My business email in GMAIL suite is suspended and I dont know why or how to reactivate it. It says \"suspended by reseller.\"",
+      "kept_terms": [
+        "Google Workspace",
+        "Reactivating",
+        "Reinstating",
+        "Restoring",
+        "Domain",
+        "Mailbox",
+        "Admin console",
+        "Subscription",
+        "Renewing",
+        "Google Workspace reseller"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Business Email"
+      ],
+      "allowed_product_lines": [
+        "Business Email"
+      ],
+      "p16": [
+        "Business Email"
+      ],
+      "p17": []
+    },
+    "expertwritten-0101": {
+      "expanded": "Wix Stores: Accepting Manual Payments offline payments payment methods upgrade Wix Payments Connecting Payment Methods checkout My customers are unable to complete orders with the message \"Sorry, we are not accepting orders.\" I am using cash on delivery as the payment method and do not have a premium plan. If I want to receive manual payments, do I have to buy a plan?",
+      "kept_terms": [
+        "Wix Stores: Accepting Manual Payments",
+        "offline payments",
+        "payment methods",
+        "upgrade",
+        "Wix Payments",
+        "Connecting Payment Methods",
+        "checkout"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0104": {
+      "expanded": "Premium Plans: Renewing Your Premium Plan auto-renewal recurring payment refund policy refunds 14-day money-back guarantee canceling auto-renewal turning off auto-renewal billing charges subscription refund request My Premium plan auto-renewed, and Im seeking a refund. The renewal occurred within the last 14 days, so I may be eligible for a refund.",
+      "kept_terms": [
+        "Premium Plans: Renewing Your Premium Plan",
+        "auto-renewal",
+        "recurring payment",
+        "refund policy",
+        "refunds",
+        "14-day money-back guarantee",
+        "canceling auto-renewal",
+        "turning off auto-renewal",
+        "billing",
+        "charges",
+        "subscription",
+        "refund request"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0109": {
+      "expanded": "Wix Bookings: Upgrading Your Premium Plan accepting bookings online bookings booking requests Wix Premium Plans upgrading plans appointment booking service page booking calendar payment plan Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.",
+      "kept_terms": [
+        "Wix Bookings: Upgrading Your Premium Plan",
+        "accepting bookings",
+        "online bookings",
+        "booking requests",
+        "Wix Premium Plans",
+        "upgrading plans",
+        "appointment booking",
+        "service page",
+        "booking calendar",
+        "payment plan"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0115": {
+      "expanded": "Wix Stores member login members area customer accounts requiring login checkout sign up log in restricted store approval member permissions User is inquiring about setting up the website to require an account for placing orders.",
+      "kept_terms": [
+        "Wix Stores",
+        "member login",
+        "members area",
+        "customer accounts",
+        "requiring login",
+        "checkout",
+        "sign up",
+        "log in",
+        "restricted store",
+        "approval",
+        "member permissions"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Pricing Plans",
+        "Roles & Permissions"
+      ],
+      "p17": []
+    },
+    "expertwritten-0116": {
+      "expanded": "Wix Editor: Mobile Menu editing mobile menu hamburger menu menu items navigation menu rearranging menu items reordering sorting hiding menu items adding menu items mobile view responsive menu breakpoints User is requesting assistance with adjusting the menu layout on the mobile site.",
+      "kept_terms": [
+        "Wix Editor: Mobile Menu",
+        "editing mobile menu",
+        "hamburger menu",
+        "menu items",
+        "navigation menu",
+        "rearranging menu items",
+        "reordering",
+        "sorting",
+        "hiding menu items",
+        "adding menu items",
+        "mobile view",
+        "responsive menu",
+        "breakpoints"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Mobile Apps"
+      ],
+      "p17": []
+    },
+    "expertwritten-0121": {
+      "expanded": "Google Ads: Requesting a Refund canceling Google Ads campaign Google Ads billing Google Ads payments refund policy money back dissatisfied campaign charges billing history refund status Google Ads coupons I am not satisfied with the product and would like to request a refund for my Google Ads campaign.",
+      "kept_terms": [
+        "Google Ads: Requesting a Refund",
+        "canceling Google Ads campaign",
+        "Google Ads billing",
+        "Google Ads payments",
+        "refund policy",
+        "money back",
+        "dissatisfied",
+        "campaign charges",
+        "billing history",
+        "refund status",
+        "Google Ads coupons"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0123": {
+      "expanded": "Wix Stores: Creating Automatic Discounts automatic discounts volume discounts tiered pricing bulk discounts quantity discounts buy more save more minimum quantity discount rules coupons promotions product discounts cart discounts Setting Up discounts I need help enabling customers to purchase multiple quantities of the same product at a discounted rate. For example, \"Buy 3 hats, get 20% off\".",
+      "kept_terms": [
+        "Wix Stores: Creating Automatic Discounts",
+        "automatic discounts",
+        "volume discounts",
+        "tiered pricing",
+        "bulk discounts",
+        "quantity discounts",
+        "buy more save more",
+        "minimum quantity",
+        "discount rules",
+        "coupons",
+        "promotions",
+        "product discounts",
+        "cart discounts",
+        "Setting Up discounts"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Pricing Plans"
+      ],
+      "p17": []
+    },
+    "expertwritten-0124": {
+      "expanded": "Wix Blog: Reinstalling the Blog App reinstalling uninstalling removing adding loading speed slow loading performance troubleshooting app market dashboard I need to know how to reinstall the blog app to improve the loading issue on Wix.",
+      "kept_terms": [
+        "Wix Blog: Reinstalling the Blog App",
+        "reinstalling",
+        "uninstalling",
+        "removing",
+        "adding",
+        "loading speed",
+        "slow loading",
+        "performance",
+        "troubleshooting",
+        "app market",
+        "dashboard"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Blog"
+      ],
+      "p16": [
+        "Wix Blog"
+      ],
+      "p17": [
+        "Wix Blog"
+      ]
+    },
+    "expertwritten-0125": {
+      "expanded": "Google Ads: Campaign Review Process Google Ads campaign approval ad review status Google Ads: Payment Methods automatic payment credit card charges billing budget ad status pending review Google Ads account I need help with our Google Ads campaign. I cant see our paid ad in the campaign list and Im wondering if it will appear after its been reviewed. Also, I want to know if the payment for our campaign will be automatically deducted from our credit card or if we need to top up the credit.",
+      "kept_terms": [
+        "Google Ads: Campaign Review Process",
+        "Google Ads campaign approval",
+        "ad review status",
+        "Google Ads: Payment Methods",
+        "automatic payment",
+        "credit card charges",
+        "billing",
+        "budget",
+        "ad status",
+        "pending review",
+        "Google Ads account"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0128": {
+      "expanded": "Wix Editor: Viewing Site History version history revisions restoring saved versions rollback undo changes previous versions revision history autosave backups Wix Editor I want to know how to go back to the history of my Wix site.",
+      "kept_terms": [
+        "Wix Editor: Viewing Site History",
+        "version history",
+        "revisions",
+        "restoring",
+        "saved versions",
+        "rollback",
+        "undo changes",
+        "previous versions",
+        "revision history",
+        "autosave",
+        "backups",
+        "Wix Editor"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0131": {
+      "expanded": "Wix Editor: Copying Pages Between Sites Copying Pages Transferring Pages Duplicating Pages Site Versions Save Site as Copy Moving Pages Editor Pages Menu Site History I need to know how to transfer the edited page from the copy version of my site to the original version.",
+      "kept_terms": [
+        "Wix Editor: Copying Pages Between Sites",
+        "Copying Pages",
+        "Transferring Pages",
+        "Duplicating Pages",
+        "Site Versions",
+        "Save Site as Copy",
+        "Moving Pages",
+        "Editor",
+        "Pages Menu",
+        "Site History"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0135": {
+      "expanded": "Wix Studio: Switching from the Wix Editor migrating migration transferring site Wix Studio workspace classic editor upgrade moving sites site transfer redesigning I want to update the Wix Editor to the new Wix Studio Editor.",
+      "kept_terms": [
+        "Wix Studio: Switching from the Wix Editor",
+        "migrating",
+        "migration",
+        "transferring site",
+        "Wix Studio workspace",
+        "classic editor",
+        "upgrade",
+        "moving sites",
+        "site transfer",
+        "redesigning"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [
+        "Studio Editor",
+        "Wix Studio"
+      ],
+      "allowed_product_lines": [
+        "Studio Editor",
+        "Wix Studio"
+      ],
+      "p16": [
+        "Editor X",
+        "Studio Editor",
+        "Wix Studio"
+      ],
+      "p17": [
+        "Wix Studio"
+      ]
+    },
+    "expertwritten-0136": {
+      "expanded": "Wix Editor: Hiding Pages hidden pages unhide page permissions password protect members-only direct link URL navigation menu SEO indexing noindex search engines page visibility draft page I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+      "kept_terms": [
+        "Wix Editor: Hiding Pages",
+        "hidden pages",
+        "unhide",
+        "page permissions",
+        "password protect",
+        "members-only",
+        "direct link",
+        "URL",
+        "navigation menu",
+        "SEO indexing",
+        "noindex",
+        "search engines",
+        "page visibility",
+        "draft page"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0137": {
+      "expanded": "Wix Editor: Duplicating Your Site duplicating testing environment staging site sandbox copy of site site versions trial site experimenting backup copy I want to make a duplicate version in the dashboard of my site for testing and trying new things.",
+      "kept_terms": [
+        "Wix Editor: Duplicating Your Site",
+        "duplicating",
+        "testing environment",
+        "staging site",
+        "sandbox",
+        "copy of site",
+        "site versions",
+        "trial site",
+        "experimenting",
+        "backup copy"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Editor X",
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0139": {
+      "expanded": "Wix Inbox: Setting Up Email Notifications notifications contact email forwarding recipient inbox form submissions Wix Forms Wix Chat alias email address routing collaborators I need help setting up an email for website messages to go to instead of mine.",
+      "kept_terms": [
+        "Wix Inbox: Setting Up Email Notifications",
+        "notifications",
+        "contact email",
+        "forwarding",
+        "recipient",
+        "inbox",
+        "form submissions",
+        "Wix Forms",
+        "Wix Chat",
+        "alias",
+        "email address",
+        "routing",
+        "collaborators"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Chat",
+        "Wix Forms",
+        "Wix Inbox"
+      ],
+      "p16": [
+        "Wix Chat",
+        "Wix Forms",
+        "Wix Inbox"
+      ],
+      "p17": [
+        "Wix Chat",
+        "Wix Forms",
+        "Wix Inbox"
+      ]
+    },
+    "expertwritten-0143": {
+      "expanded": "Wix Editor: Making Your Site Responsive responsive design mobile-friendly mobile layout desktop layout breakpoints Adapting Your Site to Mobile mobile view tablet view resizing elements fluid grid cascading media queries I created a website using the Wix Editor, but it’s not responsive.",
+      "kept_terms": [
+        "Wix Editor: Making Your Site Responsive",
+        "responsive design",
+        "mobile-friendly",
+        "mobile layout",
+        "desktop layout",
+        "breakpoints",
+        "Adapting Your Site to Mobile",
+        "mobile view",
+        "tablet view",
+        "resizing elements",
+        "fluid grid",
+        "cascading",
+        "media queries"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "ADI",
+        "Editor X",
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0146": {
+      "expanded": "Wix Editor: Troubleshooting Slow Performance private browsing browser cache cookies extensions clearing cache Chrome incognito Firefox private window Safari private browsing disabling extensions loading speed I'm experiencing slow performance and unresponsive pages in the Wix Editor. How do I open my browser in incognito mode to troubleshoot this issue?",
+      "kept_terms": [
+        "Wix Editor: Troubleshooting Slow Performance",
+        "private browsing",
+        "browser cache",
+        "cookies",
+        "extensions",
+        "clearing cache",
+        "Chrome incognito",
+        "Firefox private window",
+        "Safari private browsing",
+        "disabling extensions",
+        "loading speed"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0151": {
+      "expanded": "Wix Editor: Adding Pages to Your Menu menu items Managing Pages navigation menu site menu menu editor link pages reorder menu menu tabs Pages panel Edit Menu Im having trouble adding a page to the horizontal menu on my website.",
+      "kept_terms": [
+        "Wix Editor: Adding Pages to Your Menu",
+        "menu items",
+        "Managing Pages",
+        "navigation menu",
+        "site menu",
+        "menu editor",
+        "link pages",
+        "reorder menu",
+        "menu tabs",
+        "Pages panel",
+        "Edit Menu"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0154": {
+      "expanded": "footers sections resizing sections dragging section handles page length bottom of page hiding footer section spacing Editor layout page margins Im having trouble adjusting the page height in the Wix Editor for a page without a footer. The section will not moving as expected.",
+      "kept_terms": [
+        "footers",
+        "sections",
+        "resizing sections",
+        "dragging section handles",
+        "page length",
+        "bottom of page",
+        "hiding footer",
+        "section spacing",
+        "Editor layout",
+        "page margins"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0155": {
+      "expanded": "repeaters Repeater element adding elements content manager CMS database collection connecting data item content editing repeater layout media text Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.",
+      "kept_terms": [
+        "repeaters",
+        "Repeater element",
+        "adding elements",
+        "content manager",
+        "CMS",
+        "database collection",
+        "connecting data",
+        "item content",
+        "editing repeater",
+        "layout",
+        "media",
+        "text"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0156": {
+      "expanded": "Wix Editor: Responsive Design tablet breakpoint mobile layout responsive editing breakpoints text overflow elements off screen adjusting text size scaling elements tablet view hiding elements overlapping text Wix Studio My website displays correctly on PC and smartphone, but not on a tablet. The words on the page are off the screen.",
+      "kept_terms": [
+        "Wix Editor: Responsive Design",
+        "tablet breakpoint",
+        "mobile layout",
+        "responsive editing",
+        "breakpoints",
+        "text overflow",
+        "elements off screen",
+        "adjusting text size",
+        "scaling elements",
+        "tablet view",
+        "hiding elements",
+        "overlapping text",
+        "Wix Studio"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Studio"
+      ],
+      "p16": [
+        "Wix Studio"
+      ],
+      "p17": [
+        "Wix Studio"
+      ]
+    },
+    "expertwritten-0157": {
+      "expanded": "Wix Editor: Changing Section Height section height sections resizing stretching dragging gridlines rulers page layout full-width viewport spacing margins I am struggling with adjusting section heights in the Wix Editor. I need assistance with this issue.",
+      "kept_terms": [
+        "Wix Editor: Changing Section Height",
+        "section height",
+        "sections",
+        "resizing",
+        "stretching",
+        "dragging",
+        "gridlines",
+        "rulers",
+        "page layout",
+        "full-width",
+        "viewport",
+        "spacing",
+        "margins"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0158": {
+      "expanded": "Wix Editor: Moving Elements positioning elements arranging elements aligning elements moving images resizing elements element order layer order drag and drop arranging layers element placement How can I use the Toolbar and Layers Panel in the Wix Editor to adjust the positioning of my images?",
+      "kept_terms": [
+        "Wix Editor: Moving Elements",
+        "positioning elements",
+        "arranging elements",
+        "aligning elements",
+        "moving images",
+        "resizing elements",
+        "element order",
+        "layer order",
+        "drag and drop",
+        "arranging layers",
+        "element placement"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0161": {
+      "expanded": "Wix Editor: Changing Your Site's Browser Tab Title SEO settings page title meta title title tag tab name favicon search engine optimization editing page info updating titles publishing changes title not updating Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.",
+      "kept_terms": [
+        "Wix Editor: Changing Your Site's Browser Tab Title",
+        "SEO settings",
+        "page title",
+        "meta title",
+        "title tag",
+        "tab name",
+        "favicon",
+        "search engine optimization",
+        "editing page info",
+        "updating titles",
+        "publishing changes",
+        "title not updating"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0162": {
+      "expanded": "buttons links hyperlink Linking URL web address external link internal link anchor button text Connect a button I need help adding a button with a link in the Wix Editor.",
+      "kept_terms": [
+        "buttons",
+        "links",
+        "hyperlink",
+        "Linking",
+        "URL",
+        "web address",
+        "external link",
+        "internal link",
+        "anchor",
+        "button text",
+        "Connect a button"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0163": {
+      "expanded": "full width screen width margins padding background strip strips page background resizing responsive viewport browser window wide screens Im using the Wix website editor and Im experiencing free space on the edges of my site on larger screens. I need to understand why this is happening and how to correct it.",
+      "kept_terms": [
+        "full width",
+        "screen width",
+        "margins",
+        "padding",
+        "background",
+        "strip",
+        "strips",
+        "page background",
+        "resizing",
+        "responsive",
+        "viewport",
+        "browser window",
+        "wide screens"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0166": {
+      "expanded": "Wix Editor: Editing Your Site editing published site updating live site saving changes publishing changes Wix Editor Editor toolbar edit mode live site unpublished changes republish site versions Site History How can I edit a published website?",
+      "kept_terms": [
+        "Wix Editor: Editing Your Site",
+        "editing published site",
+        "updating live site",
+        "saving changes",
+        "publishing changes",
+        "Wix Editor",
+        "Editor toolbar",
+        "edit mode",
+        "live site",
+        "unpublished changes",
+        "republish",
+        "site versions",
+        "Site History"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Editor X",
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0169": {
+      "expanded": "Wix POS Point of Sale Setting Up Wix Payments card reader tap to pay POS app in-person payments connecting card reader POS devices I would like to know how to set up all available POS solutions in the UK",
+      "kept_terms": [
+        "Wix POS",
+        "Point of Sale",
+        "Setting Up",
+        "Wix Payments",
+        "card reader",
+        "tap to pay",
+        "POS app",
+        "in-person payments",
+        "connecting card reader",
+        "POS devices"
+      ],
+      "dropped_terms": [
+        "Wix mobile app",
+        "accepting payments"
+      ],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Payments"
+      ],
+      "p16": [
+        "Wix Payments"
+      ],
+      "p17": [
+        "Accepting Payments",
+        "Wix Mobile Apps",
+        "Wix Payments"
+      ]
+    },
+    "expertwritten-0171": {
+      "expanded": "Connecting Site Search Console verification site verification meta tag HTML tag DNS record Google verification marking complete troubleshooting checklist SEO tools Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but the \"Connect site to Google Chrome Console\" in the SEO Setup Checklist is still showing as incomplete.  Any ideas on what to do?",
+      "kept_terms": [
+        "Connecting Site",
+        "Search Console verification",
+        "site verification",
+        "meta tag",
+        "HTML tag",
+        "DNS record",
+        "Google verification",
+        "marking complete",
+        "troubleshooting checklist",
+        "SEO tools"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0172": {
+      "expanded": "Google indexing search results SEO search engine optimization Google crawlers sitemap submitting sitemap indexing request URL Inspection requesting indexing ranking visibility Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn’t showing up in Google searches, even for specific queries, and I’ve checked that it’s indexed and can be crawled. Any ideas on what to do?",
+      "kept_terms": [
+        "Google indexing",
+        "search results",
+        "SEO",
+        "search engine optimization",
+        "Google crawlers",
+        "sitemap",
+        "submitting sitemap",
+        "indexing request",
+        "URL Inspection",
+        "requesting indexing",
+        "ranking",
+        "visibility"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0174": {
+      "expanded": "Wix Stores: Managing Product Inventory Managing Inventory Inventory Management product variants variants bulk update bulk editing editing products inventory tracking stock levels quantity out of stock I need to update the inventory for over 100 product selections with 3 different options each.",
+      "kept_terms": [
+        "Wix Stores: Managing Product Inventory",
+        "Managing Inventory",
+        "Inventory Management",
+        "product variants",
+        "variants",
+        "bulk update",
+        "bulk editing",
+        "editing products",
+        "inventory tracking",
+        "stock levels",
+        "quantity",
+        "out of stock"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0175": {
+      "expanded": "Wix Editor: Hiding Elements Member Login Bar Log In Bar hiding deleting removing members area Member Accounts Wix Members Area login button header element I want to completely remove the login bar and anything associated with it from my site.",
+      "kept_terms": [
+        "Wix Editor: Hiding Elements",
+        "Member Login Bar",
+        "Log In Bar",
+        "hiding",
+        "deleting",
+        "removing",
+        "members area",
+        "Member Accounts",
+        "Wix Members Area",
+        "login button",
+        "header",
+        "element"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0179": {
+      "expanded": "Wix CMS: Hiding Collection Items CMS Collections Hidden Items Draft Items Publishing Items Unpublishing Items Visibility Displaying Items Collection Fields Status Field Filtering Items Dataset Dynamic Pages I need to know how to prevent an item in my CMS collection from being published to my website before its completed while using the Wix Editor.",
+      "kept_terms": [
+        "Wix CMS: Hiding Collection Items",
+        "CMS Collections",
+        "Hidden Items",
+        "Draft Items",
+        "Publishing Items",
+        "Unpublishing Items",
+        "Visibility",
+        "Displaying Items",
+        "Collection Fields",
+        "Status Field",
+        "Filtering Items",
+        "Dataset",
+        "Dynamic Pages"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0185": {
+      "expanded": "Wix Video: Setting Up Autoplay video player background video Wix Video media play automatically looping muted video settings autoplay videos Wix Editor Im looking for the autoplay toggle for a video.",
+      "kept_terms": [
+        "Wix Video: Setting Up Autoplay",
+        "video player",
+        "background video",
+        "Wix Video",
+        "media",
+        "play automatically",
+        "looping",
+        "muted",
+        "video settings",
+        "autoplay videos",
+        "Wix Editor"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [
+        "Wix Video"
+      ],
+      "p16": [
+        "Wix Video"
+      ],
+      "p17": [
+        "Wix Video"
+      ]
+    },
+    "expertwritten-0188": {
+      "expanded": "Wix Editor: Fixing Spacing and Alignment Issues extra space white space gap margins padding section height page height adjusting resizing elements layout Im experiencing an issue with a strangely large space between the footer and the bottom of the page that cannot be fixed.",
+      "kept_terms": [
+        "Wix Editor: Fixing Spacing and Alignment Issues",
+        "extra space",
+        "white space",
+        "gap",
+        "margins",
+        "padding",
+        "section height",
+        "page height",
+        "adjusting",
+        "resizing",
+        "elements",
+        "layout"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    },
+    "expertwritten-0189": {
+      "expanded": "Wix Editor: Hiding and Showing Elements Layers panel Collapsible Text box deleting hiding element layers Show/Hide right-click menu Arrange toolbar Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.",
+      "kept_terms": [
+        "Wix Editor: Hiding and Showing Elements",
+        "Layers panel",
+        "Collapsible Text box",
+        "deleting",
+        "hiding",
+        "element layers",
+        "Show/Hide",
+        "right-click menu",
+        "Arrange",
+        "toolbar"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [
+        "Editor X",
+        "Wix Studio"
+      ],
+      "p17": []
+    },
+    "expertwritten-0191": {
+      "expanded": "Google Ads: Setting Up a Campaign Google Ads campaign advertising budget cost-per-click CPC bidding strategy daily budget ad spend Google Ads account linking Google Ads payment methods billing impressions conversions How does the pricing for Google Ads work?",
+      "kept_terms": [
+        "Google Ads: Setting Up a Campaign",
+        "Google Ads campaign",
+        "advertising budget",
+        "cost-per-click",
+        "CPC",
+        "bidding strategy",
+        "daily budget",
+        "ad spend",
+        "Google Ads account",
+        "linking Google Ads",
+        "payment methods",
+        "billing",
+        "impressions",
+        "conversions"
+      ],
+      "dropped_terms": [],
+      "glossary_extra": [],
+      "question_product_lines": [],
+      "allowed_product_lines": [],
+      "p16": [],
+      "p17": []
+    }
+  }
+}

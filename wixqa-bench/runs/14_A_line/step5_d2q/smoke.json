@@ -1,0 +1,107 @@
+{
+  "H_chunk10_win_norank": {
+    "all_hit": 1.0,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.6666666666666666,
+    "units": 22.0,
+    "chars": 5619.333333333333,
+    "articles": 6.0,
+    "visible": 0.7777777777777777,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 0
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      }
+    }
+  },
+  "H_chunk10_win": {
+    "all_hit": 1.0,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 1.0,
+    "units": 21.666666666666668,
+    "chars": 5538.0,
+    "articles": 6.333333333333333,
+    "visible": 0.8333333333333334,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      }
+    }
+  },
+  "H_sec10_norank": {
+    "all_hit": 1.0,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.6666666666666666,
+    "units": 10.0,
+    "chars": 16052.666666666666,
+    "articles": 7.333333333333333,
+    "visible": 0.8333333333333334,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 0
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      }
+    }
+  },
+  "H_sec10": {
+    "all_hit": 1.0,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 1.0,
+    "units": 10.0,
+    "chars": 16566.666666666668,
+    "articles": 8.0,
+    "visible": 0.8888888888888888,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      }
+    }
+  },
+  "_diag": {
+    "n": 3,
+    "in_v": 3,
+    "in_b": 3,
+    "in_u": 3,
+    "v10": 2,
+    "b10": 3,
+    "r10": 3,
+    "r30": 3,
+    "vr": 3,
+    "br": 3,
+    "rr": 3
+  }
+}

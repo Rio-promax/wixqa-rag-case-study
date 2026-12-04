@@ -1,0 +1,26 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_7_compact_struct_p60v2.jsonl
+[orig] qids-file 指定 2 题（跳过用 --limit/--offset）
+[1/2]       27881ms (r0/g27881)  9392tok ctx=10 2430c I couldn’t link PayPal to my site because th
+[2/2]       14114ms (r0/g14114)  9091tok ctx=10 1069c Can you help me understand how to enable gue
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 4
+  judge 1/2  judge 2/2
+
+[summary] n=2  err=0
+  Factuality      1.000
+  ContextRecall   1.000
+  Groundedness    1.000
+  judge tokens    in=65080 out=718 total=65798
+  retrieval_hit   1.000
+  retrieval_recall1.000
+  F1              0.386
+  escalated       0  would_escalate 0  truncated 0
+  avg tokens      9242
+  avg latency     20997 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\38_p60v2_ab\armB_v4_7_struct_retry.jsonl

@@ -1,0 +1,1063 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>WixQA ExpertWritten 前 20 题 · 问题与回答</title>
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#f6f7f9;color:#1c2330;font:15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:24px;margin:0 0 6px}.sub{color:#5c6675;font-size:13px;margin-bottom:20px}
+.note{background:#fff;border:1px solid #e3e7ee;border-left:4px solid #4a72d6;border-radius:8px;padding:14px 18px;margin-bottom:22px;font-size:13.5px}
+.note b{color:#2b3a55}.note code{background:#eef1f6;padding:1px 5px;border-radius:4px}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:10px;padding:16px 18px;margin-bottom:14px;box-shadow:0 1px 2px rgba(20,30,50,.04)}
+.head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.n{background:#2b3a55;color:#fff;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+.zh{font-weight:650;font-size:15.5px}
+.q{color:#3c4655;font-size:13.5px;margin:8px 0 10px;font-style:italic}
+.m{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#5c6675;margin-bottom:8px}
+.b{border-radius:5px;padding:1px 7px;font-weight:600;color:#fff}
+.b-g{background:#2f8a5b}.b-o{background:#c98520}.b-r{background:#c05252}.b-n{background:#9aa3af}
+details{margin-top:8px}summary{cursor:pointer;color:#2b5ca8;font-size:13px;font-weight:600;outline:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.box{background:#fafbfd;border:1px solid #e6eaf1;border-radius:7px;padding:10px 12px}
+.box h4{margin:0 0 6px;font-size:12.5px;color:#4a5568;letter-spacing:.04em}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font:12.5px/1.6 "Segoe UI",Consolas,monospace;color:#253044}
+</style></head><body><div class="wrap">
+<h1>WixQA · ExpertWritten 前 20 题</h1>
+<div class="sub">问题 = 真实顾客工单 · 金标答案 = 专家手写 · 模型回答 = agent 13 实测输出</div>
+<div class="note">
+<b>数据口径：</b>题目取自 <code>wixqa_expertwritten</code> 的 <code>0000–0019</code>（全量 200 题中的前 20 题）。
+「金标答案」是数据集里的标准答案 <code>gold_answer</code>，「模型回答」是 <code>out/a13_ew200.jsonl</code> 里 qwen-flash 实际生成的 <code>answer</code>（旧配置：4000 字上下文 / qwen-max 评审）。
+<b>论文不是题目也不是知识库</b>：WixQA 论文只提供这套考卷、评分口径和基线分；Agent 检索的是 Wix 帮助中心 6221 篇文章 <code>wix_kb_corpus</code>。
+Agent 扮演的是客服，提问的才是顾客。<br>
+<b>分数：</b>F = Factuality（答案是否符合金标），CR = Context Recall（上下文是否够用），G = Groundedness（是否超出检索内容），均为 0–1 的评委打分，不是「成功率」。
+</div>
+<div class="card">
+<div class="head"><span class="n">01</span><span class="zh">Wix Payments 账户还在验证时能否先收款</span></div>
+<div class="q">Q: Can I start accepting payments on my site while my Wix Payments account is still under verification?</div>
+<div class="m"><span>F <span class="b b-o">0.60</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0000</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>You can start accepting payments on your site using [Wix Payments](https://support.wix.com/en/article/about-wix-payments) almost immediately. However, we need to verify your identity before your account can be fully activated.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Yes, you can start accepting payments on your site even while your Wix Payments account is under verification.  
+
+However, **you cannot receive payouts to your bank account** until your account setup and verification are fully completed.  
+
+### Key Points:
+- ✅ **You can accept payments**: Customers can complete their purchases and pay using your site.
+- ❌ **No payouts yet**: You won’t be able to receive money in your bank account until verification is complete.
+- ⏳ **30-day deadline**: You must complete the verification process within 30 days of your first transaction. If not, your account will be suspended.
+- 📌 **60-day rule**: If you don’t complete setup within 60 days, any previous transactions will be refunded to customers.
+
+👉 To avoid delays:  
+Go to **Accept Payments** in your dashboard → Click **Complete Setup** → Finish verifying your identity and business details (e.g., upload ID, bank statement).
+
+Once verified, your account will go from “Accepting Payments” to “Active,” and you’ll start receiving weekly payouts.
+
+Need help? Contact [Wix Customer Care](https://support.wix.com/) for support.</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">02</span><span class="zh">咨询 17 美元年付高级套餐的购买与包含内容</span></div>
+<div class="q">Q: I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?</div>
+<div class="m"><span>F <span class="b b-g">0.90</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.82</span></span><span>检索全命中 ✓</span><span>expertwritten-0001</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>When you purchase a yearly Premium plan, the free domain voucher is not immediately visible at checkout. Instead, the voucher becomes available after you complete the purchase of the plan. You can then claim the voucher by visiting the [Premium Vouchers page](https://manage.wix.com/account/vouchers?referralAdditionalInfo=%7Btheir) in your Wix account. The voucher is valid for two months from the date of purchase, and you can use it to register a domain for free for one year. If you have already purchased the plan and still do not see the voucher, ensure that you meet all eligibility criteria, such as not having purchased a monthly plan or a domain prior to the plan. If issues persist, you can [contact Wix Customer Care](https://support.wix.com/en/article/contacting-wix-customer-care-for-support) for further assistance.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Great question! Here’s how it works:
+
+The **free 1-year domain voucher** is automatically applied **after** you purchase a **yearly Premium or Studio plan** — but only if you’re on a **yearly billing cycle** (not monthly).
+
+Here’s what you should do:
+
+1. **Purchase the yearly Premium plan ($17/month, billed annually)** — this is key.
+2. Once your plan is active, go to your **Wix account &gt; Premium Vouchers**.
+3. You’ll see the free domain voucher there — click **Claim Voucher** within **2 months** of purchase.
+4. Then, when you buy a domain (or transfer one to Wix), apply the voucher during checkout.
+
+👉 **Important**: The voucher does **not** appear at checkout during the initial plan purchase. It’s issued afterward and must be claimed manually in your account.
+
+✅ So yes — **purchase the yearly plan first**, then claim the voucher from your account within 2 months.
+
+If you’ve already purchased the plan and still don’t see the voucher, let me know and I’ll check your account status!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">03</span><span class="zh">升级邮箱套餐需要多少钱</span></div>
+<div class="q">Q: I&#x27;m want to know how much it would cost to upgrade my email plan.</div>
+<div class="m"><span>F <span class="b b-g">0.90</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0002</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To upgrade your email marketing plan:
+[Go to Email Marketing](https://www.wix.com/my-account/site-selector/?buttonText=Email%20Marketing%20Dashboard&amp;title=Select%20a%20Site&amp;autoSelectOnSingleSite=true&amp;actionUrl=https://www.wix.com/dashboard/%7B%7BmetaSiteId%7D%7D/shoutout/) in your site&#x27;s dashboard.  Under Monthly Balance click Upgrade.
+  Choose a plan that works best for you and checkout.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>To help you find the cost of upgrading your email marketing plan, here’s what you need to do:
+
+1. **Go to Email Marketing** in your Wix site dashboard.
+2. Under **Monthly Balance**, click **Upgrade to Send More**.
+3. You’ll see a list of available plans with their prices and features (e.g., number of emails per month, automation tools, etc.).
+4. Choose the plan that fits your needs and proceed to checkout.
+
+💡 **Tip**: The exact cost depends on:
+- How many emails you want to send per month
+- Whether you choose a monthly or yearly billing cycle (yearly plans offer savings)
+
+If you’d like, I can help compare plans based on your sending volume—just let me know how many emails you typically send each month!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">04</span><span class="zh">Wix Stores 能否卖服务而不只是实物商品</span></div>
+<div class="q">Q: I want to know if the Wix store function work for selling services instead of just physical goods</div>
+<div class="m"><span>F <span class="b b-g">0.85</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-r">0.33</span></span><span>检索全命中 ✗</span><span>expertwritten-0003</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>Wix Stores gives you all the tools you need to create a sleek, professional online store and grow your eCommerce business.
+  
+Wix Bookings, however, is an easy-to-use scheduling system that lets your members book and [pay for] (https://support.wix.com/en/article/wix-bookings-about-getting-paid-online) services online, so you can focus on managing your business. Whether you offer services like workshops, courses, or private sessions, online or in-person, Wix Bookings has you covered.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Yes, Wix Stores can be used to sell services—not just physical goods! While it&#x27;s primarily designed for products, you can adapt it to offer services like:
+
+- **Consultations** (e.g., coaching, legal advice)  
+- **Classes or workshops** (e.g., fitness sessions, online courses)  
+- **Creative services** (e.g., graphic design, photography)  
+
+### How to Sell Services on Wix Stores:
+1. **Create a service as a product**: In your Wix Store, add a product and set it as a &quot;service&quot; (no shipping needed).
+2. **Set pricing**: Use fixed pricing or variable pricing based on duration or scope.
+3. **Use Wix Bookings** (recommended): For better scheduling and management of time-based services, pair Wix Stores with **Wix Bookings**. This lets customers book appointments directly, choose dates/times, and pay online—all in one place.
+
+💡 *Tip:* If you&#x27;re selling services that require scheduling, **Wix Bookings** is the ideal solution—it integrates seamlessly with Wix Stores and offers features like calendar sync, reminders, and payment collection.
+
+So yes—Wix Stores works great for services, especially when combined with Wix Bookings for a full-service booking and payment experience! Let me know if you’d like help setting it up. 😊</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">05</span><span class="zh">给服务方案/套餐价格添加折扣</span></div>
+<div class="q">Q: How can I add discounts to my service prices when customers pay for a plan?</div>
+<div class="m"><span>F <span class="b b-g">0.90</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.98</span></span><span>检索全命中 ✓</span><span>expertwritten-0004</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To add discounts to your service prices when customers pay for a plan, you can create discount coupons for your pricing plans. You can choose to offer a price discount or a percentage discount coupon. You can also choose whether your discount coupons apply to a specific plan or to all your pricing plans. Your clients redeem the coupon at checkout to take advantage of the discounted plans. Note: Discount coupons for Pricing Plans cover the plans themselves, but not any setup fees you may have enabled. To create discount coupons for your pricing plans:
+
+1. Go to Pricing Plans in your site&#x27;s dashboard.
+2. Click the More Actions icon at the top.
+3. Click Create a coupon.
+4. Select the type of coupon you want to offer:
+   - $ Discount: Offer a fixed monetary discount amount.
+   - % Discount: Offer a percentage discount.
+5. Enter the Coupon code clients use to redeem the coupon.
+6. Enter the Coupon name for your own records.
+7. Click the Apply to drop-down and choose the relevant pricing plan(s):
+   - All plans: This is applied to all your available pricing plans.
+   - Specific plan: Click the Pricing plan drop-down and select the relevant plan.
+8. Choose how the coupon works with your pricing plans:
+   - First billing cycle: The coupon offers a one-time discount at the start of the pricing plan.
+   - All billing cycles: The coupon offers a recurring discount, every time your client is charged.
+   - Custom: You choose how your coupons work with recurring payments (e.g. give a discount for the first 4 billing cycles).
+9. Select the dates the coupon is valid between.
+10. (Optional) Select the Limit the total number of uses for this coupon checkbox and enter the number of times the coupon can be used.
+11. (Optional) Select the Limit to one use per customer checkbox if you want clients to be able to use the coupon only one time.
+12. Click Create Coupon.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>You can add discounts to your service prices when customers pay for a plan by creating **discount coupons** in the Pricing Plans app. Here’s how:
+
+### ✅ Steps to Add Discounts:
+1. Go to **Pricing Plans** in your Wix site’s dashboard.
+2. Click the **More Actions** icon (⋯) at the top.
+3. Select **Create a coupon**.
+
+### 🎯 Choose Your Discount Type:
+- **$ Discount**: Offer a fixed amount off (e.g., &quot;$20 off&quot;).
+- **% Discount**: Offer a percentage off (e.g., &quot;20% off&quot;).
+
+### 🔗 Apply the Coupon:
+- **All plans**: The discount applies to every pricing plan you offer.
+- **Specific plan**: Choose one plan to apply the discount to (e.g., only your Gold Membership).
+
+### 📆 Set Discount Duration &amp; Usage:
+- **When it applies**:
+  - *First billing cycle*: One-time discount on the first payment.
+  - *All billing cycles*: Recurring discount for every payment.
+  - *Custom*: Specify how many billing cycles the discount lasts (e.g., first 4 months).
+- **Valid dates**: Set start and end dates for the coupon.
+- **Usage limits** (optional):
+  - Limit total uses (e.g., 50 times).
+  - Allow only one use per customer.
+
+### 💡 Important Notes:
+- Discounts apply to the **plan price only**, not setup fees (if enabled).
+- Customers redeem the coupon at checkout using the code you create.
+
+### 📣 Share the Coupon:
+After creating, go to **Coupons** under Marketing &amp; SEO to:
+- Send via email campaign.
+- Share directly through Wix Inbox.
+
+&gt; ✅ Tip: Use this to promote trial plans, encourage sign-ups, or reward loyal clients!
+
+Let me know if you’d like help crafting a coupon message or setting up a time-limited offer!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">06</span><span class="zh">调整 CMS 集合内项目的显示顺序</span></div>
+<div class="q">Q: I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.</div>
+<div class="m"><span>F <span class="b b-o">0.57</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.97</span></span><span>检索全命中 ✗</span><span>expertwritten-0005</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To change the order of items within a CMS collection on your Wix site, you should follow these steps:
+
+1. Go to the CMS in your site&#x27;s dashboard or editor.
+2. Click on the relevant collection.
+3. If you have multiple collection views, select the view you want to sort items in.
+4. Click &#x27;Sort&#x27; at the top of your collection.
+5. Click &#x27;+ Add a Sort&#x27;.
+6. Choose the field you want to sort by from the &#x27;Sort by&#x27; drop-down menu.
+7. Select the sorting order (e.g., A-Z, Low-High, Oldest-Newest).
+8. Click &#x27;Add Sort&#x27;.
+9. To apply this order to your live site, enable the &#x27;Mirror on Site&#x27; toggle at the top of the collection.
+
+If these steps did not work, ensure that the &#x27;Mirror on Site&#x27; feature is enabled, as this is necessary for the order in your collection view to be reflected on your live site. Additionally, check if there are any sort conditions added to datasets, as these can override the order set in your mirrored collection view. For more detailed guidance, you can refer to the [Wix support article on mirroring item order](https://support.wix.com/en/article/cms-mirroring-the-order-of-items-in-your-collection-to-your-sites-connected-elements).</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Hi there! I&#x27;m sorry the steps didn’t work for you — let’s get this sorted quickly.
+
+Here’s a clear, step-by-step guide to **change the order of items in your Wix CMS collection**:
+
+### ✅ Step-by-Step: Reorder Items in Your CMS Collection
+
+1. **Go to your site’s dashboard** → Click **CMS** (in the left menu).
+2. Select the **collection** you want to edit.
+3. At the top, make sure you’re in **Table view** (not List or Gallery).  
+   *(This is required to reorder items manually.)*
+4. Click the **Reorder icon** (three horizontal lines) next to any item.
+5. Drag and drop the items into your desired order.
+6. Once done, click **Save** at the top right.
+
+&gt; 🔔 **Important**: If you&#x27;re using **&quot;Mirror on Site&quot;**, the order will only reflect on your live site if **no dataset sort conditions are applied**. If you have a sort set in the dataset (e.g., by date or name), that will override your manual order.
+
+---
+
+### 🛠️ Troubleshooting Tips:
+- ❌ Can&#x27;t drag items? Make sure you&#x27;re in **Table layout**.
+- ❌ Changes not saving? Check that you’re logged in as an **admin or editor** with full permissions.
+- ❌ Still not working? Try clearing your browser cache or using a different browser (like Chrome or Firefox).
+
+---
+
+If none of this helps, could you share:
+- What type of collection it is (e.g., custom, Wix Stores, Blog)?
+- Are you using &quot;Mirror on Site&quot;?  
+- Any error messages?
+
+I’ll help you troubleshoot further! 😊</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">07</span><span class="zh">酒店 App 与 iCal 日历链接同步以支持预订</span></div>
+<div class="q">Q: How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?</div>
+<div class="m"><span>F <span class="b b-r">0.30</span></span><span>CR <span class="b b-o">0.50</span></span><span>G <span class="b b-o">0.73</span></span><span>检索全命中 ✗</span><span>expertwritten-0006</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To sync your hotel app with your calendars using an iCal link, you can import reservations from external services like Airbnb, HomeAway, and VRBO to your Wix Hotels reservation calendar. This is a one-way sync from iCal to the Wix Calendar.
+To import your external calendar - 
+  1. [Locate your iCal URL.] (https://support.wix.com/en/article/finding-your-ical-url)
+  2. [Go to your dashboard.] (https://support.wix.com/en/article/accessing-your-sites-dashboard)
+  3. Click the Hotels tab.
+  4. Click to expand the Reservations tab.
+  5. Select iCal.
+  6. Click the Choose Type drop-down menu and select a room type.
+  7. Paste your iCal URL into the URL field. 
+  8. (Optional) Click Add Calendar to add another room type and paste the iCal URL in the URL field.
+  9. Click Save.
+Please note that - 
+  * You can only import from services that allow you to export your calendar in iCal format.
+  * The sync is one way only, from iCal to the Wix Calendar.
+  * If you have multiple room types, you must add a different iCal URL for each room type.
+  * Imported rates do not appear in the calendar. Rates can be viewed by clicking on the reservation in the calendar and scrolling down to the Payment Details section.
+  * This feature is not compatible with the Wix Hotels Channel Manager. If you want to connect the Channel Manager please delete all the URLs in this tab before doing so.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>To sync your Wix Hotels by HotelRunner calendar with external calendars (like iCal) so visitors can book available dates on your site, follow these steps:
+
+### ✅ Step 1: Set Up Your Rooms in Wix Hotels by HotelRunner
+Ensure your rooms are set up with correct availability and rates in the **Channel Manager** section of your Wix Hotels by HotelRunner dashboard.
+
+### ✅ Step 2: Connect to an External Channel (e.g., Airbnb, VRBO, HomeAway)
+Since you want visitors to book via your site using synced availability, you’ll use **iCal integration** to share your calendar with platforms like:
+- Airbnb
+- VRBO
+- HomeAway
+
+&gt; 🔗 *Note:* This is a **one-way sync** — availability flows from Wix Hotels by HotelRunner to the external platform. Rates and bookings do **not** sync back.
+
+#### For example: Connecting to VRBO (or Airbnb/HomeAway)
+1. Go to **Channel Manager** in your Wix Hotels by HotelRunner dashboard.
+2. Click **Connect** next to **VRBO** (or Airbnb/HomeAway).
+3. Select **Send** for each room you want to display on the channel.
+4. Click **Copy** next to each room’s iCal URL.
+
+### ✅ Step 3: Import the iCal Link into the External Platform
+Now, log in to the external platform (e.g., VRBO, Airbnb, or HomeAway):
+
+#### To import the calendar:
+1. Log in to your account (e.g., [VRBO](https://www.vrbo.com), [Airbnb](https://www.airbnb.com), or [HomeAway](https://www.homeaway.com)).
+2. Go to **Calendar** &gt; **Import/Export Calendar**.
+3. Paste the iCal URL you copied from Wix.
+4. Give it a name (e.g., “Wix Hotels by HotelRunner”) and click **Import**.
+5. Repeat for all rooms.
+
+&gt; 📌 Once imported, your availability will appear on that platform — and visitors can see real-time availability on your site if you’ve added the **Hotel Availability Calendar**.
+
+### ✅ Step 4: Add the Booking Calendar to Your Site
+To let visitors view and book available dates directly on your website:
+
+1. Open your **Wix Editor**.
+2. Click the **Wix Hotels app**.
+3. Go to **Settings** → **Add-Ons tab**.
+4. Click **Add to Site** under **Calendar**.
+5. Choose the page where you want the calendar to appear (e.g., Home or Booking page).
+6. Drag and drop the calendar onto your page.
+
+👉 Visitors can now:
+- View available dates.
+- Select a room type.
+- Book directly through your site (if bookings are enabled).
+
+---
+
+### ⚠️ Important Notes:
+- **No automatic booking sync**: Any reservations made on Airbnb/VRBO must be **manually added** to your Wix Hotels by HotelRunner calendar.
+- **Manage rates &amp; restrictions** on the external platform (Airbnb/VRBO/etc.), not in Wix.
+- Avoid using both **iCal sync** and **Channel Manager** at the same time — this can cause overbooking issues.
+
+---
+
+If you&#x27;re unsure which version of Wix Hotels you’re using, check here: [How to Check Your Wix Hotels Version](https://support.wix.com/en/article/wix-hotels-how-to-check-your-version)
+
+Let me know which platform (Airbnb, VRBO, etc.) you&#x27;re connecting to, and I can walk you through the exact steps!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">08</span><span class="zh">添加 TXT 记录验证域名（Google Workspace）</span></div>
+<div class="q">Q: I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?</div>
+<div class="m"><span>F <span class="b b-g">1.00</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.98</span></span><span>检索全命中 ✓</span><span>expertwritten-0007</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To verify your domain with Google Workspace by adding a TXT record, you need to manage your DNS settings with your domain host, not Wix, since your domain is connected via pointing. Follow these steps:
+
+1. Log in to your domain host account where your DNS records are managed.
+2. Add the TXT record provided by Google Workspace to your domain&#x27;s DNS settings.
+3. After adding the TXT record, return to the Google Admin Console and click &#x27;Verify&#x27;.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Since your domain is connected to Wix via **pointing**, you must add the TXT record through your **domain host** (not in Wix), because Wix doesn’t manage your DNS records when using pointing.
+
+Here’s what to do:
+
+1. **Log in to your domain host’s account** (e.g., GoDaddy, Namecheap, etc.).
+2. Go to your DNS settings for the domain.
+3. Add a new **TXT record** with the following:
+   - **Host/Name**: Leave blank or enter `@` (depending on your host)
+   - **Value/Text**: Paste the full TXT value provided by Google Workspace
+   - **TTL**: Use default (usually 3600)
+
+&gt; 💡 *Tip: If you&#x27;re unsure how to add a TXT record, check your domain host’s help center (e.g., &quot;How to add a TXT record in GoDaddy&quot;).*
+
+4. Save the changes.
+5. Wait **10–15 minutes**, then return to your Google Admin Console and click **Verify** again.
+
+✅ Once the TXT record propagates globally, Google will verify your domain ownership.
+
+&gt; ⚠️ Important: If you still get an error after 15 minutes, double-check that:
+&gt; - The TXT record is correct (no typos)
+&gt; - You added it at your domain host (not in Wix)
+&gt; - The record has fully propagated (use [whatsmydns.net](https://www.whatsmydns.net) to check)
+
+Let me know your domain host (e.g., GoDaddy, Namecheap), and I can guide you step-by-step!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">09</span><span class="zh">旧邮箱无法登录时如何改密码</span></div>
+<div class="q">Q: I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.</div>
+<div class="m"><span>F <span class="b b-o">0.78</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0008</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>If you&#x27;ve previously added a Recovery Phone Number to your Wix account, you can get a one-time SMS code sent to your mobile phone to recover your Wix account.
+  To recover your account:
+  1. Go to the Wix Log In page. (https://users.wix.com/signin)
+  2. Click Forgot Email?.
+  3. Select Can&#x27;t access my login email.
+  4. Click Next.
+  5. Enter the email address associated with your Wix account. 
+  6. Click Next.
+  7. Select Send me a code to my phone number ending with XXXX and click Next.
+  8. Enter the one-time verification code sent to your phone under Enter code here.
+  9. Click Verify.
+  10. Enter a new password and retype it.
+  11. Click Save New Password. 
+  
+  After you recover your account, you should change the email address of your account (https://support.wix.com/en/article/changing-the-email-address-of-your-wix-account) to one that you are able to access.
+  To change your email address:
+  1. Go to Account Settings in your Wix account.
+  2. Click the Account email field.
+  3. Enter your Wix account password in the pop-up.
+  4. Enter your new account email address.
+  5. Retype your new email account email address to confirm it.
+  6. Click Next.
+  7. Check your email account for an email from Wix.
+  8. Copy the 6-digit confirmation code.
+  9. Go back to Account Settings in your Wix account.
+  10. Paste the code into the pop-up.
+  11. Click Submit.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Great news — since you have a recovery phone number added to your Wix account, you can recover access even if you can’t access your old email.
+
+Here’s how to reset your password using your recovery phone number:
+
+### ✅ Steps to Recover Your Account via Phone:
+1. Go to the [Wix Sign In page](https://www.wix.com/login).
+2. Click **&quot;Forgot Password?&quot;**.
+3. Select **&quot;Can&#x27;t access my login email&quot;**.
+4. Enter the **email address associated with your Wix account** (even if you can’t access it) and click **Next**.
+5. Choose: **&quot;Send me a code to my phone number ending with XXXX&quot;**.
+6. Enter the **one-time verification code** sent to your phone via SMS.
+7. Once verified, you’ll be able to **set a new password**.
+
+&gt; 💡 Tip: After recovering your account, consider updating your email address to one you can access, and keep your recovery phone number up to date for future security.
+
+If you don’t receive the code, check your phone’s spam or blocked messages, or try resending it. If issues persist, reply here and I’ll help troubleshoot further!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">10</span><span class="zh">站点后台找不到连接 PayPal 的选项</span></div>
+<div class="q">Q: I couldn’t link PayPal to my site because the option to connect to PayPal was not available. I confirmed that I have a PayPal Business account and adjusted my business location in the Wix dashboard.</div>
+<div class="m"><span>F <span class="b b-g">0.82</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-o">0.63</span></span><span>检索全命中 ✓</span><span>expertwritten-0009</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>There are 2 main reasons for payment providers not appearing in the Accept Payments tab:
+  
+  1. Different payment providers are available in different locations. PayPal is available in around 200 countries. Please check the following link to make sure PayPal is available in your location: [visit PayPal] (https://www.paypal.com/pn/webapps/mpp/country-worldwide).
+  
+  
+  2. If you began onboarding with Wix Payments, you may have selected a prohibited product or service. If so, this may remove the option to onboard with other payment providers who prohibit similar items. 
+  
+  For more information, please see [our checklist for restricted products &amp; services when setting up your payments] (https://support.wix.com/en/article/checking-for-restricted-products-services-when-setting-up-your-payments).
+  
+  If you mistakenly completed a CBD declaration, or selected a restricted product/service, please contact [Wix Customer Care] (https://www.wix.com/contact).</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>I&#x27;m sorry you&#x27;re having trouble connecting PayPal to your Wix site.
+
+As of March 7, 2022, **Wix no longer supports PayPal payments for businesses based in Russia**, and this may also affect availability in certain other regions due to compliance or regional restrictions.
+
+Even if you have a PayPal Business account and your business location is correct, the &quot;Connect PayPal&quot; option may be unavailable if:
+- Your business location is in a region where PayPal integration is not supported.
+- Your account was flagged during onboarding (e.g., due to restricted products/services).
+- You previously completed a CBD declaration or selected a prohibited product/service that blocks third-party payment providers.
+
+**Next Steps:**
+Since the issue isn’t something you can resolve through standard troubleshooting, I recommend reaching out directly to **Wix Customer Care**. They can:
+- Check your account status.
+- Confirm whether PayPal is available in your current region.
+- Perform a manual fix if needed.
+
+👉 [Contact Wix Customer Care here](https://support.wix.com/en/contact-us)
+
+They’ll be able to provide specific guidance based on your account and location. Let me know if you&#x27;d like help drafting a message to them!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">11</span><span class="zh">忘记第二个企业 Gmail 账号的密码</span></div>
+<div class="q">Q: I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?</div>
+<div class="m"><span>F <span class="b b-o">0.67</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-o">0.50</span></span><span>检索全命中 ✓</span><span>expertwritten-0010</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To reset the password for your second Gmail account for business, you can follow these steps using your Google Workspace Admin account:
+
+1. Sign in to your [Google Admin account](https://admin.google.com/).
+2. Click on **Users** to view all users in your organization.
+3. Hover over the user account for which you want to reset the password and click the **Reset password** icon.
+4. You can choose to automatically generate a new password or manually enter a new password.
+5. Click **Reset** to apply the changes.
+6. Optionally, you can copy the new password to share it with the user or email it directly to them.
+
+For more detailed instructions, you can refer to the [Google Workspace: Resetting a Workspace User&#x27;s Password](https://support.wix.com/en/article/google-workspace-troubleshooting-login-issues#resetting-a-users-password) guide. If you encounter any issues, ensure you are logged in with your admin account and have the necessary permissions to reset user passwords.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Yes, I can help you reset the password for your second Gmail account (which is part of your Google Workspace business email) using your admin account.
+
+Since you&#x27;re the **admin**, you can reset any user’s password in your Google Workspace account — including a second business Gmail account.
+
+Here’s how to do it:
+
+### ✅ Steps to Reset Your Second Business Gmail Account Password:
+1. Go to your **Wix account**.
+2. Navigate to **Business Email**.
+3. Find the **second Gmail account** (the one you forgot the password for).
+4. Click the **Show More** icon (⋯) next to that email address.
+5. Select **Manage at Google**.
+6. Sign in to your **Google Workspace Admin account** (make sure you’re signed in with the admin email).
+   - If you&#x27;re already signed in to another Google account, click your profile picture or initial in the top-right corner and switch to your admin account.
+7. Once in the **Google Admin Console**, go to:
+   - **Users** &gt; **All users**
+8. Find the user associated with the second Gmail account.
+9. Click the **Reset password** icon (usually a key or pencil symbol).
+10. Choose one of the following:
+    - ✅ **Automatically generate a password** (recommended): Let Google create a secure password.
+    - ❌ Or **enter a custom password** (if you want to set your own).
+11. (Optional) Check **&quot;Ask for a password change at the next sign-in&quot;** if you want the user to set a new password after logging in.
+12. Click **Reset**.
+13. (Optional) Click **Click to copy password** to copy it, or select **Email Password** to send it directly to the user’s email (or your recovery email).
+
+&gt; 💡 Tip: After resetting, the user can log in with the new password. You can also share the password securely via email or messaging.
+
+---
+
+### 🔐 Need Help Signing In?
+If you’re still having trouble accessing the admin console:
+- Make sure you’re using the correct admin email.
+- Try signing in directly at [admin.google.com](https://admin.google.com).
+- Clear your browser cache or try a different browser.
+
+Let me know if you’d like step-by-step screenshots or help finding the right section in the admin console!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">12</span><span class="zh">编辑器里建了页面但线上站点不显示</span></div>
+<div class="q">Q: I have created pages in the Wix editor, but they are not showing up on the live site even though I have hit publish. I have made sure the pages are not hidden and they are published, but they are still not showing up on the live site.</div>
+<div class="m"><span>F <span class="b b-r">0.23</span></span><span>CR <span class="b b-o">0.75</span></span><span>G <span class="b b-o">0.60</span></span><span>检索全命中 ✗</span><span>expertwritten-0011</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>If your pages are not showing up on the live site even after publishing, here are some steps you can take to troubleshoot the issue:
+  
+  1) If you are receiving any errors while publishing please review this [article](https://support.wix.com/en/article/wix-editor-publishing-issues) for more information. 
+  2) Make sure you are using a supported browser. Outdated browsers can cause rendering issues. [Check supported browsers](https://support.wix.com/en/article/supported-browsers).
+  3) If the issue persists, use the [Wix Technical Assistant](https://support.wix.com/en/article/wix-technical-assistant) for further troubleshooting.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>If your pages are not showing up on the live site even after publishing, here are the most common causes and solutions:
+
+### 1. **Check if the Page is Set to &quot;Noindex&quot;**
+Even if a page is published, it may be set to **&quot;noindex&quot;**, which prevents search engines from indexing it — and sometimes affects visibility.
+
+✅ **Fix:**
+- Go to your **Site’s SEO Settings** (in the Dashboard).
+- Under **Search Engine Optimization (SEO)**, make sure the toggle for **&quot;Let search engines index your site&quot;** is **ON**.
+- For individual pages: Open the page in the Editor → Click **Settings** → Ensure **&quot;Allow search engines to index this page&quot;** is enabled.
+
+&gt; 🔍 Tip: If you’ve set a page to “noindex,” it won’t appear in search results or sometimes in navigation unless accessed via direct link.
+
+---
+
+### 2. **Verify the Page is Added to Your Site Menu**
+Pages must be added to your **site menu** to appear in navigation.
+
+✅ **Fix:**
+- In the Wix Editor, go to **Menus &amp; Pages** (left sidebar).
+- Make sure the page appears in your menu list.
+- If it&#x27;s missing, drag it into the menu.
+- Then **publish again**.
+
+&gt; 📌 Note: You can hide a page from the menu but still keep it accessible via direct URL — but if it’s hidden *and* noindex, it won’t show up at all.
+
+---
+
+### 3. **Clear Browser Cache &amp; Check Live Site Again**
+Sometimes, your browser shows outdated content due to cached data.
+
+✅ **Fix:**
+- Press **Ctrl + F5** (or **Cmd + Shift + R** on Mac) to force-refresh the live site.
+- Try opening your site in an **incognito/private window** to rule out caching issues.
+
+---
+
+### 4. **Wait for Propagation (if using custom domain)**
+If you’re using a **custom domain**, it can take up to **48 hours** for changes to fully appear online after publishing.
+
+✅ **Fix:**
+- Wait 24–48 hours if you recently connected your domain.
+- Test with your free Wix URL: `yoursite.wixsite.com/your-site-name` — if it appears there, the issue is domain propagation.
+
+---
+
+### 5. **Check Site History – Did Someone Else Edit It?**
+If you&#x27;re working with collaborators, someone might have overwritten your changes.
+
+✅ **Fix:**
+- Go to **Site History** (in the Editor → top toolbar).
+- Look through past versions to see if your page was deleted or modified.
+- Restore a version where the page existed.
+
+---
+
+### 6. **Confirm You Published After Adding the Page**
+You must publish **after** adding or editing a page.
+
+✅ **Fix:**
+- Double-check that you clicked **Publish** *after* creating the page.
+- Even if you saved earlier, **saving ≠ publishing**.
+
+---
+
+### ✅ Final Checklist:
+| Step | Done? |
+|------|-------|
+| Page is in the menu? | ☐ |
+| Page is set to &quot;index&quot;? | ☐ |
+| Published after adding the page? | ☐ |
+| Checked live site in incognito mode? | ☐ |
+| Waiting for domain propagation (custom domain)? | ☐ |
+
+---
+
+If none of these help, please:
+- Share your site URL (free Wix URL is fine).
+- Let us know if you’re using a custom domain.
+- Mention whether the page appears in the editor but not live.
+
+We’ll help you troubleshoot further!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">13</span><span class="zh">款项迟迟未到银行账户</span></div>
+<div class="q">Q: I have not received my payment in my bank account yet.</div>
+<div class="m"><span>F <span class="b b-g">0.83</span></span><span>CR <span class="b b-o">0.70</span></span><span>G <span class="b b-g">0.90</span></span><span>检索全命中 ✓</span><span>expertwritten-0012</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>If you have not received your payment in your bank account yet, there are several steps you can take to troubleshoot the issue:
+
+1. **Check Verification Status**: Ensure that your Wix Payments account is successfully verified. Incomplete verification can delay payouts. You can learn more about the verification process [here](https://support.wix.com/en/article/wix-payments-verification-process).
+
+2. **Review Bank Details**: Verify that the bank details associated with your Wix Payments account are correct. Incorrect bank details can cause payouts to fail. You can update your bank details by following the steps outlined [here](https://support.wix.com/en/article/failed-payout-in-wix-payments).
+
+3. **Check Payout Schedule**: Confirm your payout schedule (daily, weekly, or monthly) and allow 3-5 business days for the funds to appear in your bank account after the payout is sent. More information on payout schedules can be found [here](https://support.wix.com/en/article/changing-your-wix-payments-payout-schedule).
+
+4. **Look for Failed Payouts**: Check your Wix Payments dashboard for any failed payouts. If a payout has failed, it will be marked as &#x27;Failed&#x27; and placed on hold until the issue is resolved. Instructions for resolving failed payouts are available [here](https://support.wix.com/en/article/failed-payout-in-wix-payments).
+
+5. **Payouts on Hold**: If there is an issue blocking your payout, it may be on hold. You can view the reason for the hold and instructions for resolving it in your Wix Payments dashboard. More information on payouts on hold can be found [here](https://support.wix.com/en/article/payouts-on-hold).
+
+If you have checked all the above and still have not received your payment, consider reaching out to Wix support for further assistance.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Hi there! I&#x27;m sorry to hear you haven&#x27;t received your payment yet. Let’s get this sorted out for you.
+
+First, please check the following:
+
+1. **Payout Schedule &amp; Status**  
+   - Go to your Wix Payments dashboard → Payouts.  
+   - Check if your payout is **Scheduled** or **Sent**. If it&#x27;s still *Scheduled*, it may be waiting for the next payout cycle (daily, weekly, or monthly).  
+   - If it&#x27;s *Sent*, it should arrive in your bank account within **3–5 business days**.
+
+2. **Bank Account Details**  
+   - Make sure your bank details are correct and match your Wix Payments account exactly (name, account number, routing number). Incorrect details can cause delays or failed payouts.
+
+3. **Payout on Hold?**  
+   - If your payout shows as *Failed* or *On Hold*, click on it to see the reason. Common causes include:
+     - Incorrect bank details
+     - Your bank not accepting EFT/ACH transfers
+     - Unresolved verification issues
+
+4. **First Payout?**  
+   - If this is your first payout, it typically takes about **7 days** after your first payment before the funds are processed and sent.
+
+👉 **Next Step:**  
+If everything looks correct and you’ve waited beyond 3–5 business days after the payout was sent, please share:
+- The payout date  
+- The amount  
+- A screenshot (if possible) of your Payouts page showing the status  
+
+I’ll help you investigate further right away! 💬</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">14</span><span class="zh">为员工设置自定义工作时段</span></div>
+<div class="q">Q: I need assistance with creating custom hours for a staff member in the work schedule.</div>
+<div class="m"><span>F <span class="b b-g">0.93</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0013</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>Creating custom hours for a staff member:
+
+You can change a staff members&#x27; working hours from the [Staff](https://manage.wix.com/account/site-selector/?actionUrl=https%3A%2F%2Fwww.wix.com%2Fdashboard%2F%7BmetaSiteId%7D%2Fbookings%2Fstaff%3FreferralInfo%3Dsidebar&amp;title=Select+a+Site&amp;primaryButtonText=Manage+Staff) tab in your site&#x27;s dashboard, or from the Wix app on your mobile device. This is useful for creating recurring changes to a staff member&#x27;s hours now, or in the future. When you create custom hours, it overrides your default hours for that staff member. Any changes you make to your default hours do not affect staff members&#x27; custom working hours.
+
+Desktop:
+1. Go to Staff in your site&#x27;s dashboard.
+2. Hover over the relevant staff member and click Edit.
+3. Click Add Working Hours.
+4. Select a Start Date from the field provided.
+5. (Optional) Click + Set end date to make the custom work hours temporary.
+6. Click the Repeats drop-down and choose the relevant option.
+7. Click to select all relevant days of the week that the custom hours apply to.
+8. Enter the start and end times in the fields provided.
+9. Choose the relevant location from the Location drop-down.
+10. Click Save.
+
+Wix App:
+1. Go to your site in the Wix app.
+2. Tap Manage at the bottom.
+3. Tap Booking Calendar.
+4. Tap the Staff tab.
+5. Tap to select an existing staff member.
+6. Tap Add Hours next to Working Hours.
+7. Tap Continue.
+8. Tap to select the Start Date for the staff member&#x27;s new work schedule.
+9. (Optional) Tap + Set end date to make the change to the staff member&#x27;s work schedule temporary.
+10. Tap the Repeats drop-down to select how often your staff member works these hours.
+11. Select the days the staff member is available to book.
+12. Tap to select the Start Time.
+13. Tap to select the End Time.
+14. Tap to select the Location your staff member is available in.
+15. Tap Save at the top.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>No problem! Here’s how you can create custom working hours for a staff member in Wix Bookings:
+
+### **On Desktop (Website Dashboard):**
+1. Go to **Staff** in your site’s dashboard.
+2. Hover over the staff member and click **Edit**.
+3. Click **Add Working Hours**.
+4. Set the **Start Date** (and optionally, an **End Date** for temporary changes like maternity leave or holidays).
+5. Choose how often the hours repeat using the **Repeats** dropdown:
+   - Weekly
+   - Every 2 weeks
+   - Every 3 weeks
+   - Every 4 weeks
+6. Select the days of the week the staff member is available.
+7. Enter the **Start Time** and **End Time**.
+8. Choose the correct **Location** from the drop-down (if applicable).
+9. Click **Save**.
+
+&gt; ✅ *Tip:* You can add multiple custom hour blocks if the staff member works different hours or locations on different days.
+
+---
+
+### **On Mobile (Wix App):**
+1. Open the **Wix app** and go to your site.
+2. Tap **Manage** at the bottom.
+3. Tap **Booking Calendar**, then go to the **Staff** tab.
+4. Tap the staff member you want to edit.
+5. Tap **Add Hours** next to &quot;Working Hours&quot;.
+6. Tap **Continue**.
+7. Set the **Start Date** (and **End Date** if temporary).
+8. Choose the **Repeat** frequency (Weekly, Every 2/3/4 weeks).
+9. Select the days they’re available.
+10. Set the **Start Time** and **End Time**.
+11. Pick the **Location**.
+12. Tap **Save** at the top.
+
+&gt; ✅ *Tip:* Repeat steps 6–12 to add additional custom hours (e.g., different shifts or locations).
+
+---
+
+💡 **Important Notes:**
+- Custom hours override your default business hours for that staff member.
+- Changes affect appointment availability — clients will only see slots based on these custom hours.
+- You can always edit or remove custom hours later by going back into the staff member’s profile.
+
+Let me know if you’d like help setting up recurring shifts, handling temporary coverage, or checking the work schedule!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">15</span><span class="zh">为定价方案开启游客结账</span></div>
+<div class="q">Q: Can you help me understand how to enable guest checkout for my pricing plans on Wix?</div>
+<div class="m"><span>F <span class="b b-g">0.87</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.98</span></span><span>检索全命中 ✗</span><span>expertwritten-0014</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To enable guest checkout for your pricing plans on Wix, follow these steps:
+
+1. Go to your site&#x27;s dashboard and navigate to the Pricing Plans Settings.
+2. Click on the &#x27;Checkout&#x27; tab.
+3. Enable the &#x27;Guest Checkout&#x27; toggle to allow visitors to purchase plans without signing up or logging in.
+4. Click &#x27;Save&#x27; to apply the changes.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Absolutely! Here’s how you can enable **guest checkout** for your pricing plans on Wix:
+
+### ✅ Steps to Enable Guest Checkout:
+1. Go to your **Wix Dashboard**.
+2. Click on **Pricing Plans** (under the &quot;Catalog&quot; section).
+3. Select **Settings** (top right).
+4. Navigate to the **Checkout** tab.
+5. Toggle **Guest Checkout** to **On**.
+
+Once enabled, visitors can:
+- Choose a plan without signing up or logging in.
+- Complete payment as a guest.
+- Receive an email with a link to **create a member profile** and access the Members Area (if your plan includes content/services).
+
+&gt; 💡 **Note**: Guests become contacts automatically. They must create a profile to access member-only content.
+
+---
+
+### 📌 Important Notes:
+- Guest checkout is only available on the **Plans &amp; Pricing page**.
+- You cannot customize the email sent after purchase (it&#x27;s automated).
+- For recurring plans, guests still need to create a profile to continue accessing content after the first payment.
+
+Let me know if you’d like help customizing your Thank You page or managing invoices!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">16</span><span class="zh">管理预约服务所属的分类</span></div>
+<div class="q">Q: I need help managing the categories my booking services are in on my Wix website.</div>
+<div class="m"><span>F <span class="b b-g">0.93</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✗</span><span>expertwritten-0015</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To manage the categories for your booking services on your Wix website, you can follow these steps:
+
+**Creating categories**
+1. Go to Booking Services in your site&#x27;s dashboard.
+2. Click Manage Categories.
+3. Click + Add New Category.
+4. Enter the Category Name.
+5. Click Add to save.
+
+**Assigning a service to a category**
+1. Go to Booking Services in your site&#x27;s dashboard.
+2. Select the service you want to assign to a category.
+3. Click the Service category drop-down and choose the relevant category.
+4. Click Save.
+
+**Reordering your services and categories**
+- To reorder services within a category:
+  1. Select a category from the drop-down at the top.
+  2. Click and hold the drag handle next to your services to drag and drop them into your preferred order.
+
+- To reorder categories:
+  1. Click Manage Categories at the top of the list.
+  2. Click and hold the drag handle next to your categories to drag and drop them into your preferred order.
+
+**Renaming categories**
+1. Go to Booking Services in your site&#x27;s dashboard.
+2. Click Manage Categories.
+3. Hover over the category you want to rename.
+4. Click Edit Name.
+5. Enter the new category name.
+6. Click Save.
+
+**Deleting a category**
+1. Go to Booking Services in your site&#x27;s dashboard.
+2. Click Manage Categories.
+3. Hover over the relevant category.
+4. Click Delete.
+5. Choose to move services to another category or delete the category and its services.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>I’d be happy to help you manage your booking service categories on your Wix website! Here’s a quick guide to help you organize, customize, and maintain your categories effectively:
+
+---
+
+### ✅ **How to Manage Booking Service Categories in Wix Bookings**
+
+#### 1. **Create a New Category**
+- Go to **Booking Services** in your site’s dashboard.
+- Click **Manage Categories**.
+- Click **+ Add New Category**.
+- Enter a clear category name (e.g., &quot;Haircare,&quot; &quot;Tutoring,&quot; &quot;Fitness Classes&quot;).
+- Click **Add**.
+
+&gt; 💡 *Tip: Use descriptive names so clients can easily find what they’re looking for.*
+
+---
+
+#### 2. **Assign a Service to a Category**
+- Go to **Booking Services**.
+- Select the service you want to assign.
+- In the **Service category** dropdown, choose the correct category.
+- Click **Save**.
+
+&gt; ⚠️ Note: A service can only belong to **one category at a time**.
+
+---
+
+#### 3. **Reorder Your Categories &amp; Services**
+- To reorder **categories**:  
+  - Go to **Booking Services &gt; Manage Categories**.  
+  - Drag and drop categories using the handle (☰) to change their order on your site.
+
+- To reorder **services within a category**:  
+  - Select a category from the top dropdown.  
+  - Drag and drop services using the handle (☰) to set your preferred order.
+
+&gt; 📌 *You can’t reorder services across categories—only within them.*
+
+---
+
+#### 4. **Rename or Delete a Category**
+- **Rename**:  
+  - Go to **Manage Categories**.  
+  - Hover over the category → click **Edit Name** → enter new name → **Save**.
+
+- **Delete**:  
+  - Hover over the category → click **Delete**.  
+  - Choose:  
+    - ✅ **Move services to another category** (recommended if you still offer those services).  
+    - ❌ **Delete category and [x] services** (only if you no longer need them—this is permanent!).
+
+&gt; ⚠️ Warning: Deleted services cannot be recovered. Always move them first!
+
+---
+
+#### 5. **Customize What You See in the Service List**
+- In **Booking Services**, use the filters and view options:
+  - Filter by category, service type, staff member, or location.
+  - Customize columns (e.g., show price, duration, staff, location).
+  - Click **Customize Columns** (top right) to add or rearrange details.
+
+---
+
+### 🎯 Pro Tips:
+- Group similar services together (e.g., “Spa Treatments,” “Workshops”) to improve user experience.
+- Keep category names consistent and easy to understand.
+- Review your categories periodically—remove outdated ones and create new ones as your business grows.
+
+---
+
+If you’d like, I can help you:
+- Suggest a smart category structure based on your business.
+- Fix a misassigned service.
+- Reorder your list for better visibility.
+
+Just let me know what you’re offering (e.g., haircuts, coaching, fitness classes), and I’ll tailor it for you! 😊</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">17</span><span class="zh">为单个员工屏蔽某些时间段</span></div>
+<div class="q">Q: How do I block off time slots in a staff schedule for a single staff member.</div>
+<div class="m"><span>F <span class="b b-g">0.85</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0016</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To block off time slots in a staff schedule for a single staff member using Wix Bookings, you can follow these steps:
+
+1. **Using the Wix Dashboard:**
+   - Go to the [Booking Calendar](https://www.wix.com/my-account/site-selector/?buttonText=Open%20Business%20Calendar&amp;title=Select%20a%20Site&amp;autoSelectOnSingleSite=true&amp;actionUrl=https://www.wix.com/dashboard/{{metaSiteId}}/bookings/scheduler/owner/calendar?referralInfo=sidebar) in your site&#x27;s dashboard.
+   - Click **Add** or select the time slot you wish to block off on the calendar.
+   - Select **Blocked Time**.
+   - Choose the staff member whose time you want to block from the **Staff** drop-down.
+   - Enter a **Title** to explain the reason for the blocked time (optional).
+   - Select a start and end date and time.
+   - Add a note for yourself (optional).
+   - Click **Block**.
+
+2. **Using the Wix App:**
+   - Open your site in the Wix app.
+   - Tap **Manage** at the bottom.
+   - Tap **Booking Calendar**.
+   - Tap the **Add** icon.
+   - Select **Blocked time**.
+   - Add a title to your blocked time (optional).
+   - Select a start and end date and time.
+   - Add a note (optional).
+   - Tap **Save**.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>To block off time slots for a single staff member in your Wix Bookings calendar, follow these steps:
+
+1. Go to **Booking Calendar** in your site’s dashboard.
+2. Click on the specific time slot you’d like to block, or click **Add** to create a new blocked time.
+3. Select **Blocked Time**.
+4. From the **Staff** drop-down, choose the staff member whose schedule you want to block.
+5. Enter a title (e.g., &quot;Vacation&quot; or &quot;Training&quot;) and set the start and end date/time.
+6. (Optional) Add a note for yourself.
+7. Click **Block**.
+
+This will prevent clients from booking appointments during that time for that staff member.  
+
+💡 *Tip:* If you need to block time for multiple staff members at once, use the **Time Blocker app** (available in the Wix App Market).</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">18</span><span class="zh">删除 CMS 集合里的项目</span></div>
+<div class="q">Q: How can I delete items from a CMS collection?</div>
+<div class="m"><span>F <span class="b b-g">0.93</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">1.00</span></span><span>检索全命中 ✓</span><span>expertwritten-0017</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To delete an item from your CMS collection:
+
+1. Go to CMS in your site&#x27;s dashboard.
+2. Click the relevant collection.
+3. Select the checkbox next to the item you want to delete.
+   - Tip: To select multiple items at once, select the first item you want to delete, hold down the Shift key on your keyboard, and select the last item you want to delete.
+4. Click Delete.
+5. Click Delete to confirm.
+
+Note: Before deleting an item, make sure you don&#x27;t have any dynamic pages or references in another collection connected to it, as once the item is deleted, these links or references will break.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>To delete items from a CMS collection in Wix:
+
+1. Go to **CMS** in your site’s dashboard.
+2. Click on the relevant collection.
+3. Select the checkbox next to the item(s) you want to delete:
+   - To select multiple items, click the first item, hold **Shift**, then click the last item.
+4. Click **Delete** at the top right.
+5. Confirm by clicking **Delete** again.
+
+✅ **Important Notes:**
+- If you’re using **Sandbox collections**, delete the item in both the **Sandbox** and **Live** collections.
+- Before deleting, ensure the item isn’t used in dynamic pages or referenced in other collections—otherwise, links may break.
+- Syncing Sandbox doesn’t remove items from Live; they must be deleted separately.
+
+For more details, see [Deleting Items in a Collection](https://support.wix.com/en/article/cms-deleting-items-in-a-collection).</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">19</span><span class="zh">站点配置两个不同邮箱分别收订单与发通知</span></div>
+<div class="q">Q: I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.</div>
+<div class="m"><span>F <span class="b b-g">0.87</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-o">0.62</span></span><span>检索全命中 ✗</span><span>expertwritten-0018</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To set the email address for order confirmations in the Business Info section of your site&#x27;s settings, follow these steps: 
+
+1. Go to the Business Info section of your site&#x27;s settings. 
+2. Scroll down to the Location &amp; Contact Info section. 
+3. Enter an email address in the Email field. 
+
+For setting up additional business emails for different purposes, such as general inquiries, you can manage your incoming emails by setting up additional business email addresses for different parts of your company. If you own a company called Clothes by Wix, for example, and have the domain name clothesbywix.com, you can create more business emails for the different departments: info@clothesbywix.com, contact@clothesbywix.com, orders@clothesbywix.com, etc. To set up additional business emails, go to Business Email in your account, click Show User Info on the relevant account, click the More Actions icon next to the account you want to set up, select Set Up User, sign in to your Google Workspace account, enter your email address, click Next, enter your password, click Users, click Add new user, enter the user details and set a password (optional), and click Add.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Great! I can help you set up two different email addresses for your Wix site—one for order confirmations and another for general inquiries.
+
+Here’s how to do it step by step:
+
+---
+
+### ✅ **1. Set the Email Address for Order Confirmations (Business Info)**
+
+This is the email where **you receive order notifications** (e.g., when a customer places an order in your Wix Store).
+
+**Steps:**
+1. Go to your **Wix Dashboard**.
+2. Click on **Settings** (gear icon).
+3. Select **Business Info**.
+4. Scroll down to the **Location &amp; Contact Info** section.
+5. In the **Email** field, enter the **email address you want to use for receiving order confirmations** (e.g., `orders@yourbusiness.com`).
+6. Click **Save**.
+
+&gt; 💡 This email will receive:
+&gt; - Order confirmation emails from Wix Stores
+&gt; - Notifications in your dashboard when orders are placed
+&gt; - Emails from payment providers (like Stripe or PayPal) if linked
+
+---
+
+### ✅ **2. Use a Different Email for General Inquiries**
+
+For customer inquiries (e.g., contact form submissions), you’ll want to use a separate email like `info@yourbusiness.com`.
+
+**How to set this up:**
+- When someone sends a message via your **Contact Form**, the email goes to the **account email associated with your Wix site** (the one used to log in), **unless you change it**.
+- To ensure inquiry messages go to `info@yourbusiness.com`, make sure that **this is the email linked to your Wix account**.
+
+#### 🔧 Option A: Change Your Wix Account Email (Recommended)
+If you want all incoming messages (forms, support tickets, etc.) to go to `info@yourbusiness.com`, update your Wix account email:
+1. Go to **Account Settings** &gt; **Login Info**.
+2. Click **Change Email**.
+3. Enter `info@yourbusiness.com`.
+4. Confirm the new email (check your inbox for the verification link).
+
+&gt; ⚠️ Note: After changing your account email, **all future notifications** (including form submissions and order alerts) will be sent to this new address—so only do this if you want *all* site-related emails to go there.
+
+#### 🔧 Option B: Keep Your Account Email Separate &amp; Use Wix Automations (Best for Two Emails)
+To keep **order notifications** going to `orders@yourbusiness.com` and **inquiry emails** going to `info@yourbusiness.com`, use **Wix Automations**:
+
+1. Go to **Wix Automations** in your dashboard.
+2. Create a new automation:
+   - Trigger: “Form Submission” (for your Contact Form)
+   - Action: “Send Email”
+   - Send to: `info@yourbusiness.com`
+3. Customize the email content as needed.
+
+✅ This way, you can have **different emails for different purposes** without changing your main account email.
+
+---
+
+### 📌 Summary
+
+| Purpose | Recommended Email | How to Set |
+|--------|-------------------|------------|
+| Order confirmations | `orders@yourbusiness.com` | Set in **Business Info &gt; Email** |
+| General inquiries | `info@yourbusiness.com` | Use **Wix Automations** to forward form submissions |
+
+&gt; ✅ Pro Tip: If you&#x27;re using a custom domain (e.g., `yourbusiness.com`), make sure your **MX records are properly configured** so emails aren’t marked as spam.
+
+---
+
+Let me know if you’d like help setting up the Wix Automation for your contact form!</pre></div>
+</div></details></div>
+<div class="card">
+<div class="head"><span class="n">20</span><span class="zh">向 Wix Payments 充值以发起退款</span></div>
+<div class="q">Q: I need to add funds to my Wix Payments account in order to issue a refund. Can you guide me on how to do this?</div>
+<div class="m"><span>F <span class="b b-g">0.90</span></span><span>CR <span class="b b-g">1.00</span></span><span>G <span class="b b-g">0.97</span></span><span>检索全命中 ✓</span><span>expertwritten-0019</span></div>
+<details><summary>展开完整答案（金标 / 模型）</summary><div class="cols">
+<div class="box"><h4>数据集标准答案 · gold_answer</h4><pre>To add funds to your Wix Payments account to process a refund [Go to Payments](https://www.wix.com/my-account/site-selector/?buttonText=Go%20to%20Your%20Transactions&amp;title=Select%20a%20Site&amp;autoSelectOnSingleSite=true&amp;actionUrl=https:%2F%2Fwww.wix.com%2Fdashboard%2F%7B%7BmetaSiteId%7D%7D%2Fpayments-dashboard/?referralInfo=KB_Article) in your site&#x27;s dashboard.
+  Select the payment to refund.
+  Click Refund.
+  
+  Enter the amount you wish to refund.
+  (Optional) Add a note.
+  Click Refund and confirm by clicking Yes, Refund.
+  If you need to add funds to refund your customer:
+  Click Add Funds &amp; Complete Refund to add funds to your account.
+  Enter your credit / debit card details and click Add Funds &amp; Complete Refund.</pre></div>
+<div class="box"><h4>Agent 生成回答 · answer</h4><pre>Absolutely! Here’s how you can add funds to your Wix Payments account to cover a refund:
+
+### ✅ Step-by-Step: Add Funds to Issue a Refund
+
+1. **Go to Payments** in your Wix site’s dashboard (on desktop or via the Wix app).
+2. Find the payment you’d like to refund.
+3. Click **Refund**.
+4. Enter the refund amount and (optional) add a note.
+5. If you don’t have enough balance, you’ll see a prompt like **&quot;Add Funds &amp; Complete Refund&quot;** — click that button.
+
+   💳 You’ll be asked to:
+   - Enter the amount you want to add.
+   - Input your credit/debit card details.
+   - Confirm with **Add Funds &amp; Complete Refund**.
+
+6. Once the funds are processed (usually within 1–3 business days), the refund will be automatically issued to your customer.
+
+&gt; ⏳ **Note:** Refunds typically take **3–5 business days** to appear in your customer’s bank or card statement.
+
+---
+
+### 💡 Pro Tips:
+- If you have scheduled payouts, processing payments, or reserve funds, they’ll help offset the top-up amount.
+- You can only use funds from the same payment method group to cover a negative balance — funds from one group can’t be used for another.
+- To add more than $20,000, contact [Wix Customer Care](https://support.wix.com/) for assistance.
+
+Let me know if you&#x27;d like help checking your current balance or understanding your refund top-up calculation! 😊</pre></div>
+</div></details></div>
+</div></body></html>

@@ -1,0 +1,207 @@
+{
+  "note": "所有数字直接现算自 jsonl；90% CI = 5000 次有放回 bootstrap（np.random.default_rng(0)，percentile 5/95）",
+  "main": {
+    "path": "runs/32_v4_4_p60/v4_4_deep_mt1500_sol.jsonl",
+    "n": 60,
+    "factuality": 0.7374,
+    "context_recall": 0.8327,
+    "groundedness": 0.8773,
+    "retrieval_hit": 0.8667,
+    "retrieval_recall": 0.9028,
+    "prompt_chars": 11270.9,
+    "total_tokens": 3097.55,
+    "latency_ms": 8151.8933,
+    "avg_docs": 9.7833,
+    "avg_segments": 9.7833,
+    "err": 0,
+    "missing_judge": 0,
+    "judge_samples": [
+      3
+    ],
+    "judge_model": [
+      "gpt-6.1-sol"
+    ],
+    "answer_model": [
+      "qwen3.7-flash"
+    ]
+  },
+  "baselines": {
+    "30-deep": {
+      "path": "runs/30_v4_3_deep_prompt_p60/deep_p60_sol.jsonl",
+      "n": 60,
+      "factuality": 0.7486,
+      "context_recall": null,
+      "groundedness": 0.876,
+      "retrieval_hit": 0.85,
+      "retrieval_recall": 0.8944,
+      "prompt_chars": 8078.1333,
+      "total_tokens": 2397.15,
+      "latency_ms": 7473.69,
+      "avg_docs": 9.8833,
+      "avg_segments": 9.8833,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "qwen3.7-flash"
+      ],
+      "paired": {
+        "dF": -0.0112,
+        "dF_ci90": [
+          -0.0431,
+          0.0175
+        ],
+        "dCR": null,
+        "dCR_ci90": null,
+        "win": 19,
+        "lose": 19,
+        "tie": 22,
+        "hit_main": 52,
+        "hit_base": 51,
+        "hit_both": 51,
+        "hit_main_only": 1,
+        "hit_base_only": 0
+      }
+    },
+    "29-default": {
+      "path": "runs/29_v4_3_p60/v4_3_p60_sol_r2.jsonl",
+      "n": 60,
+      "factuality": 0.6931,
+      "context_recall": 0.7867,
+      "groundedness": 0.8368,
+      "retrieval_hit": 0.85,
+      "retrieval_recall": 0.8944,
+      "prompt_chars": 8078.1333,
+      "total_tokens": 2177.95,
+      "latency_ms": 6349.1117,
+      "avg_docs": 9.8833,
+      "avg_segments": 9.8833,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "qwen3.7-flash"
+      ],
+      "paired": {
+        "dF": 0.0443,
+        "dF_ci90": [
+          0.0143,
+          0.0788
+        ],
+        "dCR": 0.046,
+        "dCR_ci90": [
+          0.0218,
+          0.0737
+        ],
+        "win": 30,
+        "lose": 17,
+        "tie": 13,
+        "hit_main": 52,
+        "hit_base": 51,
+        "hit_both": 51,
+        "hit_main_only": 1,
+        "hit_base_only": 0
+      }
+    },
+    "14-4": {
+      "path": "runs/index/rejudge_gpt61sol/14_4_p60_sol_final.jsonl",
+      "n": 60,
+      "factuality": 0.7202,
+      "context_recall": 0.8388,
+      "groundedness": 0.8888,
+      "retrieval_hit": 0.7333,
+      "retrieval_recall": 0.7889,
+      "prompt_chars": 14019.4,
+      "total_tokens": 3315.4833,
+      "latency_ms": 12508.185,
+      "avg_docs": 8.6,
+      "avg_segments": 11.8833,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "qwen3.7-flash"
+      ],
+      "paired": {
+        "dF": 0.0172,
+        "dF_ci90": [
+          -0.0277,
+          0.0664
+        ],
+        "dCR": -0.0062,
+        "dCR_ci90": [
+          -0.056,
+          0.0455
+        ],
+        "win": 19,
+        "lose": 26,
+        "tie": 15,
+        "hit_main": 52,
+        "hit_base": 44,
+        "hit_both": 42,
+        "hit_main_only": 10,
+        "hit_base_only": 2
+      }
+    },
+    "06-R0": {
+      "path": "runs/index/rejudge_gpt61sol/06_R0_p60_sol_final.jsonl",
+      "n": 60,
+      "factuality": 0.6209,
+      "context_recall": 0.7952,
+      "groundedness": 0.833,
+      "retrieval_hit": 0.6167,
+      "retrieval_recall": 0.7056,
+      "prompt_chars": 20860.35,
+      "total_tokens": 4834.8,
+      "latency_ms": 11775.155,
+      "avg_docs": 10.0,
+      "avg_segments": 10.0,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "qwen3.7-flash"
+      ],
+      "paired": {
+        "dF": 0.1164,
+        "dF_ci90": [
+          0.0511,
+          0.1859
+        ],
+        "dCR": 0.0375,
+        "dCR_ci90": [
+          -0.0305,
+          0.11
+        ],
+        "win": 28,
+        "lose": 21,
+        "tie": 11,
+        "hit_main": 52,
+        "hit_base": 37,
+        "hit_both": 35,
+        "hit_main_only": 17,
+        "hit_base_only": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+--- src/build_ctx_v4_8_anchor_struct_p60v2.py	2026-11-29 12:52:02.907751600 +0800
++++ src/build_ctx_v49_anchor_penalty003_p60v2.py	2026-11-29 16:07:00.695574200 +0800
+@@ -1,4 +1,11 @@
+-"""R4.8-p60v2 离线上下文：短导语保底 + 原命中切片按边界双向扩展 + 取消 overview 排序降权（无金标泄漏）。
++"""R4.9 候选（离线诊断，非新实验）：R39 v4.8 锚点装配 + 仅恢复 OVERVIEW_PENALTY=0.03。
++
++本文件由 src/build_ctx_v4_8_anchor_struct_p60v2.py 复制而来，除下列三处外逐字冻结：
++  1. OVERVIEW_PENALTY 0.0 -> 0.03（唯一装配参数改动）；
++  2. OUT_PATH 改为独立候选缓存，绝不覆盖 v4.7 / v4.8 历史产物；
++  3. 文末 article_id 顺序断言放宽为集合一致（与 v4.7 同口径）：恢复降权后必然重排，
++     若保留 v4.8 的逐位相等断言则无法构建；此项是校验口径，不参与任何装配/预算逻辑。
++其余（锚点双向扩展、导语、配额、doc 类型、预算、金标隔离、diag 键名）全部冻结。
+ 
+ 输入（只读）：
+   data/cache/ctx_v4_4_p60v2.jsonl     冻结 L1 重排 Top-10 顺序与原切片（Arm A）
+@@ -8,8 +15,8 @@
+   data/raw/wixqa_expertwritten.jsonl  仅用于文末离线关卡指标统计，绝不参与任何预算/扩展逻辑
+ 
+ 相对 v4.7 的核心改进（无任何金标泄漏）：
+-  1. 取消 Top-10 内对 overview 的排序降权（OVERVIEW_PENALTY = 0.0），保持与 v4.4 完全一致的排序，
+-     同时保留 OVERVIEW_CAP = 3,800 的篇幅软封顶（防止 0195 类长金标因降权失去 Top-3 扩充资格）。
++  1. 候选恢复 Top-10 内对 overview 的排序降权（OVERVIEW_PENALTY = 0.03，同分保原序），
++     同时保留 OVERVIEW_CAP = 3,800 的篇幅软封顶；这是相对 v4.8 的唯一装配参数改动。
+   2. 将“触发封顶/配额时的前缀截断”替换为「短导语保底（开头 ~500 字）+ 原命中切片按段落/句末边界双向扩展 + 区间去重合并」：
+      - 若全文 <= 目标配额，直接给全文；
+      - 若全文 > 目标配额，先在 KB 原文中定位 v4.4 原切片的所有内容行作为锚点区间，保留开头短导语（~500 字）保底，
+@@ -43,13 +50,13 @@
+ DOCTYPE_PATH = ROOT / "data" / "cache" / "doctype_deepseek.jsonl"
+ EW_PATH = ROOT / "data" / "raw" / "wixqa_expertwritten.jsonl"
+ PROBE_PATH = ROOT / "runs" / "index" / "probe60_v2.jsonl"
+-OUT_PATH = ROOT / "data" / "cache" / "ctx_v4_8_anchor_struct_p60v2.jsonl"
++OUT_PATH = ROOT / "data" / "cache" / "ctx_v49_anchor_penalty003_p60v2.jsonl"
+ 
+ BODY_BUDGET = 20_000
+ MAX_EFFECTIVE_CHARS = 22_000
+ SINGLE_CAP = 8_000
+ OVERVIEW_CAP = 3_800
+-OVERVIEW_PENALTY = 0.0
++OVERVIEW_PENALTY = 0.03
+ SHORT_ARTICLE_MAX = 2_500
+ MIN_GAIN = 200
+ LEAD_CHARS = 500
+@@ -577,7 +584,7 @@
+         gids = set(ew_by_qid[qid]["article_ids"])
+         ids = [it["article_id"] for it in items]
+         v44_ids = [x["article_id"] for x in v44_map[qid]["items"]]
+-        assert ids == v44_ids, f"{qid}: article_id 顺序与 v4.4 不一致"
++        assert set(ids) == set(v44_ids) and len(ids) == len(v44_ids), f"{qid}: article_id 集合与 v4.4 不一致"
+         hit = int(retrieval_hit(ids, list(gids)))
+         stats["hit"].append(hit)
+         stats["recall"].append(retrieval_recall(ids, list(gids)))
+@@ -669,9 +676,9 @@
+     pass_0031 = s0031.get("kws_hit") == s0031.get("kws_total", 7)
+     pass_anchor = anchor_ret >= 0.99
+ 
+-    print("=== v4.8 离线关卡 ctx_v4_8_anchor_struct_p60v2 ===")
++    print("=== v4.9 候选离线关卡 ctx_v49_anchor_penalty003_p60v2 ===")
+     print(f"[{'PASS' if n == 60 else 'FAIL'}] n == 60: {n}")
+-    print(f"[{'PASS' if same_hit else 'FAIL'}] 双臂 all_hit 一致: Arm A {v44_hits}/60 vs v4.8 {hits}/60 (article_id 顺序逐题一致，OVERVIEW_PENALTY={OVERVIEW_PENALTY:.2f})")
++    print(f"[{'PASS' if same_hit else 'FAIL'}] 双臂 all_hit 一致: Arm A {v44_hits}/60 vs v4.9候选 {hits}/60 (article_id 集合逐题一致，OVERVIEW_PENALTY={OVERVIEW_PENALTY:.2f})")
+     print(f"[{'PASS' if over_body == 0 else 'FAIL'}] 全部 body_chars <= {BODY_BUDGET}: 超预算 {over_body} 题, max={max_body}")
+     print(f"[{'PASS' if over_eff == 0 else 'FAIL'}] 全部 effective_chars <= {MAX_EFFECTIVE_CHARS}: 超限 {over_eff} 题, max={max_eff}, 触发 metrics.py 24,000 截断 {over_eff} 题")
+     print(f"[{'PASS' if max(stats['overlap']) == 0 else 'FAIL'}] 同篇区间重叠 == 0: max={max(stats['overlap'])}")

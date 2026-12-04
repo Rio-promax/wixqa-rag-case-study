@@ -1,0 +1,13 @@
+[run] 0056 B r1
+[run] 0056 B r2
+[run] 0056 B r3
+[run] 0056 R39 r1
+[run] 0056 R39 r2
+[run] 0056 R39 r3
+[run] 0181 B r1
+[run] 0181 B r2
+[run] 0181 B r3
+[run] 0181 R39 r1
+[run] 0181 R39 r2
+[run] 0181 R39 r3
+[done] 12/12 ok -> D:\Codex\学习\wixqa-bench\runs\41_offline_penalty_diag\repeat_manifest.json

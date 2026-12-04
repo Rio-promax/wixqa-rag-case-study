@@ -1,0 +1,84 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=3d7a18a6c825
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 qwen3.7-flash @ https://dashscope.aliyuncs.com/compatible-mode/v1 思考模式=关闭 max_tokens=800
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_3_p60.jsonl
+[orig] qids-file 指定 60 题（跳过用 --limit/--offset）
+[1/60]        6950ms (r0/g6950)     0tok ctx=10    0c Can I start accepting payments on my site wh  !! APIConnectionError: Connection error.
+[2/60]        5707ms (r0/g5707)     0tok ctx=10    0c I want to know if the Wix store function wor  !! APIConnectionError: Connection error.
+[3/60]        6560ms (r0/g6560)     0tok ctx=10    0c I have created pages in the Wix editor, but   !! APIConnectionError: Connection error.
+[4/60]        6565ms (r0/g6565)     0tok ctx=10    0c I need assistance with creating custom hours  !! APIConnectionError: Connection error.
+[5/60]        6438ms (r0/g6438)     0tok ctx=10    0c I need to know how to change the order of my  !! APIConnectionError: Connection error.
+[6/60]        5978ms (r0/g5978)     0tok ctx=10    0c Hoe can I restore the selection of projects   !! APIConnectionError: Connection error.
+[7/60]        7842ms (r0/g7842)     0tok ctx=3    0c I need to switch my business type from sole   !! APIConnectionError: Connection error.
+[8/60]        6800ms (r0/g6800)     0tok ctx=10    0c I need to update the og:image for my entire   !! APIConnectionError: Connection error.
+[9/60]        7108ms (r0/g7108)     0tok ctx=10    0c How can I add a personalized name to my auto  !! APIConnectionError: Connection error.
+[10/60]        6705ms (r0/g6705)     0tok ctx=10    0c How can I add delivery information to my pro  !! APIConnectionError: Connection error.
+[11/60]        6865ms (r0/g6865)     0tok ctx=10    0c I want to delete other payment methods and k  !! APIConnectionError: Connection error.
+[12/60]        5647ms (r0/g5647)     0tok ctx=10    0c I would like to download the reports of my w  !! APIConnectionError: Connection error.
+[13/60]        7110ms (r0/g7110)     0tok ctx=10    0c I would like to know how many options Wix of  !! APIConnectionError: Connection error.
+[14/60]        6476ms (r0/g6476)     0tok ctx=10    0c I'd like to see what items my customers adde  !! APIConnectionError: Connection error.
+[15/60]        7005ms (r0/g7005)     0tok ctx=10    0c I would like to view my invoices.  !! APIConnectionError: Connection error.
+[16/60]        6389ms (r0/g6389)     0tok ctx=10    0c Im experiencing trouble with the website edi  !! APIConnectionError: Connection error.
+[17/60]        7781ms (r0/g7781)     0tok ctx=10    0c Im having trouble resizing the gallery widge  !! APIConnectionError: Connection error.
+[18/60]        6440ms (r0/g6440)     0tok ctx=10    0c Im having trouble updating the terms & condi  !! APIConnectionError: Connection error.
+[19/60]        6482ms (r0/g6482)     0tok ctx=10    0c Im having trouble with the verification proc  !! APIConnectionError: Connection error.
+[20/60]        6143ms (r0/g6143)     0tok ctx=10    0c What are the collection limits in Wix Store?  !! APIConnectionError: Connection error.
+[21/60] esc?   6530ms (r0/g6530)     0tok ctx=10    0c Im inquiring about the refund policy for can  !! APIConnectionError: Connection error.
+[22/60]      126185ms (r0/g126185)     0tok ctx=10    0c I would like to know how to customize the te  !! APITimeoutError: Request timed out.
+[23/60]       11387ms (r0/g11387)     0tok ctx=10    0c Im not seeing a payment reflected in my Chas  !! APIConnectionError: Connection error.
+[24/60]       11505ms (r0/g11505)     0tok ctx=10    0c Im trying to connect my domain to the correc  !! APIConnectionError: Connection error.
+[25/60]        6771ms (r0/g6771)     0tok ctx=10    0c Im trying to set up events with my Meta Pixe  !! APIConnectionError: Connection error.
+[26/60]        5861ms (r0/g5861)     0tok ctx=10    0c I'd like to know how to customize the cart p  !! APIConnectionError: Connection error.
+[27/60]        6426ms (r0/g6425)     0tok ctx=10    0c My automated emails triggered by form submis  !! APIConnectionError: Connection error.
+[28/60]       21938ms (r0/g21938)     0tok ctx=10    0c My emails sent through Wix Email Marketing a  !! APIConnectionError: Connection error.
+[29/60]        6273ms (r0/g6272)     0tok ctx=10    0c My old website pages are still showing on Go  !! APIConnectionError: Connection error.
+[30/60]        7615ms (r0/g7615)     0tok ctx=10    0c My website does not appear in search engine   !! APIConnectionError: Connection error.
+[31/60]        6163ms (r0/g6163)     0tok ctx=10    0c My website stopped working, and I received a  !! APIConnectionError: Connection error.
+[32/60]        5938ms (r0/g5938)     0tok ctx=10    0c My Wix Payments account verification documen  !! APIConnectionError: Connection error.
+[33/60]        6461ms (r0/g6461)     0tok ctx=10    0c The picture on my mobile site is dark. Its a  !! APIConnectionError: Connection error.
+[34/60]        7018ms (r0/g7018)     0tok ctx=10    0c I would like to know how to sell products on  !! APIConnectionError: Connection error.
+[35/60]       16368ms (r0/g16368)     0tok ctx=10    0c I am experiencing issues with fonts not disp  !! APIConnectionError: Connection error.
+[36/60]        6213ms (r0/g6212)     0tok ctx=10    0c I need help adding new bank details to Wix P  !! APIConnectionError: Connection error.
+[37/60]        6227ms (r0/g6227)     0tok ctx=10    0c I am trying to cancel my Premium subscriptio  !! APIConnectionError: Connection error.
+[38/60]        6906ms (r0/g6906)     0tok ctx=10    0c How can I rename web links?  !! APIConnectionError: Connection error.
+[39/60]        6331ms (r0/g6331)     0tok ctx=10    0c Im having trouble removing a lightbox I adde  !! APIConnectionError: Connection error.
+[40/60]        9762ms (r0/g9762)     0tok ctx=10    0c I accidentally erased something in the Wix E  !! APIConnectionError: Connection error.
+[41/60]      126452ms (r0/g126452)     0tok ctx=10    0c Im trying to connect my business Instagram a  !! APIConnectionError: Connection error.
+[42/60]        6646ms (r48/g6598)     0tok ctx=10    0c I need help with switching my websites templ  !! APIConnectionError: Connection error.
+[43/60]        6400ms (r0/g6400)     0tok ctx=10    0c Im experiencing a 404 error when trying to a  !! APIConnectionError: Connection error.
+[44/60]        6536ms (r0/g6536)     0tok ctx=10    0c I want to know how to transfer the edited pa  !! APIConnectionError: Connection error.
+[45/60]       27959ms (r0/g27959)     0tok ctx=10    0c Im experiencing an issue with my image on th  !! APIConnectionError: Connection error.
+[46/60]        6535ms (r0/g6535)     0tok ctx=10    0c Im encountering an Error 403 "We Looked Ever  !! APIConnectionError: Connection error.
+[47/60]        7188ms (r0/g7188)     0tok ctx=10    0c I want to use pre-set Wix website designs.  !! APIConnectionError: Connection error.
+[48/60]        6997ms (r0/g6997)     0tok ctx=10    0c I would like to change the text size.  !! APIConnectionError: Connection error.
+[49/60]        6754ms (r0/g6754)     0tok ctx=10    0c Im experiencing unwanted gaps at the bottom   !! APIConnectionError: Connection error.
+[50/60]        6281ms (r0/g6281)     0tok ctx=10    0c I need info on third-party POS solutions tha  !! APIConnectionError: Connection error.
+[51/60]        5872ms (r0/g5872)     0tok ctx=10    0c I am unable to open the Wix Editor on Google  !! APIConnectionError: Connection error.
+[52/60]        7082ms (r0/g7082)     0tok ctx=10    0c How can I get a printed receipt for Wix Mobi  !! APIConnectionError: Connection error.
+[53/60]        6716ms (r0/g6716)     0tok ctx=10    0c How can I set up a flat rate shipping fee in  !! APIConnectionError: Connection error.
+[54/60]        6570ms (r0/g6570)     0tok ctx=10    0c Im experiencing issues with the mobile view   !! APIConnectionError: Connection error.
+[55/60]        6238ms (r0/g6238)     0tok ctx=10    0c I need to connect the elements on my dynamic  !! APIConnectionError: Connection error.
+[56/60]        5745ms (r0/g5745)     0tok ctx=10    0c How users can check my calendar on the websi  !! APIConnectionError: Connection error.
+[57/60]        5931ms (r0/g5931)     0tok ctx=10    0c I want to add and format text in a Rich Text  !! APIConnectionError: Connection error.
+[58/60]        5876ms (r0/g5876)     0tok ctx=10    0c I want to retry a subscription payment using  !! APIConnectionError: Connection error.
+[59/60]        5946ms (r0/g5945)     0tok ctx=10    0c Im having trouble resizing the image and add  !! APIConnectionError: Connection error.
+[60/60]        6601ms (r0/g6601)     0tok ctx=10    0c I want to start a new website design from sc  !! APIConnectionError: Connection error.
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 6
+  judge 1/60  judge 2/60  judge 3/60  judge 4/60  judge 5/60  judge 6/60  judge 7/60  judge 8/60  judge 9/60  judge 10/60  judge 11/60  judge 12/60  judge 13/60  judge 14/60  judge 15/60  judge 16/60  judge 17/60  judge 18/60  judge 19/60  judge 20/60  judge 21/60  judge 22/60  judge 23/60  judge 24/60  judge 25/60  judge 26/60  judge 27/60  judge 28/60  judge 29/60  judge 30/60  judge 31/60  judge 32/60  judge 33/60  judge 34/60  judge 35/60  judge 36/60  judge 37/60  judge 38/60  judge 39/60  judge 40/60  judge 41/60  judge 42/60  judge 43/60  judge 44/60  judge 45/60  judge 46/60  judge 47/60  judge 48/60  judge 49/60  judge 50/60  judge 51/60  judge 52/60  judge 53/60  judge 54/60  judge 55/60  judge 56/60  judge 57/60  judge 58/60  judge 59/60  judge 60/60
+
+[summary] n=60  err=60
+  Factuality      nan
+  ContextRecall   nan
+  Groundedness    nan
+  judge tokens    in=0 out=0 total=0
+  retrieval_hit   0.850
+  retrieval_recall0.894
+  F1              0.000
+  escalated       0  would_escalate 1  truncated 0
+  avg tokens      0
+  avg latency     11520 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\29_v4_3_p60\v4_3_p60_sol.jsonl

@@ -1,0 +1,238 @@
+{
+  "expertwritten-0056": {
+    "R38-B": {
+      "R38-B_historical": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 579,
+        "answer": "You can create **as many Wix sites as you want** under one Wix account, including free sites.\n\nA few details:\n\n- Each site is managed separately.\n- If you reach the limit for free sites in your account, you can move unused sites to Trash or upgrade them to Premium.\n- A Premium or Studio site plan applies to **one site only**. Each additional site that needs premium features, such as connecting a custom domain, requires its own plan.\n- You can create as many sites as you want within each Wix Studio workspace. If you use Wix Studio, you can belong to up to **50 workspaces**."
+      },
+      "repeat_0056_B_r1.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 715,
+        "answer": "You can create **as many Wix sites as you need under one account** and manage each separately.\n\nA few details to keep in mind:\n\n- **Free sites:** You can create multiple free sites. If you reach your account’s free-site limit, you’ll need to move old sites to the trash or upgrade sites to Premium.\n- **Upgraded sites:** Each site needs its own Premium or Studio plan to use features such as connecting a custom domain. There’s no limit to the number of plans you can have in your account.\n- **Wix Studio:** You can create as many sites as you want within each workspace.\n- **Test sites in Release Manager:** You can have only **one test site at a time**. To create another, you must discard the existing test site."
+      },
+      "repeat_0056_B_r2.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 684,
+        "answer": "You can create **as many sites as you need under one Wix account** and manage them separately from the same account.\n\nA couple of details to keep in mind:\n\n- **Free sites:** If you reach your account’s free-site limit, you’ll need to move old sites to Trash or upgrade sites to Premium to create more.\n- **Upgraded sites:** Each site needs its own Premium or Studio plan to use paid features, such as connecting a custom domain. One plan cannot cover multiple sites, and there’s no limit to the number of plans you can have.\n\nIf you mean **test sites in Release Manager**, you can have only **one test site at a time**. You must discard the existing test site before creating another."
+      },
+      "repeat_0056_B_r3.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 752,
+        "answer": "You can create **as many sites as you need under one Wix account** and manage them separately from the same account.\n\nA few details to keep in mind:\n\n- **Free sites:** You can create sites for free. If you reach your account’s free-site limit, you’ll need to move old sites to Trash or upgrade sites to Premium.\n- **Premium or Studio plans:** Each plan covers one site only. Each site that needs premium features, such as connecting a custom domain, needs its own plan. There’s no limit to the number of plans you can have.\n- **Wix Studio:** You can create as many sites as you want within each workspace.\n- **Release Manager test sites:** You can have only **one test site at a time**. To create another, you must first discard the existing test site."
+      },
+      "_counts": {
+        "O1_omits_trash": 0,
+        "O2_omits_upgrade_premium": 0,
+        "O3_contradicts_free_limit": 0,
+        "O4_omits_free_site_limit": 0,
+        "O5_misreads_50_workspaces": 0,
+        "O6_omits_one_plan_per_site": 0
+      }
+    },
+    "R39": {
+      "R39_historical": {
+        "flags": {
+          "O1_omits_trash": true,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": true,
+          "O4_omits_free_site_limit": true,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 353,
+        "answer": "You can create **as many sites as you want under one Wix account**. You can also create unlimited free websites.\n\nEach site is managed separately. If you want premium features—such as connecting a custom domain—each site needs its own Premium or Studio plan. There is no limit to the number of Premium or Studio plans you can purchase under one account."
+      },
+      "repeat_0056_R39_r1.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 804,
+        "answer": "You can have **as many sites as you need under one Wix account**, and manage each site separately.\n\nA few details to keep in mind:\n\n- **Free sites:** You can create multiple free sites. If you reach a free-site limit in your account, you can move old sites to the Trash or upgrade sites to Premium.\n- **Premium or Studio plans:** Each plan covers one site. Each site you want to upgrade—for example, to connect its own domain—needs its own plan. There’s no limit to the number of plans you can purchase.\n- **Wix Studio:** You can create as many sites as you want within each workspace.\n- **Release Manager test sites:** You can have only one test site at a time. To create another, you must first discard the existing test site.\n\nTo view and manage your websites, go to **All Sites** in your Wix account."
+      },
+      "repeat_0056_R39_r2.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 745,
+        "answer": "You can create **as many sites as you need under one Wix account**, and manage each site separately.\n\nA few details to keep in mind:\n\n- **Free sites:** You can create multiple free sites. If you reach your account’s free-site limit, you can move old sites to Trash or upgrade sites to Premium.\n- **Premium or Studio plans:** Each plan covers **one site only**. Each site you want to upgrade needs its own plan. There’s no limit to the number of plans you can have.\n- **Wix Studio:** You can create as many sites as you want within each workspace.\n- **Release Manager test sites:** You can have **one test site at a time**. To create another, you must first discard the existing test site.\n\nYou don’t need a separate Wix account for each website."
+      },
+      "repeat_0056_R39_r3.jsonl": {
+        "flags": {
+          "O1_omits_trash": false,
+          "O2_omits_upgrade_premium": false,
+          "O3_contradicts_free_limit": false,
+          "O4_omits_free_site_limit": false,
+          "O5_misreads_50_workspaces": false,
+          "O6_omits_one_plan_per_site": false
+        },
+        "chars": 915,
+        "answer": "You can have **multiple sites under one Wix account**, with no overall limit on the number of sites you can create. Each site is separate and can be managed from the same account.\n\nA few details to keep in mind:\n\n- **Free sites:** You can create free sites without purchasing a plan. If you reach your account’s free-site limit, you’ll need to move old sites to Trash or upgrade sites to Premium.\n- **Premium or Studio plans:** Each plan covers **one site only**. If you want premium features, such as connecting a custom domain, on multiple sites, each site needs its own plan. There’s no limit to the number of plans you can add.\n- **Wix Studio:** You can create as many sites as you want within each workspace.\n- **Release Manager test sites:** You can have only **one test site at a time**. You must discard it before creating another.\n\nTo view and manage your websites, go to **All Sites** in your Wix account."
+      },
+      "_counts": {
+        "O1_omits_trash": 1,
+        "O2_omits_upgrade_premium": 0,
+        "O3_contradicts_free_limit": 1,
+        "O4_omits_free_site_limit": 1,
+        "O5_misreads_50_workspaces": 0,
+        "O6_omits_one_plan_per_site": 0
+      }
+    }
+  },
+  "expertwritten-0181": {
+    "R38-B": {
+      "R38-B_historical": {
+        "flags": {
+          "P1_no_live_test_steps": false,
+          "P2_omits_enter_key": true,
+          "P3_omits_www": false,
+          "P4_no_warning_error_distinction": false,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2477,
+        "answer": "A result of **“URL is available to Google” means the live page is accessible and eligible to be indexed**, but it doesn’t confirm that Google has indexed it or guarantee that Google will do so.\n\nHere’s what to check next:\n\n1. **Check the indexing status in the main URL Inspection report.** The live test checks the page as it is now; the main report shows Google’s recorded indexing status. Two common statuses explain this situation:\n   - **Discovered – currently not indexed:** Google found the URL but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – currently not indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily indicate an error, and repeated submission isn’t necessary. Google may or may not index it later.\n\n2. **Review any errors or warnings.** In Google Search Console, enter the full page URL, including `https://` and `www` if used, in the top inspection bar. Click **Test Live URL** and review the details. Errors prevent indexing; warnings don’t always require action.\n\n3. **Confirm your Wix indexing and access settings.**\n   - Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and enable **Let search engines index your site**.\n   - Check that the individual page also allows search engine indexing.\n   - Make sure the page isn’t password protected or set to members only. Password-protected pages have a `noindex` tag, and members-only pages are excluded from search results by default.\n\n4. **Review the page’s content.** Give the page useful, unique text rather than content that duplicates or closely resembles other pages. Organize it into clear sections and use relevant keywords naturally, with a visible connection between those keywords and the page’s content.\n\n5. **Request indexing if appropriate.** If this is an important page and the live test shows no errors, click **Request Indexing** in URL Inspection. This places it in a priority-based crawl queue; it doesn’t guarantee indexing or a particular timeframe.\n\nIf you recently corrected an issue, Google’s report may still reflect an older version. Check the last crawl date. If an old `noindex` issue is showing, also check **Sitemaps → Last read**; a date over a month old may mean that message is no longer relevant.\n\n**What exact status appears in the main URL Inspection report before you click “Test Live URL”?** That will help narrow down the next step."
+      },
+      "repeat_0181_B_r1.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": true,
+          "P2_omits_enter_key": false,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2542,
+        "answer": "A live test showing **“URL is available to Google”** means Google can access your page and it’s eligible for indexing. **It doesn’t guarantee Google will index it.** Google’s indexing report can also lag behind the current live version of your page.\n\nHere’s what to check next:\n\n1. **Check the indexing status outside the live test.** In Google Search Console, inspect the full page URL in the top search bar and review the indexing report:\n   - **Discovered – currently not indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – currently not indexed:** Google visited the page but chose not to index it. This status doesn’t necessarily indicate an error. Resubmitting isn’t required, and Google may or may not index it later.\n   - **Submitted URL marked ‘noindex’:** Check the site and page settings described below. If you’ve already fixed them, the report may reflect older information.\n\n2. **Confirm your Wix indexing settings.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Password-protected pages have a `noindex` tag, and members-only pages are excluded from search results by default.\n\n3. **Review the page’s content.** Give the page useful, unique text that isn’t duplicated or very similar to other pages on your site. Organize it into clear sections, and use relevant keywords naturally. Duplicate or very similar content can prevent pages from being indexed.\n\n4. **Request indexing if the page is important and the live test shows no errors.** In Google Search Console, enter the full page URL in the top search bar, press **Enter**, then click **Request Indexing**. If Google finds no errors, the URL is added to a priority-based crawl queue. This still doesn’t guarantee indexing or a particular timeframe.\n\nIf you recently published the page or fixed an issue, Google needs time to crawl and process those changes. Wix Site Inspection also reflects Google’s most recently indexed version, so it may still show issues you’ve already resolved. You can also submit your sitemap directly to Google to help it discover your pages.\n\nWhat exact status does the **indexing report** show for this URL—such as “Discovered – currently not indexed” or “Crawled – currently not indexed”—and when was the page published or last updated?"
+      },
+      "repeat_0181_B_r2.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": true,
+          "P2_omits_enter_key": true,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2602,
+        "answer": "A successful live URL test means **Google can access your page and it’s eligible to be indexed**, but it doesn’t guarantee Google will index it. Google can still delay indexing or choose not to include the page.\n\nIn Google Search Console, check the URL’s main inspection report—not just the **Test Live URL** result—and look for its indexing status:\n\n- **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling to avoid overloading your site, or the page’s content may need improvement.\n- **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This status doesn’t necessarily mean there’s an error, and resubmitting the URL repeatedly isn’t necessary. Google may or may not index it later.\n\nHere’s what to check next:\n\n1. **Confirm indexing is enabled in Wix.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Those restrictions can exclude a page from search results.\n2. **Review the page’s content.** Give it useful, unique text that isn’t duplicated—or nearly duplicated—on other pages. Organize the content into clear sections, and use relevant keywords naturally so the page’s purpose is clear.\n3. **Check Google’s saved information.** Review the last crawl date in URL Inspection. Google’s indexed information, including what appears in Wix Site Inspection, can lag behind your live site. If you see a **Submitted URL marked ‘noindex’** message, also check **Last read** in Search Console’s **Sitemaps** report; if it’s over a month old, the message may no longer reflect the page’s current state.\n4. **Request indexing for this important page.** With the full page URL open in Google Search Console’s **URL Inspection** tool, confirm **Test Live URL** shows no errors or other warnings that need attention, then click **Request Indexing**. If Google finds no errors, the URL is added to a priority-based crawl queue. This still doesn’t guarantee indexing or a particular timeframe.\n\nYou can also submit your sitemap directly to Google to help it discover your site’s pages. New pages and updates can take time to be crawled and indexed, and Google doesn’t guarantee indexing for every page.\n\n**What exact indexing status appears in the main URL Inspection report—“Discovered – Currently Not Indexed,” “Crawled – Currently Not Indexed,” or something else?** That will help narrow down the next step."
+      },
+      "repeat_0181_B_r3.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": false,
+          "P2_omits_enter_key": false,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2399,
+        "answer": "A successful live URL test means **Google can access your page and it’s eligible for indexing**, but it doesn’t guarantee Google will index it. Google still decides whether and when to include the page in search results.\n\nHere’s what to check next:\n\n1. **Check the indexing status in the main URL Inspection report.** The live test checks the current page, while the main report shows Google’s recorded indexing status.\n   - **Discovered – Currently Not Indexed:** Google found the URL but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily indicate a technical error, and resubmitting isn’t required. Google may or may not index it later.\n\n2. **Review the page’s content.** Make sure it has useful, unique text that isn’t duplicated or very similar to other pages on your site. Organize it into clear sections, and use relevant keywords naturally so the page’s topic is clear.\n\n3. **Confirm your Wix indexing settings.** In your Wix dashboard, go to **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or restricted to members. Password-protected pages have a `noindex` tag, and members-only pages are excluded from search results by default.\n\n4. **Request indexing if the page is important for search.** In Google Search Console, enter the page’s full URL in the top inspection bar and press **Enter**. Select **Test Live URL**, review any errors or warnings, then click **Request Indexing** if the test finds no errors. This submits the URL to a priority-based crawl queue; it doesn’t guarantee indexing.\n\nIf you recently published the page or changed its settings, Google needs time to crawl and process it. Wix Site Inspection can also show an older indexed version rather than your latest live page. You can submit your sitemap directly to Google to help it discover your pages, though Google doesn’t guarantee indexing for every page.\n\n**What exact status appears in the main URL Inspection report before you click “Test Live URL”—“Discovered – Currently Not Indexed,” “Crawled – Currently Not Indexed,” or something else?** That will help identify the next step."
+      },
+      "_counts": {
+        "P1_no_live_test_steps": 2,
+        "P2_omits_enter_key": 2,
+        "P3_omits_www": 3,
+        "P4_no_warning_error_distinction": 3,
+        "P5_omits_error_link": 4,
+        "P6_omits_eligibility_caveat": 0
+      }
+    },
+    "R39": {
+      "R39_historical": {
+        "flags": {
+          "P1_no_live_test_steps": true,
+          "P2_omits_enter_key": false,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2438,
+        "answer": "A live test showing **“URL is available to Google”** means Google can access the page and it’s eligible for indexing. It doesn’t confirm that Google has indexed it or guarantee that it will. Google may still be waiting to crawl the page, or it may have crawled it and decided not to index it yet.\n\nHere’s what to check next:\n\n1. **Check the indexing status outside the live test.** In Google Search Console, inspect the full page URL, including `https://`, and look at the initial report’s status and last crawl date.\n   - **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily mean there’s an error, and resubmitting it repeatedly isn’t necessary.\n\n2. **Confirm your Wix indexing settings.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Those restrictions can prevent it from appearing in search results.\n\n3. **Review the page’s content.** Give the page useful, unique text that isn’t duplicated—or very similar to text—on other pages. Organize the content into clear sections and incorporate relevant keywords naturally. Duplicate content can prevent a page from being indexed.\n\n4. **Request indexing if the page is important and the live test shows no errors.** In Google Search Console, enter the full page URL in the top inspection bar, press **Enter**, then click **Request Indexing**. This places an eligible URL in Google’s priority-based crawl queue; it doesn’t guarantee indexing.\n\nIf you recently published the page or changed its settings, Google may need time to crawl those changes. Wix Site Inspection can also show older information because it reflects Google’s most recently indexed version. If Search Console still reports an old **noindex** issue, check **Sitemaps → Last read**; if that date is over a month old, the message may no longer be relevant.\n\n**What exact status does the initial URL Inspection report show before you click “Test Live URL”—“Discovered – Currently Not Indexed,” “Crawled – Currently Not Indexed,” or something else?** That will help narrow down the next step."
+      },
+      "repeat_0181_R39_r1.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": true,
+          "P2_omits_enter_key": true,
+          "P3_omits_www": false,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2398,
+        "answer": "A live result saying **“URL is available to Google” means Google can access and potentially index your page—it doesn’t confirm that Google has indexed it.** Google still decides whether to include the page, and indexing can take time.\n\nHere’s what to check next:\n\n1. **Check the status in the main URL Inspection report.** In Google Search Console, enter the full page URL in the top search bar, including `https://` and `www` if your site uses it. Look at the indexed-page report, rather than only the **Test Live URL** result:\n   - **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have scheduled crawling for later, or the page’s content may need improvement.\n   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it at this time. This status doesn’t necessarily indicate an error, and resubmitting isn’t required. Google may or may not index it later.\n\n2. **Confirm that indexing is enabled in Wix.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Password-protected pages carry a `noindex` tag, and members-only pages are excluded from search results by default.\n\n3. **Review the page’s content.** Give the page useful, unique text that isn’t duplicated—or very similar—elsewhere on your site. Organize the content into clear sections and use relevant keywords naturally, including on subpages.\n\n4. **Request indexing if the page is important and the live test shows no errors.** In the URL Inspection tool, click **Request Indexing**. If Google finds no errors, it adds the URL to a priority-based crawl queue. This is a request, so it doesn’t guarantee indexing or a particular timeframe.\n\nIf you recently changed the page or fixed an indexing setting, Google’s report may still reflect an older version. Check the **last crawl date** in URL Inspection. If you’re seeing an old “noindex” message, also check **Last read** in the Search Console **Sitemaps** report; if that date is over a month old, the message may no longer be relevant.\n\nWhat exact status does the **main URL Inspection report** show for this page—“Discovered – Currently Not Indexed,” “Crawled – Currently Not Indexed,” or something else?"
+      },
+      "repeat_0181_R39_r2.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": false,
+          "P2_omits_enter_key": false,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2340,
+        "answer": "A successful live URL test means **Google can access your page and it’s eligible for indexing**, but it doesn’t guarantee Google will index it. Google may still be waiting to crawl the page or may have crawled it and chosen not to include it.\n\nHere’s what to check next:\n\n1. **Check the indexing status in the URL Inspection overview.** This is separate from the live test result. The exact status determines the next steps:\n   - **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This status alone doesn’t mean the page has an error, and repeated submissions aren’t necessary.\n\n2. **Review the page’s content.** Give the page useful, unique text that isn’t duplicated or very similar to other pages on your site. Organize it into clear sections, and incorporate relevant keywords naturally so the page’s purpose is clear.\n\n3. **Confirm your Wix indexing settings.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Password-protected and members-only pages are excluded from search results.\n\n4. **Request indexing for the important page.** In Google Search Console, enter the page’s full URL in the top search bar and press **Enter**. Click **Test Live URL** and check for any other errors or warnings. If there are no errors, click **Request Indexing**. This adds the URL to a priority-based crawl queue; it doesn’t guarantee inclusion or a particular timeframe. If you’ve already requested indexing, you don’t need to keep resubmitting it.\n\nIf you recently changed the page or fixed an indexing issue, Google’s report may still reflect an older version. Check the **last crawl date** in URL Inspection. If the report specifically shows a **“noindex”** issue, also check **Sitemaps → Last read**; if that date is over a month old, the message may no longer be relevant.\n\n**What exact indexing status appears in the URL Inspection overview, and have you already clicked Request Indexing?** That will help narrow down the next step."
+      },
+      "repeat_0181_R39_r3.jsonl": {
+        "flags": {
+          "P1_no_live_test_steps": true,
+          "P2_omits_enter_key": true,
+          "P3_omits_www": true,
+          "P4_no_warning_error_distinction": true,
+          "P5_omits_error_link": true,
+          "P6_omits_eligibility_caveat": false
+        },
+        "chars": 2632,
+        "answer": "A live test showing **“URL is available to Google” means Google can access and index the page, but it doesn’t guarantee Google will index it.** The live test checks the current page; the main URL Inspection report shows Google’s recorded indexing status.\n\nHere’s what to check next:\n\n1. **Check the status in the main URL Inspection report.** The next steps depend on the message:\n   - **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.\n   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily indicate an error, and repeated submissions aren’t necessary. Google may or may not index it later.\n   - **Submitted URL Marked ‘Noindex’:** Check the site and page settings below, even if the live test now passes—the report may reflect an older version.\n\n2. **Confirm your Wix indexing settings and page access.**\n   - In your Wix **SEO dashboard**, select **Go to SEO Settings** under **Tools and settings**, then make sure **Let search engines index your site** is enabled.\n   - Check that the individual page also allows search engines to index it.\n   - Make sure the page isn’t password protected or set to members only. These pages are excluded from search results by default.\n\n3. **Review the page’s content.** Give the page useful, unique text that differs substantially from other pages on your site. Organize it into clear sections, and use relevant keywords naturally. Duplicate or very similar content can prevent indexing.\n\n4. **Request indexing if the page is important and the live test has no errors.** In Google Search Console, enter the page’s full URL in the top inspection bar, open its report, and click **Request Indexing**. This puts it into a priority-based crawl queue; it doesn’t guarantee indexing.\n\n5. **Check whether Google’s report is out of date.** Review the last crawl date in URL Inspection. For a lingering “noindex” message, also check **Last read** in the **Sitemaps** report—if it’s over a month old, the message may no longer reflect the current page. Wix Site Inspection can also show an older indexed version rather than your latest live page.\n\nNew pages and updates can take time to be crawled and indexed, and Google doesn’t guarantee indexing for every page. You can also submit your sitemap directly to Google to help it discover your pages.\n\n**What exact indexing status appears in the main URL Inspection report, before you click “Test Live URL”?** That will help identify which of these steps applies most directly."
+      },
+      "_counts": {
+        "P1_no_live_test_steps": 3,
+        "P2_omits_enter_key": 2,
+        "P3_omits_www": 3,
+        "P4_no_warning_error_distinction": 4,
+        "P5_omits_error_link": 4,
+        "P6_omits_eligibility_caveat": 0
+      }
+    }
+  }
+}

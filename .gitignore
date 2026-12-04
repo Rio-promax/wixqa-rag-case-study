@@ -1,0 +1,32 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+wixqa-bench/.venv*/
+
+# Local scratch, backups, IDE/agent logs
+.workbuddy/
+wixqa-bench/.workbuddy_log
+wixqa-bench/.backup/
+wixqa-bench/tmp/
+.DS_Store
+Thumbs.db
+
+# Large regenerable vector & chunk caches (~8.3 GB)
+wixqa-bench/data/cache/*.f32
+wixqa-bench/data/cache/*.npz
+wixqa-bench/data/cache/*.pkl
+wixqa-bench/data/cache/chunks_*.jsonl
+wixqa-bench/data/cache/sent_*.jsonl
+wixqa-bench/data/cache/v3_*.jsonl
+wixqa-bench/data/cache/v4_slices.jsonl
+wixqa-bench/data/cache/v4_2_slices.jsonl
+wixqa-bench/data/cache/qvec_*.jsonl
+wixqa-bench/data/cache/section_questions*.jsonl
+wixqa-bench/data/cache/*.part*.f32

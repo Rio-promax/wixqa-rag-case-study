@@ -1,0 +1,36 @@
+CA1 66886 块 | CA2 21503 节 | 题 200 | 召回深度 300
+缓存已有 0 题，待跑 200 题
+  10/200  17s
+  20/200  29s
+  30/200  43s
+  40/200  54s
+  50/200  73s
+  60/200  89s
+  70/200  104s
+  80/200  118s
+  90/200  134s
+  100/200  147s
+  110/200  161s
+  120/200  192s
+  130/200  222s
+  140/200  256s
+  失败 expertwritten-0141: HTTP Error 429: Too Many Requests
+  150/200  293s
+  失败 expertwritten-0153: HTTP Error 429: Too Many Requests
+  160/200  327s
+  失败 expertwritten-0164: HTTP Error 429: Too Many Requests
+  170/200  360s
+  失败 expertwritten-0181: HTTP Error 429: Too Many Requests
+  180/200  404s
+  190/200  438s
+缓存完成 458s
+有效题数 196/200 | depth=300 池内含答案块 0.811
+
+配置                         全命中     任中     答案块进     答案节进    单元      字符    可见率
+V2_child10_win           0.648  0.755    0.429    0.505  20.5    5751  0.823
+A1_Rchild10_win          0.684  0.811    0.520    0.602  19.6    5555  0.850
+A2_Rchild10_art10        0.745  0.857    0.357    0.469  22.5    6392  0.853
+V1_sec10                 0.694  0.801    0.541    0.541  10.0   13724  0.911
+C1_Rchild_pool_sec10     0.724  0.847    0.653    0.653  10.0   13349  0.930
+
+→ D:\Codex\学习\wixqa-bench\runs\12_CA_offline\rerank_hier_d300.json

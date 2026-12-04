@@ -1,0 +1,8 @@
+{
+  "main_bad": [
+    "expertwritten-0020"
+  ],
+  "n_retry_files": 1,
+  "n_final": 200,
+  "out": "runs\\47_v4_7_qwen37_full200\\answers_final.jsonl"
+}

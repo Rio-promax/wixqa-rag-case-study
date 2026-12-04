@@ -1,0 +1,6589 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "n_q": 200,
+  "results": {
+    "ca1_chunk/orig": {
+      "index": "ca1_chunk/orig",
+      "overall": {
+        "n": 200,
+        "all_hit": 0.725,
+        "any_hit": 0.825,
+        "gold_in": 0.955
+      },
+      "single": {
+        "n": 148,
+        "all_hit": 0.831081081081081,
+        "any_hit": 0.831081081081081,
+        "gold_in": 0.831081081081081
+      },
+      "multi": {
+        "n": 52,
+        "all_hit": 0.4230769230769231,
+        "any_hit": 0.8076923076923077,
+        "gold_in": 1.3076923076923077
+      },
+      "rows": [
+        {
+          "qid": "expertwritten-0000",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0001",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0002",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0003",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0004",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0005",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0006",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0007",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0008",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0009",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0010",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0011",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0012",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0013",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0014",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0015",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0016",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0017",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0018",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0019",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0020",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0021",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0022",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0023",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0024",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0025",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0026",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0027",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0028",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0029",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0030",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0031",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0032",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0033",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0034",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0035",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0036",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0037",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0038",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0039",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0040",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0041",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0042",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0043",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0044",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0045",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0046",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0047",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0048",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0049",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0050",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0051",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0052",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0053",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0054",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0055",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0056",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0057",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0058",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0059",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0060",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0061",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 3
+        },
+        {
+          "qid": "expertwritten-0062",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0063",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0064",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0065",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0066",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0067",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0068",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0069",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0070",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0071",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0072",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0073",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0074",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0075",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0076",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0077",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0078",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0079",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0080",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0081",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0082",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0083",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0084",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0085",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0086",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0087",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0088",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0089",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0090",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0091",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0092",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0093",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0094",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0095",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0096",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0097",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0098",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0099",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0100",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0101",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0102",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0103",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0104",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0105",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0106",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0107",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0108",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0109",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0110",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0111",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0112",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0113",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0114",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0115",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0116",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0117",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0118",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0119",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0120",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0121",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0122",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0123",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0124",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0125",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0126",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0127",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0128",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0129",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0130",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0131",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0132",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0133",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0134",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0135",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0136",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0137",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0138",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0139",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0140",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0141",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0142",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0143",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0144",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0145",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0146",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0147",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0148",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0149",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0150",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0151",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0152",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0153",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0154",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0155",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0156",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0157",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0158",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0159",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0160",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0161",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0162",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0163",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0164",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0165",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0166",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0167",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0168",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0169",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0170",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0171",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0172",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0173",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0174",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0175",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0176",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0177",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0178",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0179",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0180",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0181",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0182",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0183",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0184",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0185",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0186",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0187",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0188",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0189",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0190",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0191",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0192",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0193",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0194",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0195",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0196",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0197",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0198",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0199",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        }
+      ]
+    },
+    "ca1_chunk/expanded": {
+      "index": "ca1_chunk/expanded",
+      "overall": {
+        "n": 200,
+        "all_hit": 0.615,
+        "any_hit": 0.725,
+        "gold_in": 0.85
+      },
+      "single": {
+        "n": 148,
+        "all_hit": 0.6891891891891891,
+        "any_hit": 0.6891891891891891,
+        "gold_in": 0.6891891891891891
+      },
+      "multi": {
+        "n": 52,
+        "all_hit": 0.40384615384615385,
+        "any_hit": 0.8269230769230769,
+        "gold_in": 1.3076923076923077
+      },
+      "rows": [
+        {
+          "qid": "expertwritten-0000",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0001",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0002",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0003",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0004",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0005",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0006",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0007",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0008",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0009",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0010",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0011",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0012",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0013",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0014",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0015",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0016",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0017",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0018",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0019",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0020",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0021",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0022",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0023",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0024",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0025",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0026",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0027",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0028",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0029",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0030",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0031",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0032",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0033",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0034",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0035",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0036",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0037",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0038",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0039",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0040",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0041",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0042",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0043",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0044",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0045",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0046",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0047",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0048",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0049",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0050",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0051",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0052",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0053",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0054",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0055",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0056",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0057",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0058",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0059",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0060",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0061",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 3
+        },
+        {
+          "qid": "expertwritten-0062",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0063",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0064",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0065",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0066",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0067",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0068",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0069",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0070",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0071",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0072",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0073",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0074",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0075",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0076",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0077",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0078",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0079",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0080",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0081",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0082",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0083",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0084",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0085",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0086",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0087",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0088",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0089",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0090",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0091",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0092",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0093",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0094",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0095",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0096",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0097",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0098",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0099",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0100",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0101",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0102",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0103",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0104",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0105",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0106",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0107",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0108",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0109",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0110",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0111",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0112",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0113",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0114",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0115",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0116",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0117",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0118",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0119",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0120",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0121",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0122",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0123",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0124",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0125",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0126",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0127",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0128",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0129",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0130",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0131",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0132",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0133",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0134",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0135",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0136",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0137",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0138",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0139",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0140",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0141",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0142",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0143",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0144",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0145",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0146",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0147",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0148",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0149",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0150",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0151",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0152",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0153",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0154",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0155",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0156",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0157",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0158",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0159",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0160",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0161",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0162",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0163",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0164",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0165",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0166",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0167",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0168",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0169",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0170",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0171",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0172",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0173",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0174",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0175",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0176",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0177",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0178",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0179",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0180",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0181",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0182",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0183",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0184",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0185",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0186",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0187",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0188",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0189",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0190",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0191",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0192",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0193",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0194",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0195",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0196",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0197",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0198",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0199",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        }
+      ]
+    },
+    "whole3000/orig": {
+      "index": "whole3000/orig",
+      "overall": {
+        "n": 200,
+        "all_hit": 0.66,
+        "any_hit": 0.79,
+        "gold_in": 0.88
+      },
+      "single": {
+        "n": 148,
+        "all_hit": 0.7837837837837838,
+        "any_hit": 0.7837837837837838,
+        "gold_in": 0.7837837837837838
+      },
+      "multi": {
+        "n": 52,
+        "all_hit": 0.3076923076923077,
+        "any_hit": 0.8076923076923077,
+        "gold_in": 1.1538461538461537
+      },
+      "rows": [
+        {
+          "qid": "expertwritten-0000",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0001",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0002",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0003",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0004",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0005",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0006",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0007",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0008",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0009",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0010",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0011",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0012",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0013",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0014",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0015",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0016",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0017",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0018",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0019",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0020",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0021",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0022",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0023",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0024",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0025",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0026",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0027",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0028",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0029",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0030",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0031",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0032",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0033",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0034",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0035",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0036",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0037",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0038",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0039",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0040",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0041",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0042",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0043",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0044",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0045",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0046",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0047",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0048",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0049",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0050",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0051",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0052",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0053",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0054",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0055",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0056",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0057",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0058",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0059",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0060",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0061",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 3
+        },
+        {
+          "qid": "expertwritten-0062",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0063",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0064",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0065",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0066",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0067",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0068",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0069",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0070",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0071",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0072",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0073",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0074",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0075",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0076",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0077",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0078",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0079",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0080",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0081",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0082",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0083",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0084",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0085",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0086",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0087",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0088",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0089",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0090",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0091",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0092",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0093",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0094",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0095",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0096",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0097",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0098",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0099",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0100",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0101",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0102",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0103",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0104",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0105",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0106",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0107",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0108",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0109",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0110",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0111",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0112",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0113",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0114",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0115",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0116",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0117",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0118",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0119",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0120",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0121",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0122",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0123",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0124",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0125",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0126",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0127",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0128",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0129",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0130",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0131",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0132",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0133",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0134",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0135",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0136",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0137",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0138",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0139",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0140",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0141",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0142",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0143",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0144",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0145",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0146",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0147",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0148",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0149",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0150",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0151",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0152",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0153",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0154",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0155",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0156",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0157",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0158",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0159",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0160",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0161",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0162",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0163",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0164",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0165",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0166",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0167",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0168",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0169",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0170",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0171",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0172",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0173",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0174",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0175",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0176",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0177",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0178",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0179",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0180",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0181",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0182",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0183",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0184",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0185",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0186",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0187",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0188",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0189",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0190",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0191",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0192",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0193",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0194",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0195",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0196",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0197",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0198",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0199",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        }
+      ]
+    },
+    "whole3000/expanded": {
+      "index": "whole3000/expanded",
+      "overall": {
+        "n": 200,
+        "all_hit": 0.575,
+        "any_hit": 0.715,
+        "gold_in": 0.795
+      },
+      "single": {
+        "n": 148,
+        "all_hit": 0.6891891891891891,
+        "any_hit": 0.6891891891891891,
+        "gold_in": 0.6891891891891891
+      },
+      "multi": {
+        "n": 52,
+        "all_hit": 0.25,
+        "any_hit": 0.7884615384615384,
+        "gold_in": 1.0961538461538463
+      },
+      "rows": [
+        {
+          "qid": "expertwritten-0000",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0001",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0002",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0003",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0004",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0005",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0006",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0007",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0008",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0009",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0010",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0011",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0012",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0013",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0014",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0015",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0016",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0017",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0018",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0019",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0020",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0021",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0022",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0023",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0024",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0025",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0026",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0027",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0028",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0029",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0030",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0031",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0032",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0033",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0034",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0035",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0036",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0037",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0038",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0039",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0040",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0041",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0042",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0043",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0044",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0045",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0046",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0047",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0048",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0049",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0050",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0051",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0052",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0053",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0054",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0055",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0056",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0057",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0058",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0059",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0060",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0061",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0062",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0063",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0064",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0065",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0066",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0067",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0068",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0069",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0070",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0071",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0072",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0073",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0074",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0075",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0076",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0077",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0078",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0079",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0080",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0081",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0082",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0083",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0084",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0085",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0086",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0087",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0088",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0089",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0090",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0091",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0092",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0093",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0094",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0095",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0096",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0097",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0098",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0099",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0100",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0101",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0102",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0103",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0104",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0105",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0106",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0107",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0108",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0109",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0110",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0111",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0112",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0113",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0114",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0115",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0116",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0117",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0118",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0119",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0120",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0121",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0122",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0123",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0124",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0125",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0126",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0127",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0128",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0129",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0130",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0131",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0132",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0133",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0134",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0135",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0136",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0137",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0138",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0139",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0140",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0141",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0142",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0143",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0144",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0145",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0146",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0147",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0148",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0149",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0150",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0151",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0152",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0153",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0154",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0155",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0156",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0157",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0158",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0159",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0160",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0161",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0162",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0163",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0164",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0165",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0166",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0167",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0168",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0169",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0170",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0171",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0172",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0173",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0174",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0175",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0176",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0177",
+          "n_gold": 3,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0178",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0179",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0180",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0181",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0182",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0183",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0184",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0185",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 2
+        },
+        {
+          "qid": "expertwritten-0186",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0187",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0188",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0189",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0190",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0191",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0192",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0193",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0194",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0195",
+          "n_gold": 2,
+          "subset": "multi",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0196",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": true,
+          "any_hit": true,
+          "gold_in": 1
+        },
+        {
+          "qid": "expertwritten-0197",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0198",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        },
+        {
+          "qid": "expertwritten-0199",
+          "n_gold": 1,
+          "subset": "single",
+          "all_hit": false,
+          "any_hit": false,
+          "gold_in": 0
+        }
+      ]
+    }
+  },
+  "flips": {
+    "ca1_chunk": {
+      "gain": 6,
+      "loss": 28,
+      "gain_qids": [
+        "expertwritten-0021",
+        "expertwritten-0062",
+        "expertwritten-0125",
+        "expertwritten-0127",
+        "expertwritten-0151",
+        "expertwritten-0159"
+      ],
+      "loss_qids": [
+        "expertwritten-0001",
+        "expertwritten-0010",
+        "expertwritten-0012",
+        "expertwritten-0018",
+        "expertwritten-0033",
+        "expertwritten-0036",
+        "expertwritten-0040",
+        "expertwritten-0055",
+        "expertwritten-0085",
+        "expertwritten-0093",
+        "expertwritten-0095",
+        "expertwritten-0101",
+        "expertwritten-0102",
+        "expertwritten-0131",
+        "expertwritten-0138",
+        "expertwritten-0139",
+        "expertwritten-0140",
+        "expertwritten-0147",
+        "expertwritten-0148",
+        "expertwritten-0149",
+        "expertwritten-0163",
+        "expertwritten-0168",
+        "expertwritten-0169",
+        "expertwritten-0175",
+        "expertwritten-0180",
+        "expertwritten-0182",
+        "expertwritten-0187",
+        "expertwritten-0191"
+      ]
+    },
+    "whole3000": {
+      "gain": 11,
+      "loss": 28,
+      "gain_qids": [
+        "expertwritten-0006",
+        "expertwritten-0021",
+        "expertwritten-0054",
+        "expertwritten-0058",
+        "expertwritten-0099",
+        "expertwritten-0113",
+        "expertwritten-0114",
+        "expertwritten-0126",
+        "expertwritten-0134",
+        "expertwritten-0166",
+        "expertwritten-0182"
+      ],
+      "loss_qids": [
+        "expertwritten-0004",
+        "expertwritten-0010",
+        "expertwritten-0025",
+        "expertwritten-0034",
+        "expertwritten-0036",
+        "expertwritten-0039",
+        "expertwritten-0047",
+        "expertwritten-0052",
+        "expertwritten-0055",
+        "expertwritten-0061",
+        "expertwritten-0075",
+        "expertwritten-0097",
+        "expertwritten-0108",
+        "expertwritten-0138",
+        "expertwritten-0143",
+        "expertwritten-0147",
+        "expertwritten-0148",
+        "expertwritten-0149",
+        "expertwritten-0156",
+        "expertwritten-0158",
+        "expertwritten-0169",
+        "expertwritten-0172",
+        "expertwritten-0175",
+        "expertwritten-0176",
+        "expertwritten-0178",
+        "expertwritten-0180",
+        "expertwritten-0191",
+        "expertwritten-0198"
+      ]
+    }
+  }
+}

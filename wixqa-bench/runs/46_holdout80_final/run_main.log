@@ -1,0 +1,98 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 80 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_7_compact_struct_holdout80.jsonl
+[orig] qids-file 指定 80 题（跳过用 --limit/--offset）
+[1/80]       21811ms (r0/g21811)  9302tok ctx=10 1960c I am inquiring about purchasing the yearly p
+[2/80]       21458ms (r0/g21458)  7481tok ctx=10 1162c I'm want to know how much it would cost to u
+[3/80]       31208ms (r0/g31208)  9380tok ctx=9 3515c How can I add discounts to my service prices
+[4/80]       26940ms (r0/g26940)  9349tok ctx=10 2565c How do I sync the hotel app with my calendar
+[5/80]       20758ms (r0/g20758)  8494tok ctx=10 1144c I cant access my old email address to change
+[6/80]       20394ms (r0/g20394)  7183tok ctx=10 2229c I forgot the password for my second Gmail ac
+[7/80]       41802ms (r0/g41802)  7958tok ctx=10 2570c I have not received my payment in my bank ac
+[8/80]       19214ms (r0/g19214)  9231tok ctx=10 1108c How do I block off time slots in a staff sch
+[9/80]       43246ms (r0/g43246)  8353tok ctx=10 1068c How can I delete items from a CMS collection
+[10/80]       17658ms (r0/g17658)  6074tok ctx=5 1417c I need to change my domain name to something
+[11/80]       12911ms (r0/g12911)  9111tok ctx=10  874c How long will it take for my products to sho
+[12/80]       21827ms (r0/g21827)  9108tok ctx=10 3162c I need to know if more information is requir
+[13/80]       19698ms (r0/g19698)  7813tok ctx=10 1774c I need to renew my Premium Business plan aft
+[14/80]       23971ms (r0/g23971)  9267tok ctx=9 2253c How can I set up an automation for a clients
+[15/80]       21487ms (r0/g21487)  9121tok ctx=10 1418c I received a manual payment from the pay but
+[16/80]       17379ms (r0/g17378)  8063tok ctx=10  656c I want to change the header background to bl
+[17/80]       21744ms (r0/g21744)     0tok ctx=10    0c I want to enable customers to personalize sh  !! APIConnectionError: Connection error.
+[18/80]       14067ms (r0/g14067)     0tok ctx=10    0c I want to know how to add a subscribe form t  !! APIConnectionError: Connection error.
+[19/80]       13129ms (r0/g13129)     0tok ctx=10    0c I want to know how to add or mark a certain   !! APIConnectionError: Connection error.
+[20/80]       18950ms (r0/g18950)  8242tok ctx=10  880c I want to know where to find Marketing Integ
+[21/80] esc?  52200ms (r0/g52200)  8198tok ctx=10 2372c I need help processing a refund for a recurr
+[22/80]       18680ms (r0/g18680)  9278tok ctx=10 1663c I want to switch my current domain on premiu
+[23/80]       19002ms (r0/g19002)  8087tok ctx=10 1125c I want to take the home page of my copy site
+[24/80]       33714ms (r0/g33714)  8254tok ctx=10 1009c I want to unfreeze the header on my Wix site
+[25/80]       13715ms (r0/g13715)  8508tok ctx=10 1070c I want to update the picture that appears wh
+[26/80]       19630ms (r0/g19630)  8917tok ctx=10  977c I would like to know how to set up a policy 
+[27/80]       32072ms (r0/g32072)  7469tok ctx=6  936c I would like to know the cost of 1 business 
+[28/80]       30999ms (r0/g30999)  9215tok ctx=10 1567c I'm interested in customizing the layout of 
+[29/80]       18136ms (r0/g18136)  7774tok ctx=3  994c I'm a sole trader in the UK. What account ty
+[30/80]       16423ms (r0/g16423)  8841tok ctx=10 1566c Im encountering an error with Wix Payments r
+[31/80]       20275ms (r0/g20275)  7862tok ctx=10 2374c Im having trouble figuring out which PayPal 
+[32/80]      106632ms (r0/g106632)  9168tok ctx=10 1184c Im having trouble finding the address sectio
+[33/80]       18588ms (r0/g18588)  9095tok ctx=10 1641c Im having trouble finding the arrows and the
+[34/80] esc?  23277ms (r0/g23277)  7900tok ctx=10 2491c Im having trouble finding the payments secti
+[35/80]       14545ms (r0/g14545)  7837tok ctx=10  835c What is the pricing for email marketing on W
+[36/80]       13118ms (r0/g13118)  8190tok ctx=10  928c Im inquiring about the duration for Wix paym
+[37/80]      102631ms (r0/g102631)  9341tok ctx=10 1759c Im looking to create an automation for a sta
+[38/80]       38017ms (r0/g38017)  9259tok ctx=10 2660c I would like to know how to customize the co
+[39/80]       29344ms (r0/g29344)  9621tok ctx=10 3955c Im troubleshooting why my automated email is
+[40/80]       15983ms (r0/g15983)  8702tok ctx=10  973c Im trying to add a hamburger menu to my desk
+[41/80]       95764ms (r0/g95764)  8203tok ctx=10 1998c Im using Wix Payments and Im trying to figur
+[42/80]       43301ms (r0/g43301)  9281tok ctx=10 3002c My banking information for payouts hasnt bee
+[43/80]       27298ms (r0/g27298)  8142tok ctx=10 1247c My business email in GMAIL suite is suspende
+[44/80]       15540ms (r0/g15540)  7785tok ctx=10 1149c My customers are unable to complete orders w
+[45/80] esc?  38386ms (r5/g38380)  9204tok ctx=10  851c My Premium plan auto-renewed, and Im seeking
+[46/80]       14913ms (r0/g14913)  8063tok ctx=10 1080c Potential clients are unable to book a tour 
+[47/80]       19938ms (r0/g19938)  8253tok ctx=10 2490c User is inquiring about setting up the websi
+[48/80]       22112ms (r0/g22112)  9554tok ctx=9 2437c User is requesting assistance with adjusting
+[49/80] esc?  12985ms (r0/g12985)  7853tok ctx=9  805c I am not satisfied with the product and woul
+[50/80]       17345ms (r0/g17345)  9179tok ctx=9 1529c I need help enabling customers to purchase m
+[51/80]       28033ms (r0/g28033)  9830tok ctx=10 3271c I need to know how to reinstall the blog app
+[52/80]       19909ms (r0/g19909)  8979tok ctx=10 1759c I need help with our Google Ads campaign. I 
+[53/80]       13924ms (r0/g13924)  7882tok ctx=10 1186c I want to know how to go back to the history
+[54/80]       25292ms (r0/g25292)  8834tok ctx=10 1727c I need to know how to transfer the edited pa
+[55/80]       11820ms (r0/g11820)     0tok ctx=10    0c I want to update the Wix Editor to the new W  !! APIConnectionError: Connection error.
+[56/80]       26343ms (r0/g26343)  9053tok ctx=10 1038c I want to know if theres a way to hide a pag
+[57/80]       16299ms (r0/g16299)  7928tok ctx=10  906c I want to make a duplicate version in the da
+[58/80]       18753ms (r0/g18753)  7988tok ctx=10 1330c I need help setting up an email for website 
+[59/80]       27222ms (r0/g27222)  8013tok ctx=10 2968c I created a website using the Wix Editor, bu
+[60/80]       17843ms (r0/g17843)  8341tok ctx=10 1702c I'm experiencing slow performance and unresp
+[61/80]       16728ms (r0/g16728)     0tok ctx=10    0c Im having trouble adding a page to the horiz  !! APIConnectionError: Connection error.
+[62/80]       24318ms (r0/g24318)  8940tok ctx=10 1937c Im having trouble adjusting the page height 
+[63/80]       30400ms (r0/g30400) 10026tok ctx=10 3817c Im having trouble adding content to a repeat
+[64/80]       26316ms (r0/g26316)  8454tok ctx=10 2183c My website displays correctly on PC and smar
+[65/80]       17677ms (r0/g17677)  8832tok ctx=10 1474c I am struggling with adjusting section heigh
+[66/80]       47396ms (r0/g47396)  8724tok ctx=10 1805c How can I use the Toolbar and Layers Panel i
+[67/80]       70067ms (r0/g70067)  7231tok ctx=10 1684c Im having trouble changing the browser tab t
+[68/80]       15736ms (r0/g15736)  8767tok ctx=10 1116c I need help adding a button with a link in t
+[69/80]       35951ms (r0/g35951)     0tok ctx=10    0c Im using the Wix website editor and Im exper  !! APIConnectionError: Connection error.
+[70/80]       21728ms (r0/g21728)  8819tok ctx=10 1517c How can I edit a published website?
+[71/80]       60916ms (r0/g60916) 10413tok ctx=10 4484c I would like to know how to set up all avail
+[72/80]       24188ms (r0/g24188)  8870tok ctx=10  769c Hey! I finished the "Verifying Your Site wit
+[73/80]       13036ms (r0/g13036)     0tok ctx=10    0c Hey! I finished the "Verifying Your Site wit  !! APIConnectionError: Connection error.
+[74/80]       25563ms (r0/g25563)  9668tok ctx=10 2434c I need to update the inventory for over 100 
+[75/80]       15547ms (r0/g15547)  9036tok ctx=10 1126c I want to completely remove the login bar an
+[76/80]       26332ms (r0/g26332)  9232tok ctx=10  931c I need to know how to prevent an item in my 
+[77/80]       18745ms (r0/g18745)  9283tok ctx=10 1030c Im looking for the autoplay toggle for a vid
+[78/80]       34825ms (r0/g34825)  9095tok ctx=10 1745c Im experiencing an issue with a strangely la
+[79/80]       23868ms (r0/g23868)  8433tok ctx=10  861c Im having trouble removing the collapsible t
+[80/80]       29535ms (r0/g29535)  8238tok ctx=9 2035c How does the pricing for Google Ads work?
+
+[summary] n=80  err=7
+  retrieval_hit   0.850
+  retrieval_recall0.896
+  F1              0.398
+  escalated       0  would_escalate 4  truncated 0
+  avg tokens      7868
+  avg latency     27232 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\46_holdout80_final\holdout80_answers.jsonl

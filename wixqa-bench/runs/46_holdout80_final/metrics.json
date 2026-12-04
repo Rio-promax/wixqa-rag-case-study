@@ -1,0 +1,162 @@
+{
+  "n": 80,
+  "bootstrap": {
+    "n": 5000,
+    "seed": 0,
+    "ci": "90% percentile"
+  },
+  "tau_frozen": 0.4167,
+  "audit": {
+    "n": {
+      "main": 80,
+      "armC": 80,
+      "holdout": 80,
+      "r0": 200
+    },
+    "ctx": {
+      "max_body_chars": 20000,
+      "max_effective_chars": 21371,
+      "avg_effective_chars": 18248.775,
+      "n_over_22k": 0
+    },
+    "qc": {
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "judge_error": 0,
+      "trunc": 0,
+      "avg_prompt_chars": 18240.05,
+      "avg_total_tokens": 8683.45,
+      "avg_latency_ms": 27857.617500000004,
+      "judge_tokens": {
+        "in": 1678513,
+        "out": 27821
+      }
+    }
+  },
+  "main": {
+    "factuality": {
+      "mean": 0.9241666666666667,
+      "ci90": [
+        0.8906145833333333,
+        0.9547916666666667
+      ]
+    },
+    "groundedness": {
+      "mean": 0.9943750000000001,
+      "ci90": [
+        0.9914583333333333,
+        0.9970833333333333
+      ]
+    },
+    "context_recall": {
+      "mean": 0.9493749999999999,
+      "ci90": [
+        0.915,
+        0.97875
+      ]
+    },
+    "retrieval_hit": {
+      "mean": 0.85,
+      "ci90": [
+        0.7875,
+        0.9125
+      ]
+    },
+    "retrieval_recall": {
+      "mean": 0.8958325,
+      "ci90": [
+        0.8458325,
+        0.9416662500000001
+      ]
+    }
+  },
+  "paired_vs_r0": {
+    "factuality": {
+      "final": 0.9241666666666667,
+      "r0": 0.8289583333333332,
+      "delta": 0.09520833333333334,
+      "ci90": [
+        0.04895833333333335,
+        0.14459375000000005
+      ],
+      "up_down_tie": [
+        42,
+        11,
+        27
+      ],
+      "verdict": "通过"
+    },
+    "groundedness": {
+      "final": 0.9943750000000001,
+      "r0": 0.9479166666666666,
+      "delta": 0.046458333333333345,
+      "ci90": [
+        0.02645833333333334,
+        0.06958333333333333
+      ],
+      "up_down_tie": [
+        29,
+        4,
+        47
+      ],
+      "verdict": "通过"
+    },
+    "context_recall": {
+      "final": 0.9493749999999999,
+      "r0": 0.9012499999999999,
+      "delta": 0.048124999999999994,
+      "ci90": [
+        -0.0031250000000000028,
+        0.100625
+      ],
+      "up_down_tie": [
+        14,
+        5,
+        61
+      ],
+      "verdict": "无差异（CI 跨 0）"
+    }
+  },
+  "armC": {
+    "risk_definition": "score_only = 1 - clamp(overall_readiness,0,3)/3; no hard redlines; auto iff score <= 0.4167",
+    "tau": 0.4167,
+    "AUROC_F<0.7": {
+      "value": 0.6835585585585585,
+      "ci90": [
+        0.4104607958251794,
+        0.9468153946510112
+      ],
+      "n_positive": 6
+    },
+    "AUROC_F<0.5": {
+      "value": 0.652,
+      "ci90": [
+        0.318934649122807,
+        0.9748731326262969
+      ],
+      "n_positive": 5
+    },
+    "n_auto": 61,
+    "coverage": 0.7625,
+    "F@Auto": 0.9527322404371585,
+    "delta_F@Auto": 0.028565573770491848,
+    "F@Escalate": 0.8324561403508772,
+    "low_n": 6,
+    "low_intercept_n": 4,
+    "low_intercept_rate": 0.6666666666666667,
+    "severe_n": 5,
+    "severe_intercept_n": 3,
+    "severe_intercept_rate": 0.6,
+    "severe_leaked_qids": [
+      "expertwritten-0037",
+      "expertwritten-0171"
+    ],
+    "low_leaked_qids": [
+      "expertwritten-0037",
+      "expertwritten-0171"
+    ],
+    "cost_jev_tokens": 399190,
+    "cost_jev_usd": 0.167699
+  }
+}

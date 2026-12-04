@@ -1,0 +1,3 @@
+[2026-11-27 00:32:36] waiting for PID 343 (external rejudge) to finish
+[2026-11-27 00:37:48] external job done; starting probe+rejudge
+ABORT: connectivity probe failed

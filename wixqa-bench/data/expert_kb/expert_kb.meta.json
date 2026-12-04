@@ -1,0 +1,15 @@
+{
+  "count": 17,
+  "dim": 1024,
+  "dtype": "float32",
+  "normalized": true,
+  "embed_model": "BAAI/bge-m3",
+  "max_f": 0.7,
+  "include_miss": true,
+  "source_runs": [
+    "runs\\45_hetero_rejudge_qwen38_120\\r37_p60_qwen38.jsonl",
+    "runs\\45_hetero_rejudge_qwen38_120\\r38b_p60v2_qwen38.jsonl"
+  ],
+  "cache_hits": 17,
+  "api_embedded": 0
+}

@@ -1,0 +1,83 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=3d7a18a6c825
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 qwen3.7-flash @ https://dashscope.aliyuncs.com/compatible-mode/v1 思考模式=关闭 max_tokens=800
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_p60.jsonl
+[orig] qids-file 指定 60 题（跳过用 --limit/--offset）
+[1/60]        7309ms (r0/g7308)  1924tok ctx=6  702c Can I start accepting payments on my site wh
+[2/60]        6839ms (r0/g6839)  2065tok ctx=7 1110c I want to know if the Wix store function wor
+[3/60]        9346ms (r0/g9346)  2104tok ctx=7 1900c I have created pages in the Wix editor, but 
+[4/60]        8551ms (r0/g8551)  2141tok ctx=7 1793c I need assistance with creating custom hours
+[5/60]        8595ms (r0/g8595)  1651tok ctx=7 1564c I need to know how to change the order of my
+[6/60]        8093ms (r0/g8093)  1825tok ctx=7 1433c Hoe can I restore the selection of projects 
+[7/60]        7798ms (r0/g7798)  1773tok ctx=4  980c I need to switch my business type from sole 
+[8/60]        7494ms (r0/g7494)  1980tok ctx=7  968c I need to update the og:image for my entire 
+[9/60]        7586ms (r0/g7586)  1818tok ctx=7 1227c How can I add a personalized name to my auto
+[10/60]        6251ms (r0/g6251)  1856tok ctx=7  593c How can I add delivery information to my pro
+[11/60]        8488ms (r0/g8488)  1560tok ctx=7 1660c I want to delete other payment methods and k
+[12/60]        7354ms (r0/g7354)  2113tok ctx=7  855c I would like to download the reports of my w
+[13/60]        5817ms (r0/g5817)  1257tok ctx=8  218c I would like to know how many options Wix of
+[14/60]        7555ms (r0/g7555)  2162tok ctx=5 1379c I'd like to see what items my customers adde
+[15/60]        7252ms (r0/g7252)  1928tok ctx=7  921c I would like to view my invoices.
+[16/60]        6393ms (r0/g6393)  1268tok ctx=7  644c Im experiencing trouble with the website edi
+[17/60]        6623ms (r0/g6623)  1533tok ctx=7  688c Im having trouble resizing the gallery widge
+[18/60]        7575ms (r0/g7575)  2046tok ctx=8 1077c Im having trouble updating the terms & condi
+[19/60]        9599ms (r0/g9599)  2148tok ctx=7 2036c Im having trouble with the verification proc
+[20/60]        6816ms (r0/g6816)  1981tok ctx=7  835c What are the collection limits in Wix Store?
+[21/60] esc?   6883ms (r0/g6883)  1813tok ctx=8  983c Im inquiring about the refund policy for can
+[22/60]        7332ms (r0/g7332)  1726tok ctx=7 1171c I would like to know how to customize the te
+[23/60]        9350ms (r0/g9350)  2204tok ctx=6 1652c Im not seeing a payment reflected in my Chas
+[24/60]        7020ms (r0/g7020)  2186tok ctx=7 1098c Im trying to connect my domain to the correc
+[25/60]        8343ms (r0/g8343)  2146tok ctx=7 1744c Im trying to set up events with my Meta Pixe
+[26/60]        6761ms (r0/g6761)  2092tok ctx=7 1042c I'd like to know how to customize the cart p
+[27/60]        8479ms (r0/g8479)  2173tok ctx=7 1497c My automated emails triggered by form submis
+[28/60]       11222ms (r0/g11222)  2202tok ctx=7 2549c My emails sent through Wix Email Marketing a
+[29/60]       10359ms (r0/g10359)  2370tok ctx=7 2265c My old website pages are still showing on Go
+[30/60]        9377ms (r0/g9377)  1812tok ctx=7 2010c My website does not appear in search engine 
+[31/60]        9417ms (r0/g9417)  1954tok ctx=7 1850c My website stopped working, and I received a
+[32/60]       10317ms (r0/g10317)  2282tok ctx=6 2115c My Wix Payments account verification documen
+[33/60]        7332ms (r0/g7332)  1605tok ctx=7 1125c The picture on my mobile site is dark. Its a
+[34/60]        7385ms (r0/g7385)  1798tok ctx=7 1268c I would like to know how to sell products on
+[35/60]        7578ms (r0/g7578)  1828tok ctx=7 1337c I am experiencing issues with fonts not disp
+[36/60]        6646ms (r0/g6646)  1995tok ctx=7  948c I need help adding new bank details to Wix P
+[37/60]        6641ms (r0/g6641)  1974tok ctx=7  802c I am trying to cancel my Premium subscriptio
+[38/60]        6590ms (r0/g6590)  1954tok ctx=7  868c How can I rename web links?
+[39/60]        6732ms (r0/g6732)  1417tok ctx=7  932c Im having trouble removing a lightbox I adde
+[40/60]        6154ms (r0/g6154)  1893tok ctx=7  521c I accidentally erased something in the Wix E
+[41/60]       10395ms (r0/g10395)  2251tok ctx=7 2634c Im trying to connect my business Instagram a
+[42/60]        7608ms (r0/g7608)  1846tok ctx=7 1341c I need help with switching my websites templ
+[43/60]       10358ms (r0/g10358)  2501tok ctx=7 2039c Im experiencing a 404 error when trying to a
+[44/60]        8427ms (r0/g8427)  2040tok ctx=7 1529c I want to know how to transfer the edited pa
+[45/60]        7571ms (r0/g7571)  2057tok ctx=7 1167c Im experiencing an issue with my image on th
+[46/60]        9940ms (r0/g9940)  2096tok ctx=9 2112c Im encountering an Error 403 "We Looked Ever
+[47/60]        7994ms (r0/g7994)  1798tok ctx=7 1184c I want to use pre-set Wix website designs.
+[48/60]        7185ms (r0/g7184)  2028tok ctx=7  927c I would like to change the text size.
+[49/60]        8557ms (r0/g8557)  1971tok ctx=7 1785c Im experiencing unwanted gaps at the bottom 
+[50/60]        8175ms (r0/g8175)  2148tok ctx=7 1778c I need info on third-party POS solutions tha
+[51/60]        9005ms (r0/g9005)  2236tok ctx=7 1904c I am unable to open the Wix Editor on Google
+[52/60]        7757ms (r0/g7757)  2014tok ctx=7 1226c How can I get a printed receipt for Wix Mobi
+[53/60]        7246ms (r0/g7246)  2174tok ctx=6 1093c How can I set up a flat rate shipping fee in
+[54/60]        9552ms (r0/g9552)  2252tok ctx=7 2316c Im experiencing issues with the mobile view 
+[55/60]        8007ms (r0/g8007)  2102tok ctx=7 1360c I need to connect the elements on my dynamic
+[56/60]        6663ms (r0/g6663)  1632tok ctx=7  885c How users can check my calendar on the websi
+[57/60]        6865ms (r0/g6864)  2042tok ctx=6  932c I want to add and format text in a Rich Text
+[58/60]        5982ms (r0/g5982)  1854tok ctx=7  669c I want to retry a subscription payment using
+[59/60]        7426ms (r0/g7426)  1639tok ctx=9 1058c Im having trouble resizing the image and add
+[60/60]        6799ms (r0/g6799)  1534tok ctx=7  897c I want to start a new website design from sc
+[judge] qwen3.8-flash 并发 4
+  judge 1/60  judge 2/60  judge 3/60  judge 4/60  judge 5/60  judge 6/60  judge 7/60  judge 8/60  judge 9/60  judge 10/60  judge 11/60  judge 12/60  judge 13/60  judge 14/60  judge 15/60  judge 16/60  judge 17/60  judge 18/60  judge 19/60  judge 20/60  judge 21/60  judge 22/60  judge 23/60  judge 24/60  judge 25/60  judge 26/60  judge 27/60  judge 28/60  judge 29/60  judge 30/60  judge 31/60  judge 32/60  judge 33/60  judge 34/60  judge 35/60  judge 36/60  judge 37/60  judge 38/60  judge 39/60  judge 40/60  judge 41/60  judge 42/60  judge 43/60  judge 44/60  judge 45/60  judge 46/60  judge 47/60  judge 48/60  judge 49/60  judge 50/60  judge 51/60  judge 52/60  judge 53/60  judge 54/60  judge 55/60  judge 56/60  judge 57/60  judge 58/60  judge 59/60  judge 60/60
+
+[summary] n=60  err=0
+  Factuality      0.723
+  ContextRecall   0.755
+  Groundedness    0.924
+  retrieval_hit   0.733
+  retrieval_recall0.794
+  F1              0.433
+  escalated       0  would_escalate 1  truncated 0
+  avg tokens      1946
+  avg latency     7879 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\26_v4_p60\v4_p60_depth7.jsonl

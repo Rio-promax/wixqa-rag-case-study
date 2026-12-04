@@ -1,0 +1,15 @@
+=== R46 v4.7 离线关卡 ctx_v4_7_compact_struct_holdout80 ===
+[PASS] n == 80: 80
+[PASS] 双臂 all_hit 一致: v4.4 68/80 vs v4.7 68/80 (article_id 集合逐题一致，Top-10 内 overview 软降权 0.03)
+[PASS] 全部 body_chars <= 20000: 超预算 0 题, max=20000
+[PASS] 全部 effective_chars <= 22000: 超限 0 题, max=21371, 触发 metrics.py 24,000 截断 0 题
+[PASS] 同篇区间重叠 == 0: max=0
+missing_doctype    = 0/778
+avg_total_chars    = 18,240.0 (包含目录与边界)
+avg_body_chars     = 16,989.8 (纯正文)
+avg_overview_chars = 608.9
+avg_gold_body      = 3,019.9 (纯金标正文，含金量 17.8%)
+avg_ret_recall     = 0.8958
+B 类（金标短文<=2500字且进 v4.4 Top-10）33 题 / 涉及 34 篇金标短文：题级金标全文覆盖 v4.4 26/33 (78.8%) -> v4.7 32/33 (97.0%)
+扩充统计: full 206 篇, partial 47 篇, fallback 13 篇, Top-1~3 受限 doctype 跳过 9 篇
+-> data\cache\ctx_v4_7_compact_struct_holdout80.jsonl

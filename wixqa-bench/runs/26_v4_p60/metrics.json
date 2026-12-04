@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "v4": {
+      "factuality": 0.7383,
+      "context_recall": 0.7575,
+      "groundedness": 0.9125,
+      "retrieval_hit": 0.8167,
+      "retrieval_recall": 0.8528,
+      "chars": 7982.4,
+      "tokens": 2138.2,
+      "latency_ms": 7941.0
+    },
+    "24A": {
+      "factuality": 0.7792,
+      "context_recall": 0.8075,
+      "groundedness": 0.9058,
+      "retrieval_hit": 0.7333,
+      "retrieval_recall": 0.7972,
+      "chars": 8425.9,
+      "tokens": 2191.3,
+      "latency_ms": 6678.0
+    },
+    "14-4": {
+      "factuality": 0.7936,
+      "context_recall": 0.8258,
+      "groundedness": 0.9275,
+      "retrieval_hit": 0.7333,
+      "retrieval_recall": 0.7889,
+      "chars": 14019.4,
+      "tokens": 3315.5,
+      "latency_ms": 12508.0
+    }
+  },
+  "paired": {
+    "24A": {
+      "dF": -0.0408,
+      "dF_ci90": [
+        -0.0917,
+        0.0108
+      ],
+      "dCR": -0.05,
+      "dCR_ci90": [
+        -0.1158,
+        0.0158
+      ],
+      "win": 11,
+      "lose": 19,
+      "tie": 30,
+      "hit_b": 8,
+      "hit_c": 3
+    },
+    "14-4": {
+      "dF": -0.0553,
+      "dF_ci90": [
+        -0.1108,
+        -0.0003
+      ],
+      "dCR": -0.0683,
+      "dCR_ci90": [
+        -0.1475,
+        0.0075
+      ],
+      "win": 15,
+      "lose": 26,
+      "tie": 19,
+      "hit_b": 7,
+      "hit_c": 2
+    }
+  },
+  "ctx": {
+    "avg_chars": 7982.4,
+    "avg_docs": 9.47,
+    "avg_segments": 9.9
+  }
+}

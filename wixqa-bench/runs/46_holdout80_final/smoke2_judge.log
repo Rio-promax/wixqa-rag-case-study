@@ -1,0 +1,3 @@
+[rejudge] 2/2 待评 | qwen3.8-flash @ https://dashscope.aliyuncs.com/compatible-mode/v1 | F×3 G×3 CR=1
+  rejudge 2/2
+[done] n=2 | F=0.5500 | CR=1.0000 | G=1.0000 | judge_tokens(in=45165, out=784, total=45949) -> runs\46_holdout80_final\smoke2_qwen38.jsonl

@@ -1,0 +1,83 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=3d7a18a6c825
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 Qwen/Qwen3.8-27B @ https://api.siliconflow.cn/v1 思考模式=关闭 max_tokens=800
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_ab_v3_B_p60.jsonl
+[orig] qids-file 指定 60 题（跳过用 --limit/--offset）
+[1/60]       11649ms (r0/g11649)  2237tok ctx=10  888c Can I start accepting payments on my site wh
+[2/60]       43728ms (r0/g43728)  2081tok ctx=10 2102c I want to know if the Wix store function wor
+[3/60]       35076ms (r0/g35076)  2275tok ctx=10 2937c I have created pages in the Wix editor, but 
+[4/60]       32102ms (r0/g32102)  2854tok ctx=10 1923c I need assistance with creating custom hours
+[5/60]       23062ms (r0/g23062)  1514tok ctx=10 1624c I need to know how to change the order of my
+[6/60]       27778ms (r0/g27778)  2237tok ctx=10 1608c Hoe can I restore the selection of projects 
+[7/60]       32766ms (r0/g32766)  1063tok ctx=5 1067c I need to switch my business type from sole 
+[8/60]       45271ms (r0/g45271)  1903tok ctx=10 1335c I need to update the og:image for my entire 
+[9/60]       43534ms (r0/g43534)  2427tok ctx=10 2711c How can I add a personalized name to my auto
+[10/60]       58271ms (r0/g58271)  2197tok ctx=10 1355c How can I add delivery information to my pro
+[11/60]       22111ms (r0/g22111)  1183tok ctx=10 1247c I want to delete other payment methods and k
+[12/60]       18723ms (r0/g18722)  1832tok ctx=10  656c I would like to download the reports of my w
+[13/60]       14371ms (r0/g14370)  1404tok ctx=10  253c I would like to know how many options Wix of
+[14/60]       44823ms (r0/g44823)  1834tok ctx=10 1343c I'd like to see what items my customers adde
+[15/60]       33305ms (r0/g33305)  1572tok ctx=10 1228c I would like to view my invoices.
+[16/60]       97878ms (r0/g97878)  2080tok ctx=10 2056c Im experiencing trouble with the website edi
+[17/60]      143358ms (r0/g143358)  1761tok ctx=10 1912c Im having trouble resizing the gallery widge
+[18/60]       22241ms (r0/g22241)  2157tok ctx=10 1445c Im having trouble updating the terms & condi
+[19/60]       27850ms (r0/g27850)  2903tok ctx=10 2822c Im having trouble with the verification proc
+[20/60]       43025ms (r0/g43025)  1618tok ctx=10  817c What are the collection limits in Wix Store?
+[21/60] esc?  21220ms (r0/g21220)  2420tok ctx=10 1148c Im inquiring about the refund policy for can
+[22/60]      260882ms (r0/g260882)  2272tok ctx=10 1373c I would like to know how to customize the te
+[23/60]       24143ms (r0/g24143)  2398tok ctx=10  861c Im not seeing a payment reflected in my Chas
+[24/60]       21095ms (r0/g21095)  3232tok ctx=10  932c Im trying to connect my domain to the correc
+[25/60]      147395ms (r0/g147395)  1782tok ctx=10 1389c Im trying to set up events with my Meta Pixe
+[26/60]       14843ms (r0/g14842)  2206tok ctx=10  687c I'd like to know how to customize the cart p
+[27/60]       27939ms (r0/g27939)  4221tok ctx=10 2815c My automated emails triggered by form submis
+[28/60]       29866ms (r0/g29866)  2910tok ctx=10 3429c My emails sent through Wix Email Marketing a
+[29/60]       14936ms (r0/g14936)  2195tok ctx=10 2052c My old website pages are still showing on Go
+[30/60]       36078ms (r0/g36078)  2419tok ctx=10 3314c My website does not appear in search engine 
+[31/60]       31467ms (r0/g31467)  2311tok ctx=10 2436c My website stopped working, and I received a
+[32/60]       37782ms (r0/g37782)  3444tok ctx=10 1712c My Wix Payments account verification documen
+[33/60]       24088ms (r0/g24088)  2122tok ctx=10 1893c The picture on my mobile site is dark. Its a
+[34/60]       16061ms (r0/g16061)  1897tok ctx=10 1547c I would like to know how to sell products on
+[35/60]       17324ms (r0/g17324)  1974tok ctx=10 2068c I am experiencing issues with fonts not disp
+[36/60]       14358ms (r0/g14358)  1730tok ctx=10  848c I need help adding new bank details to Wix P
+[37/60]       17813ms (r0/g17813)  2180tok ctx=10 1031c I am trying to cancel my Premium subscriptio
+[38/60]        9394ms (r0/g9394)  1888tok ctx=10  848c How can I rename web links?
+[39/60]       10240ms (r0/g10240)  1567tok ctx=10  353c Im having trouble removing a lightbox I adde
+[40/60]      128852ms (r0/g128852)  1418tok ctx=10  634c I accidentally erased something in the Wix E
+[41/60]       11726ms (r0/g11726)  2069tok ctx=10 1017c Im trying to connect my business Instagram a
+[42/60]       17369ms (r0/g17369)  1682tok ctx=10 1902c I need help with switching my websites templ
+[43/60]       34133ms (r0/g34133)  2209tok ctx=10 1627c Im experiencing a 404 error when trying to a
+[44/60]       86454ms (r0/g86454)  2198tok ctx=10 1609c I want to know how to transfer the edited pa
+[45/60]       11632ms (r0/g11632)  1826tok ctx=10 1299c Im experiencing an issue with my image on th
+[46/60]       16000ms (r0/g16000)  1610tok ctx=10 1953c Im encountering an Error 403 "We Looked Ever
+[47/60]       17432ms (r0/g17432)  1744tok ctx=10 1899c I want to use pre-set Wix website designs.
+[48/60]        8812ms (r0/g8812)  1284tok ctx=10  532c I would like to change the text size.
+[49/60]       13595ms (r0/g13595)  1969tok ctx=10 1687c Im experiencing unwanted gaps at the bottom 
+[50/60]        8077ms (r0/g8077)  1594tok ctx=10  661c I need info on third-party POS solutions tha
+[51/60]       13259ms (r0/g13259)  2628tok ctx=10 1627c I am unable to open the Wix Editor on Google
+[52/60]        4145ms (r0/g4145)     0tok ctx=10    0c How can I get a printed receipt for Wix Mobi  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[53/60]        7130ms (r0/g7130)     0tok ctx=10    0c How can I set up a flat rate shipping fee in  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[54/60]        6633ms (r0/g6633)     0tok ctx=10    0c Im experiencing issues with the mobile view   !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[55/60]        3578ms (r0/g3578)     0tok ctx=10    0c I need to connect the elements on my dynamic  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[56/60]        3589ms (r0/g3589)     0tok ctx=10    0c How users can check my calendar on the websi  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[57/60]        6259ms (r0/g6259)     0tok ctx=10    0c I want to add and format text in a Rich Text  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[58/60]        4095ms (r0/g4095)     0tok ctx=10    0c I want to retry a subscription payment using  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[59/60]        6620ms (r0/g6620)     0tok ctx=10    0c Im having trouble resizing the image and add  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[60/60]        3820ms (r0/g3820)     0tok ctx=10    0c I want to start a new website design from sc  !! APIStatusError: Error code: 402 - {'code': 30001, 'message':
+[judge] deepseek-ai/DeepSeek-V4-Pro 并发 4
+  judge 1/60  judge 2/60  judge 3/60  judge 4/60  judge 5/60  judge 6/60  judge 7/60  judge 8/60  judge 9/60  judge 10/60  judge 11/60  judge 12/60  judge 13/60  judge 14/60  judge 15/60  judge 16/60  judge 17/60  judge 18/60  judge 19/60  judge 20/60  judge 21/60  judge 22/60  judge 23/60  judge 24/60  judge 25/60  judge 26/60  judge 27/60  judge 28/60  judge 29/60  judge 30/60  judge 31/60  judge 32/60  judge 33/60  judge 34/60  judge 35/60  judge 36/60  judge 37/60  judge 38/60  judge 39/60  judge 40/60  judge 41/60  judge 42/60  judge 43/60  judge 44/60  judge 45/60  judge 46/60  judge 47/60  judge 48/60  judge 49/60  judge 50/60  judge 51/60  judge 52/60  judge 53/60  judge 54/60  judge 55/60  judge 56/60  judge 57/60  judge 58/60  judge 59/60  judge 60/60
+
+[summary] n=60  err=9
+  Factuality      nan
+  ContextRecall   nan
+  Groundedness    nan
+  retrieval_hit   0.733
+  retrieval_recall0.806
+  F1              0.372
+  escalated       0  would_escalate 1  truncated 1
+  avg tokens      1776
+  avg latency     33518 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\23_ab_v3_B_p60\ab_v3_B_p60.jsonl

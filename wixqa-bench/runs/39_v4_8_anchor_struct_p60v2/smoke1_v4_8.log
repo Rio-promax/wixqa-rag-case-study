@@ -1,0 +1,25 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_8_anchor_struct_p60v2.jsonl
+[orig] qids-file 指定 1 题（跳过用 --limit/--offset）
+[1/1]       24292ms (r0/g24292)  9672tok ctx=10 2866c I am trying to change the order of the items
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 4
+  judge 1/1
+
+[summary] n=1  err=0
+  Factuality      1.000
+  ContextRecall   1.000
+  Groundedness    1.000
+  judge tokens    in=34434 out=242 total=34676
+  retrieval_hit   1.000
+  retrieval_recall1.000
+  F1              0.483
+  escalated       0  would_escalate 0  truncated 0
+  avg tokens      9672
+  avg latency     24292 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\39_v4_8_anchor_struct_p60v2\smoke1_v4_8.jsonl

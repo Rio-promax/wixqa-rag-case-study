@@ -1,0 +1,16 @@
+{
+  "mode": "dual",
+  "topn": 50,
+  "n": 200,
+  "hit_sent10": 0.22,
+  "hit_sent30": 0.34,
+  "sec_fed": 0.65,
+  "chunk_fed": 0.65,
+  "all_hit": 0.725,
+  "any_hit": 0.87,
+  "units": 12.385,
+  "chars": 13584.175,
+  "articles": 9.19,
+  "visible": 0.929313001728516,
+  "elapsed_s": 180.2
+}

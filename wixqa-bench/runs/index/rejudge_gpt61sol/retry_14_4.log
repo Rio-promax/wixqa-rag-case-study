@@ -1,0 +1,12 @@
+[rejudge] 50/50 待评 | gpt-6.1-sol @ https://api.dwai.cloud/v1 | F×3 G×1 CR=1
+  rejudge 5/50
+  rejudge 10/50
+  rejudge 15/50
+  rejudge 20/50
+  rejudge 25/50
+  rejudge 30/50
+  rejudge 35/50
+  rejudge 40/50
+  rejudge 45/50
+  rejudge 50/50
+[done] n=50 | F=0.6943 | CR=0.8218 | G=0.8911 | judge_tokens(in=1287593, out=14083, total=1301676) -> runs\index\rejudge_gpt61sol\retry_14_4_p60_sol.jsonl

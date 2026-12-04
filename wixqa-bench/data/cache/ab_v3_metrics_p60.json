@@ -1,0 +1,38 @@
+{
+  "probe": "probe60",
+  "chunks_source": "chunks_struct_v3_t300.jsonl",
+  "plan_A": {
+    "ctx_path": "D:\\Codex\\学习\\wixqa-bench\\data\\cache\\ctx_ab_v3_A_p60.jsonl",
+    "counts": {
+      "l0": 50084,
+      "l1": 31454,
+      "l2": 22108,
+      "bm25": 15096
+    },
+    "metrics": {
+      "n": 60,
+      "hit@10": 0.85,
+      "all_hit@10": 0.7333,
+      "retrieval_recall": 0.7972,
+      "avg_segments": 9.93,
+      "avg_chars": 8425.9,
+      "avg_unique_articles": 6.68
+    }
+  },
+  "plan_B": {
+    "ctx_path": "D:\\Codex\\学习\\wixqa-bench\\data\\cache\\ctx_ab_v3_B_p60.jsonl",
+    "counts": {
+      "windows": 32412,
+      "bm25": 33560
+    },
+    "metrics": {
+      "n": 60,
+      "hit@10": 0.8667,
+      "all_hit@10": 0.7333,
+      "retrieval_recall": 0.8056,
+      "avg_segments": 9.92,
+      "avg_chars": 7963.3,
+      "avg_unique_articles": 8.02
+    }
+  }
+}

@@ -1,0 +1,108 @@
+# 逐题证据清单（盲核基准；先于新答案固定）
+
+## expertwritten-0056
+- 问题：I would like to know how many sites I can have.
+- 金标：With Wix, you're not just limited to creating a single site. You can create as many as you need to manage multiple businesses, separate your personal site or blog, or experiment with different designs. 
+
+If you reach the limit of free sites you can have within your account, you can [move old sites to trash] (https://support.wix.com/en/article/moving-a-site-to-trash) or [upgrade your sites to Premium] (https://support.wix.com/en/article/upgrading-your-site-to-premium-3066683).
+- 下列「可见」只依据两份历史 ctx 的逐字文本；与新答案无关。
+
+| 编号 | 证据点 | R38-B 可见位置 | R39 可见位置 | 关键逐字片段 |
+|---|---|---|---|---|
+| E1 | 可建任意多站点/多用途 | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (3326c): With Wix, you're not just limited to creating a single site. You can create as many as you need to manage multiple businesses, separate your personal site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites `R39` Doc 3 (3796c): With Wix, you're not just limited to creating a single site. You can create as many as you need to manage multiple businesses, separate your personal site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites |
+| E2 | 免费站点存在上限 | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (3326c): ou need to manage multiple businesses, separate your personal site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a seco `R39` Doc 3 (3796c): ou need to manage multiple businesses, separate your personal site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a seco |
+| E3 | 把旧站移入 Trash | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (3326c): site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this art `R39` Doc 3 (3796c): site or blog, or experiment with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this art |
+| E4 | 升级为 Premium | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (3326c): with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this article, learn more about: Viewing a `R39` Doc 3 (3796c): with different designs.If you reach the limit of free sites you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this article, learn more about: Viewing a |
+| E5 | 免费站无限（答案声称） | 否 | 否 | — |
+| E6 | 50 个工作区是「达到 50 后不能再建」而非「最多可加入 50」 | 是：Doc 5,Doc 6 | 是：Doc 4,Doc 6 | `R38-B` Doc 5 (1345c): . Learn more about creating a new workspace . [How many workspaces can I have in Wix Studio? Is there a limit?] If you belong to 50 workspaces, you will not be able to create any new ones. You can create as many sites as you want within each workspace. `R39` Doc 4 (1345c): . Learn more about creating a new workspace . [How many workspaces can I have in Wix Studio? Is there a limit?] If you belong to 50 workspaces, you will not be able to create any new ones. You can create as many sites as you want within each workspace. |
+| E7 | Premium/Studio 计划只覆盖一个站点 | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (3326c): s you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this article, learn more about: Viewing and managing your sites Switching between sites in your acc `R39` Doc 3 (3796c): s you can have within your account, you can move old sites to trash or upgrade your sites to Premium. Important:Premium plans are valid for a single site only. To make use of Premium features on a second site, you'll need to purchase a second Premium plan.In this article, learn more about: Viewing and managing your sites Switching between sites in your acc |
+| E8 | 每个站点单独管理 | 是：Doc 10 | 是：Doc 10 | `R38-B` Doc 10 (1597c): ild multiple websites under one Wix account?Yes, you can create multiple websites under a single Wix account. Each website can be managed separately within the same account. Learn more about managing multiple sites in one account.Can I transfer a website from one Wix account to another?Yes, you can transfer a website from one Wix account to anoth `R39` Doc 10 (1597c): ild multiple websites under one Wix account?Yes, you can create multiple websites under a single Wix account. Each website can be managed separately within the same account. Learn more about managing multiple sites in one account.Can I transfer a website from one Wix account to another?Yes, you can transfer a website from one Wix account to anoth |
+
+### 历史答案（盲核对象）
+- **R38-B** F=1.0 / CR=1.0 / G=0.95
+  - 答案：You can create **as many Wix sites as you want** under one Wix account, including free sites.
+
+A few details:
+
+- Each site is managed separately.
+- If you reach the limit for free sites in your account, you can move unused sites to Trash or upgrade them to Premium.
+- A Premium or Studio site plan applies to **one site only**. Each additional site that needs premium features, such as connecting a custom domain, requires its own plan.
+- You can create as many sites as you want within each Wix Studio workspace. If you use Wix Studio, you can belong to up to **50 workspaces**.
+  - 评委理由：F=n=3; The answer covers creating multiple Wix sites and both options for reaching the free-site limit: moving old sites to Trash or upgrading to Premium. | CR=Document 3 includes all core components: creating as many sites as needed for different purposes, and moving old sites to trash or upgrading to Premium if the free-site limit is reached. | G=All claims are supported except the 50-workspace membership cap: the context only says belonging to 50 workspaces prevents creating new ones.
+- **R39** F=0.4000000000000001 / CR=1.0 / G=1.0
+  - 答案：You can create **as many sites as you want under one Wix account**. You can also create unlimited free websites.
+
+Each site is managed separately. If you want premium features—such as connecting a custom domain—each site needs its own Premium or Studio plan. There is no limit to the number of Premium or Studio plans you can purchase under one account.
+  - 评委理由：F=n=3; It correctly says you can create multiple sites, but contradicts the free-site limit and omits trashing old sites or upgrading as ways to address it. | CR=The context states that users can create as many sites as needed and explains that reaching the free-site limit can be addressed by moving old sites to trash or upgrading them to Premium. | G=All claims are directly supported by the context, including unlimited sites and free websites, separate site management, and a separate Premium or Studio plan for each upgraded site.
+
+## expertwritten-0181
+- 问题：Im having trouble with my URL not indexing on Google. The URL inspection says the URL is available to Google and can be indexed, but its still not indexing.
+- 金标：If your URL is available to Google and can be indexed but is still not appearing in search results, there are several steps you can take to address this issue:
+
+1. Test your page's URL to make sure it's accessible and working properly. The tool will test your link for errors/warnings and check if Google is able to index it. 
+
+1. Go to [Google Search Console] (https://search.google.com/search-console). 
+2. Enter your site's domain in the search bar at the top and click the Enter key.
+Note: Make sure you enter the full URL, including "https://www" in the beginning.
+3. Click Test Live URL on the right. 
+
+When you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you should know about. 
+Warning: These statuses might require your attention, but they don't necessarily mean your page isn't found/indexed or that any action is required from your end.
+Error: Google does not index pages with errors. When there's an error related to your URL, you need to take action to correct it and increase the chances of your page appearing in search results. Click [here] (https://support.wix.com/en/article/using-google-search-console-to-resolve-seo-issues) to learn more about specific errors.
+- 下列「可见」只依据两份历史 ctx 的逐字文本；与新答案无关。
+
+| 编号 | 证据点 | R38-B 可见位置 | R39 可见位置 | 关键逐字片段 |
+|---|---|---|---|---|
+| F1 | 完整 Search Console 步骤：输入域名→回车→点 Test Live URL | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (2509c): search bar at the top and click the Enter key. Note: Make sure you enter the full URL, including "https://www" in the beginning. Click Test Live URL on the right. Understanding Warnings and ErrorsWhen you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you should know about. Warning: These statuse `R39` Doc 3 (2509c): search bar at the top and click the Enter key. Note: Make sure you enter the full URL, including "https://www" in the beginning. Click Test Live URL on the right. Understanding Warnings and ErrorsWhen you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you should know about. Warning: These statuse |
+| F2 | 完整 URL 含 https://www | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (2509c): Console. Enter your site's domain in the search bar at the top and click the Enter key. Note: Make sure you enter the full URL, including "https://www" in the beginning. Click Test Live URL on the right. Understanding Warnings and ErrorsWhen you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you shou `R39` Doc 3 (2509c): Console. Enter your site's domain in the search bar at the top and click the Enter key. Note: Make sure you enter the full URL, including "https://www" in the beginning. Click Test Live URL on the right. Understanding Warnings and ErrorsWhen you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you shou |
+| F3 | Warning 可能需要关注但不必然表示未索引/需行动 | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (2509c): When you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you should know about. Warning: These statuses might require your attention, but they don't necessarily mean your page isn't found/indexed or that any action is required from your end. Error: Google does not index pages with errors. When there's `R39` Doc 3 (2509c): When you submit a page to Google's URL Inspection Tool, it will test your page for any warnings or errors you should know about. Warning: These statuses might require your attention, but they don't necessarily mean your page isn't found/indexed or that any action is required from your end. Error: Google does not index pages with errors. When there's |
+| F4 | Error 阻止索引且需修正，附具体错误链接 | 是：Doc 3 | 是：Doc 3 | `R38-B` Doc 3 (2509c): quire your attention, but they don't necessarily mean your page isn't found/indexed or that any action is required from your end. Error: Google does not index pages with errors. When there's an error related to your URL, you need to take action to correct it and increase the chances of your page appearing in search results. Click here to learn more about s `R39` Doc 3 (2509c): quire your attention, but they don't necessarily mean your page isn't found/indexed or that any action is required from your end. Error: Google does not index pages with errors. When there's an error related to your URL, you need to take action to correct it and increase the chances of your page appearing in search results. Click here to learn more about s |
+| F5 | live test 的 available 不等于已索引 | 是：Doc 5 | 是：Doc 5 | `R38-B` Doc 5 (1304c): the Full Report section] 表头: Status | Meaning Valid: The page is indexed and can appear in search results. Note: A valid status does not guarantee that a page appears in search results. For example, it may be missing if it's a duplicate page or if it doesn't conform to Google's quality and security guidelines. Learn more about valid statuses 表头 `R39` Doc 5 (1304c): the Full Report section] 表头: Status | Meaning Valid: The page is indexed and can appear in search results. Note: A valid status does not guarantee that a page appears in search results. For example, it may be missing if it's a duplicate page or if it doesn't conform to Google's quality and security guidelines. Learn more about valid statuses 表头 |
+| F6 | Request Indexing 进入优先抓取队列 | 是：Doc 2,Doc 3,Doc 4 | 是：Doc 2,Doc 3,Doc 4 | `R38-B` Doc 2 (820c): future.If you consider this page important to display in search results and the live test doesn't show any errors, you can try to request indexing. We do recommend confirming that the page doesn't show any other errors/warnings by testing your live URL in Google's URL Inspection Tool.Tip:Check our content quality guidelines to optimize your sit `R39` Doc 2 (820c): future.If you consider this page important to display in search results and the live test doesn't show any errors, you can try to request indexing. We do recommend confirming that the page doesn't show any other errors/warnings by testing your live URL in Google's URL Inspection Tool.Tip:Check our content quality guidelines to optimize your sit |
+| F7 | 旧 noindex / Sitemaps Last read 超一月可能过期 | 是：Doc 4 | 是：Doc 4 | `R38-B` Doc 4 (1789c): e errors that are preventing the page from being indexed. Learn more [Step 6 | Check the Last Crawled date] Check the date below Last read in the Sitemaps report in Google Search Console. If the date is over a month ago, the error message is most likely not relevant anymore. [Step 7 | Request Google to index the page] If you've checked `R39` Doc 4 (1789c): e errors that are preventing the page from being indexed. Learn more [Step 6 | Check the Last Crawled date] Check the date below Last read in the Sitemaps report in Google Search Console. If the date is over a month ago, the error message is most likely not relevant anymore. [Step 7 | Request Google to index the page] If you've checked |
+
+### 历史答案（盲核对象）
+- **R38-B** F=0.96 / CR=1.0 / G=1.0
+  - 答案：A result of **“URL is available to Google” means the live page is accessible and eligible to be indexed**, but it doesn’t confirm that Google has indexed it or guarantee that Google will do so.
+
+Here’s what to check next:
+
+1. **Check the indexing status in the main URL Inspection report.** The live test checks the page as it is now; the main report shows Google’s recorded indexing status. Two common statuses explain this situation:
+   - **Discovered – currently not indexed:** Google found the URL but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.
+   - **Crawled – currently not indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily indicate an error, and repeated submission isn’t necessary. Google may or may not index it later.
+
+2. **Review any errors or warnings.** In Google Search Console, enter the full page URL, including `https://` and `www` if used, in the top inspection bar. Click **Test Live URL** and review the details. Errors prevent indexing; warnings don’t always require action.
+
+3. **Confirm your Wix indexing and access settings.**
+   - Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and enable **Let search engines index your site**.
+   - Check that the individual page also allows search engine indexing.
+   - Make sure the page isn’t password protected or set to members only. Password-protected pages have a `noindex` tag, and members-only pages are excluded from search results by default.
+
+4. **Review the page’s content.** Give the page useful, unique text rather than content that duplicates or closely resembles other pages. Organize it into clear sections and use relevant keywords naturally, with a visible connection between those keywords and the page’s content.
+
+5. **Request indexing if appropriate.** If this is an important page and the live test shows no errors, click **Request Indexing** in URL Inspection. This places it in a priority-based crawl queue; it doesn’t guarantee indexing or a particular timeframe.
+
+If you recently corrected an issue, Google’s report may still reflect an older version. Check the last crawl date. If an old `noindex` issue is showing, also check **Sitemaps → Last read**; a date over a month old may mean that message is no longer relevant.
+
+**What exact status appears in the main URL Inspection report before you click “Test Live URL”?** That will help narrow down the next step.
+  - 评委理由：F=n=3; The answer accurately covers the core guidance: distinguish eligibility from indexing, use Search Console and Test Live URL, enter the full URL, and address errors while recognizing warnings may not require action; only the specific support link and exact navigation wording are omitted. | CR=Doc 3 contains all core components: live URL testing, the navigation steps and full URL requirement, and the meanings of warnings and errors with guidance to fix errors. | G=All factual claims are supported by the context, including the distinction between indexability and indexing, status explanations, Wix settings, content guidance, indexing requests, and potentially outdated reports.
+- **R39** F=0.48333333333333334 / CR=1.0 / G=1.0
+  - 答案：A live test showing **“URL is available to Google”** means Google can access the page and it’s eligible for indexing. It doesn’t confirm that Google has indexed it or guarantee that it will. Google may still be waiting to crawl the page, or it may have crawled it and decided not to index it yet.
+
+Here’s what to check next:
+
+1. **Check the indexing status outside the live test.** In Google Search Console, inspect the full page URL, including `https://`, and look at the initial report’s status and last crawl date.
+   - **Discovered – Currently Not Indexed:** Google found the page but hasn’t crawled it yet. It may have postponed crawling, or the page’s content may need improvement.
+   - **Crawled – Currently Not Indexed:** Google crawled the page but chose not to index it. This doesn’t necessarily mean there’s an error, and resubmitting it repeatedly isn’t necessary.
+
+2. **Confirm your Wix indexing settings.** Go to your **SEO dashboard → Go to SEO Settings** under **Tools and settings**, and make sure **Let search engines index your site** is enabled. Also check that the individual page allows indexing and isn’t password protected or set to members only. Those restrictions can prevent it from appearing in search results.
+
+3. **Review the page’s content.** Give the page useful, unique text that isn’t duplicated—or very similar to text—on other pages. Organize the content into clear sections and incorporate relevant keywords naturally. Duplicate content can prevent a page from being indexed.
+
+4. **Request indexing if the page is important and the live test shows no errors.** In Google Search Console, enter the full page URL in the top inspection bar, press **Enter**, then click **Request Indexing**. This places an eligible URL in Google’s priority-based crawl queue; it doesn’t guarantee indexing.
+
+If you recently published the page or changed its settings, Google may need time to crawl those changes. Wix Site Inspection can also show older information because it reflects Google’s most recently indexed version. If Search Console still reports an old **noindex** issue, check **Sitemaps → Last read**; if that date is over a month old, the message may no longer be relevant.
+
+**What exact status does the initial URL Inspection report show before you click “Test Live URL”—“Discovered – Currently Not Indexed,” “Crawled – Currently Not Indexed,” or something else?** That will help narrow down the next step.
+  - 评委理由：F=n=3; The answer covers inspecting the full URL in Search Console and checking eligibility, but omits explicit live-test instructions and the key distinction between warnings and errors that prevent indexing. | CR=Document 3 contains all core components: live URL testing, the Search Console steps and full URL guidance, and the meanings of warnings and errors with corrective action. | G=All factual claims and troubleshooting steps are supported by the retrieved context, including indexing eligibility, status meanings, Wix settings, content guidance, indexing requests, and report delays.
+

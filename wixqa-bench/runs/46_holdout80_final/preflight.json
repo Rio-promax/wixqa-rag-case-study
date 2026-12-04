@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "errors": [],
+  "n": {
+    "raw": 200,
+    "probe60": 60,
+    "probe60_v2": 60,
+    "holdout80": 80,
+    "overlap_probe60": 0,
+    "overlap_probe60_v2": 0,
+    "in_r0": 80
+  },
+  "first_last": [
+    "expertwritten-0001",
+    "expertwritten-0191"
+  ],
+  "r0_qwen38_F_mean_80": 0.828958,
+  "frozen_file_sha256_16": {
+    "agent\\agent13\\agent.py": "7a850e161b98dfc8",
+    "data\\raw\\wix_kb_corpus.jsonl": "4bb46e4975a758b5",
+    "data\\raw\\wixqa_expertwritten.jsonl": "fe0f992866cef13e",
+    "data\\raw\\wixqa_paper.pdf": "477bbfe6f63d2180",
+    "data\\raw\\wixqa_paper.txt": "731bf98d5d19f926"
+  },
+  "out": "runs\\index\\holdout80.jsonl"
+}

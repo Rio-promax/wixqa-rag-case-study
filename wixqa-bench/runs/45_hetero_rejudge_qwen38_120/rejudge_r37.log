@@ -1,0 +1,14 @@
+[rejudge] 60/60 待评 | qwen3.8-flash @ https://dashscope.aliyuncs.com/compatible-mode/v1 | F×3 G×1 CR=skip
+  rejudge 5/60
+  rejudge 10/60
+  rejudge 15/60
+  rejudge 20/60
+  rejudge 25/60
+  rejudge 30/60
+  rejudge 35/60
+  rejudge 40/60
+  rejudge 45/60
+  rejudge 50/60
+  rejudge 55/60
+  rejudge 60/60
+[done] n=60 | F=0.9111 | CR=0.8863 | G=0.9775 | judge_tokens(in=505030, out=11758, total=516788) -> runs\45_hetero_rejudge_qwen38_120\r37_p60_qwen38.jsonl

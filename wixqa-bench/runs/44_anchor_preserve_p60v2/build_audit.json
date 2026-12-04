@@ -1,0 +1,15 @@
+{
+  "base_body_chars": 1016300,
+  "candidate_body_chars": 1017941,
+  "expansion_sentences": 20,
+  "anchor_ranges": 261,
+  "max_body": 19998,
+  "max_effective": 21473,
+  "questions_over_body": 0,
+  "questions_over_effective": 0,
+  "seed_not_preserved": [],
+  "article_order_changed": [],
+  "n": 60,
+  "avg_base_body_chars": 16938.333333333332,
+  "avg_candidate_body_chars": 16965.683333333334
+}

@@ -1,0 +1,198 @@
+{
+  "V2_child10_win": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 21.25,
+    "chars": 5640.5,
+    "articles": 6.5,
+    "visible": 0.6666666666666666,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "A1_Rchild10_win": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 20.5,
+    "chars": 5377.75,
+    "articles": 7.25,
+    "visible": 0.7916666666666666,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "A2_Rchild10_art10": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 23.0,
+    "chars": 6007.0,
+    "articles": 10.0,
+    "visible": 0.7916666666666666,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "V1_sec10": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 10.0,
+    "chars": 14491.5,
+    "articles": 7.75,
+    "visible": 0.9166666666666666,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "C1_Rchild_pool_sec10": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 10.0,
+    "chars": 14347.25,
+    "articles": 8.5,
+    "visible": 0.8333333333333333,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "B1_Rsec10": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 10.0,
+    "chars": 14347.25,
+    "articles": 8.5,
+    "visible": 0.8333333333333333,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  },
+  "B2_Rsec10_art10": {
+    "all_hit": 0.75,
+    "any_hit": 1.0,
+    "ans_chunk_fed": 0.75,
+    "ans_sec_fed": 0.75,
+    "units": 10.0,
+    "chars": 13702.25,
+    "articles": 10.0,
+    "visible": 0.8333333333333333,
+    "detail": {
+      "expertwritten-0000": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0001": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0002": {
+        "all_hit": 1,
+        "ans_chunk": 1
+      },
+      "expertwritten-0003": {
+        "all_hit": 0,
+        "ans_chunk": 0
+      }
+    }
+  }
+}

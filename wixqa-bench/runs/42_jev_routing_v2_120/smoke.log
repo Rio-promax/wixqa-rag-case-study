@@ -1,0 +1,129 @@
+R42 JEV 冒烟：2 题（最长 evidence_context + 已知低分错题），Arm P 完整 Schema
+
+================================================================================
+qid=expertwritten-0076 split=probe60 F=0.9600 chars=25002
+
+RAW JSON (full):
+{
+  "model": "jev-1.14.0",
+  "answers": {
+    "overall_readiness": {
+      "type": "score",
+      "score": 2.46,
+      "confidence": 0.45,
+      "legend": {
+        "0": "0 - Unusable / Wrong: Core documentation is missing, the draft answers for the wrong Wix product/editor, contradicts the evidence, or fails to address the core question.",
+        "1": "1 - Major Gap: Topic is related, but the evidence or draft misses critical actionable UI paths, exact rates/rules, or a major part of the customer's question.",
+        "2": "2 - Minor Gap / Borderline: Core workflow and primary answer are supported and correct, but a secondary sub-question, edge constraint, or part of a troubleshooting checklist is missing or vague.",
+        "3": "3 - Ready to Auto-Send: Evidence matches the exact Wix product/editor and the draft_answer directly, accurately, and completely covers every part and constraint of the customer_question."
+      },
+      "probabilities": {
+        "0": 0.01,
+        "1": 0.06,
+        "2": 0.4,
+        "3": 0.53
+      }
+    },
+    "route_decision": {
+      "type": "choice",
+      "choice": "auto_send",
+      "confidence": 0.78,
+      "probabilities": {
+        "auto_send": 0.89,
+        "escalate_to_human": 0.11
+      }
+    },
+    "product_editor_match": {
+      "type": "noul",
+      "noul": 0.76
+    },
+    "all_subquestions_answered": {
+      "type": "noul",
+      "noul": 0.77
+    },
+    "draft_complete_and_faithful": {
+      "type": "noul",
+      "noul": 0.68
+    },
+    "draft_shows_gap_or_hedging": {
+      "type": "noul",
+      "noul": 0.03
+    },
+    "requires_account_or_human_action": {
+      "type": "noul",
+      "noul": 0.04
+    }
+  },
+  "usage": {
+    "input_tokens": 6742,
+    "output_tokens": 164,
+    "cost_usd": 0.002832,
+    "credits_remaining_usd": 4.748429
+  }
+}
+
+PARSED: {"qid": "expertwritten-0076", "split": "probe60", "arm": "P", "context_chars": 25002, "overall_readiness": 2.46, "p_auto_send": 0.89, "p_escalate": 0.11, "choice": "auto_send", "product_editor_match": 0.76, "all_subquestions_answered": 0.77, "draft_complete_and_faithful": 0.68, "draft_shows_gap_or_hedging": 0.03, "requires_account_or_human_action": 0.04, "usage": {"input_tokens": 6742, "output_tokens": 164, "cost_usd": 0.002832, "credits_remaining_usd": 4.748429}, "cost_usd": 0.002832, "latency_ms": 2978}
+
+================================================================================
+qid=expertwritten-0027 split=probe60 F=0.0000 chars=24989
+
+RAW JSON (full):
+{
+  "model": "jev-1.14.0",
+  "answers": {
+    "overall_readiness": {
+      "type": "score",
+      "score": 2.21,
+      "confidence": 0.23,
+      "legend": {
+        "0": "0 - Unusable / Wrong: Core documentation is missing, the draft answers for the wrong Wix product/editor, contradicts the evidence, or fails to address the core question.",
+        "1": "1 - Major Gap: Topic is related, but the evidence or draft misses critical actionable UI paths, exact rates/rules, or a major part of the customer's question.",
+        "2": "2 - Minor Gap / Borderline: Core workflow and primary answer are supported and correct, but a secondary sub-question, edge constraint, or part of a troubleshooting checklist is missing or vague.",
+        "3": "3 - Ready to Auto-Send: Evidence matches the exact Wix product/editor and the draft_answer directly, accurately, and completely covers every part and constraint of the customer_question."
+      },
+      "probabilities": {
+        "0": 0.05,
+        "1": 0.14,
+        "2": 0.34,
+        "3": 0.47
+      }
+    },
+    "route_decision": {
+      "type": "choice",
+      "choice": "auto_send",
+      "confidence": 0.58,
+      "probabilities": {
+        "auto_send": 0.79,
+        "escalate_to_human": 0.21
+      }
+    },
+    "product_editor_match": {
+      "type": "noul",
+      "noul": 0.51
+    },
+    "all_subquestions_answered": {
+      "type": "noul",
+      "noul": 0.64
+    },
+    "draft_complete_and_faithful": {
+      "type": "noul",
+      "noul": 0.55
+    },
+    "draft_shows_gap_or_hedging": {
+      "type": "noul",
+      "noul": 0.03
+    },
+    "requires_account_or_human_action": {
+      "type": "noul",
+      "noul": 0.04
+    }
+  },
+  "usage": {
+    "input_tokens": 6819,
+    "output_tokens": 164,
+    "cost_usd": 0.002864,
+    "credits_remaining_usd": 4.745565
+  }
+}
+
+PARSED: {"qid": "expertwritten-0027", "split": "probe60", "arm": "P", "context_chars": 24989, "overall_readiness": 2.21, "p_auto_send": 0.79, "p_escalate": 0.21, "choice": "auto_send", "product_editor_match": 0.51, "all_subquestions_answered": 0.64, "draft_complete_and_faithful": 0.55, "draft_shows_gap_or_hedging": 0.03, "requires_account_or_human_action": 0.04, "usage": {"input_tokens": 6819, "output_tokens": 164, "cost_usd": 0.002864, "credits_remaining_usd": 4.745565}, "cost_usd": 0.002864, "latency_ms": 852}

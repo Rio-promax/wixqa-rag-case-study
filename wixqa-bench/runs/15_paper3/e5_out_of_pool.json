@@ -1,0 +1,1572 @@
+[
+  {
+    "qid": "expertwritten-0003",
+    "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+    "answer": "Wix Stores gives you all the tools you need to create a sleek, professional online store and grow your eCommerce business.\n  \nWix Bookings, however, is an easy-to-use scheduling system that lets your members book and [pay for] (https://support.wix.com/en/article/wix-bookings-about-getting-paid-online) services online, so you can focus on managing your business. Whether you offer services like work",
+    "n_gold": 2,
+    "gold_ids": [
+      "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+      "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9"
+    ],
+    "missing_article_id": "b9ba8c318ee75f49eaa89c1d5b8d461fa2b4c27167381b869aeb31027d7187f9",
+    "missing_title": "Wix Bookings: About Wix Bookings",
+    "missing_chars": 5801,
+    "missing_head": "Wix Bookings: About Wix Bookings\nWix Bookings is an easy-to-use scheduling system that lets your members book and pay for services online, so you can focus on managing your business.Whether you offer services like workshops, courses, or private sessions, online or in-person, Wix Bookings has you covered. Important:You can add Wix Bookings to your site for free, but you must upgrade your site to accept bookings. Some Wix templates come with Wix Bookings included. In this article, learn more about",
+    "rank_vector": 542,
+    "rank_bm25": 1386,
+    "rank_bm25_best": 16,
+    "top5_vector": [
+      {
+        "article_id": "5dbbd24cfdd3881b14b7a001978b4bfb156bc40f26d67fe07d941938885582c4",
+        "title": "Wix Stores Request: Removing the Shipping Option from Wix Stores",
+        "score": 0.74
+      },
+      {
+        "article_id": "1701a858ff63a3e827ff153e96395b94f9e55648d70d6d970200e704f2cc8e24",
+        "title": "Signing Up for a Free Wix Account",
+        "score": 0.72
+      },
+      {
+        "article_id": "a513a215c1798f329293330cb5f5e975a18978954b5ee27d84441e029f900d51",
+        "title": "Wix Stores: About Wix Stores",
+        "score": 0.72
+      },
+      {
+        "article_id": "d3ce6059e6d433636e0cc2470ca43afe81d42f829e00924eea2c6300832fdd8f",
+        "title": "Branded App: Setting Up Apple In-App Purchase",
+        "score": 0.71
+      },
+      {
+        "article_id": "99ac2273073b59f5ba8e5191c2b180f8aaa7ada41f00942c6a711bc2e1db0bd1",
+        "title": "Wix Stores: An Overview of Store Features",
+        "score": 0.71
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "d8c9efc02f4c1ed11db7e0000b9c3cd5ff32ce9fc00b0d72820330505c903cc6",
+        "title": "Branded App: About Apple's In-App Purchase Policy",
+        "score": 27.83
+      },
+      {
+        "article_id": "d3ce6059e6d433636e0cc2470ca43afe81d42f829e00924eea2c6300832fdd8f",
+        "title": "Branded App: Setting Up Apple In-App Purchase",
+        "score": 26.43
+      },
+      {
+        "article_id": "0449dcc0a4740097a0223870c62e6d82ce16611f1f45913e36c396d532b5f8fc",
+        "title": "Wix Member Apps: Sales of Digital Goods & Services Unavailable For iOS Members in the Member Apps",
+        "score": 26.4
+      },
+      {
+        "article_id": "2194a593a8a38553940e6162690d7e881593b2c8fbe1f79ff76927a10fa57592",
+        "title": "Wix Retail POS: About Wix POS for Your Brick and Mortar Business",
+        "score": 24.49
+      },
+      {
+        "article_id": "0ecad5bffedfc884eaf2173790626a65e74fc0c657544f1dffe7323c62ecdb36",
+        "title": "Wix Mobile POS: About Virtual Gift Cards at a Mobile POS",
+        "score": 24.44
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "2194a593a8a38553940e6162690d7e881593b2c8fbe1f79ff76927a10fa57592",
+        "title": "Wix Retail POS: About Wix POS for Your Brick and Mortar Business",
+        "score": 45.91
+      },
+      {
+        "article_id": "9a357e9ff6def399f8e0d0ef81db582f7dbbad2001a1c43e39672b25782bbb1a",
+        "title": "Recommended eCommerce Apps",
+        "score": 45.27
+      },
+      {
+        "article_id": "43a2e43de7698092b3fc56cbac5219c996490acde6688cf719dff2103556e03b",
+        "title": "Collecting the Colorado Retail Delivery Fee",
+        "score": 45.06
+      },
+      {
+        "article_id": "0449dcc0a4740097a0223870c62e6d82ce16611f1f45913e36c396d532b5f8fc",
+        "title": "Wix Member Apps: Sales of Digital Goods & Services Unavailable For iOS Members in the Member Apps",
+        "score": 44.4
+      },
+      {
+        "article_id": "d8c9efc02f4c1ed11db7e0000b9c3cd5ff32ce9fc00b0d72820330505c903cc6",
+        "title": "Branded App: About Apple's In-App Purchase Policy",
+        "score": 43.99
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0009",
+    "question": "I couldn’t link PayPal to my site because the option to connect to PayPal was not available. I confirmed that I have a PayPal Business account and adjusted my business location in the Wix dashboard.",
+    "answer": "There are 2 main reasons for payment providers not appearing in the Accept Payments tab:\n  \n  1. Different payment providers are available in different locations. PayPal is available in around 200 countries. Please check the following link to make sure PayPal is available in your location: [visit PayPal] (https://www.paypal.com/pn/webapps/mpp/country-worldwide).\n  \n  \n  2. If you began onboarding ",
+    "n_gold": 2,
+    "gold_ids": [
+      "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+      "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af"
+    ],
+    "missing_article_id": "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+    "missing_title": "Troubleshooting Third Party Provider Connection Issues",
+    "missing_chars": 2877,
+    "missing_head": "Troubleshooting Third Party Provider Connection Issues\nIf you're experiencing difficulties connecting a third-party payment provider, you may be able to fix the issue by addressing the most common reasons.Click the issue you are having below: I can't see the provider I want in the Accept Payments tabThere are 2 main reasons for payment providers not appearing in the Accept Payments tab:\nDifferent payment providers are available in different locations. Check our list of available providers to mak",
+    "rank_vector": 308,
+    "rank_bm25": 408,
+    "rank_bm25_best": 164,
+    "top5_vector": [
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 0.81
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 0.79
+      },
+      {
+        "article_id": "ae6747aa6746dd40856f99b1bb1bf87a5cbedf09b00326576e02b6193e0e56f5",
+        "title": "Unable to Connect PayPal to Wix Hotels",
+        "score": 0.78
+      },
+      {
+        "article_id": "a831770448965a4709a39bdbfaded6c342d9ed3b1efa521e3311b08892a8571c",
+        "title": "Using PayPal to Pay for Wix Services",
+        "score": 0.78
+      },
+      {
+        "article_id": "f2d06963d1ac5ca08b6b540419981de028625fed1e338885445df5246a07444f",
+        "title": "Wix Editor: Adding and Setting Up a PayPal Buy Now Button",
+        "score": 0.75
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 111.66
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 99.29
+      },
+      {
+        "article_id": "4e4b7d2c280489bc40594b76a4cab3c3424bc8b2b0cff70b4e6f499c240760ab",
+        "title": "Wix Editor: Updates to PayPal Buttons",
+        "score": 93.26
+      },
+      {
+        "article_id": "70537ff0fbb7fbeea36d91270c27a50e517dbee9d833505dd4824dd03f3a3894",
+        "title": "Wix Editor: About PayPal Buttons",
+        "score": 92.52
+      },
+      {
+        "article_id": "384f70b80f52f10a44560354978576ca966fa5bf5a7daa2f92d7242f71e5f366",
+        "title": "Wix App: Connecting a Payment Method",
+        "score": 92.39
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 189.44
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 169.22
+      },
+      {
+        "article_id": "384f70b80f52f10a44560354978576ca966fa5bf5a7daa2f92d7242f71e5f366",
+        "title": "Wix App: Connecting a Payment Method",
+        "score": 165.26
+      },
+      {
+        "article_id": "70537ff0fbb7fbeea36d91270c27a50e517dbee9d833505dd4824dd03f3a3894",
+        "title": "Wix Editor: About PayPal Buttons",
+        "score": 158.69
+      },
+      {
+        "article_id": "71cefff39092302598c65d50e8eb131d3bfa2454f8f572a6e3b4b02a7aadbec4",
+        "title": "Available Payment Providers in Your Country",
+        "score": 158.27
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0028",
+    "question": "How can I set up an automation for a clients birthday to send an email offering a free class?",
+    "answer": "To do this, you first need to create a contacts segment that groups contacts by birthday. \n\nTo create a segment:\n\nGo to [Contacts] (https://www.wix.com/my-account/site-selector/?buttonText=Manage%20Contacts&title=Select%20a%20site%20to%20update&actionUrl=https:%2F%2Fwww.wix.com%2Fmy-account%2Fsites%2F%7B%7BmetaSiteId%7D%7D%2Fcontacts) in your site's dashboard.\nClick the Segments tab.\nClick the + C",
+    "n_gold": 3,
+    "gold_ids": [
+      "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8",
+      "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1",
+      "0dc521e6f3cba224285bf32a1a21752313474992f3be4ac874a7b93ca2f7dda6"
+    ],
+    "missing_article_id": "8fd246f6ccd03e386abc914642c48d78e1e434c6895b6e98f7c690eb18f3a5a1",
+    "missing_title": "Wix Contacts: Creating a Segment",
+    "missing_chars": 7262,
+    "missing_head": "Wix Contacts: Creating a Segment\nOrganize your contacts into groups called segments to target the right people when sending an email campaign or reaching out to your audience. When you add a new contact to your list, or someone performs an action on your site such as signing up for your newsletter, all the data (e.g. name, email, last viewed page) is stored. You can use this valuable information to create segments of contacts built from specific filters and criteria.For example, create a segment",
+    "rank_vector": 948,
+    "rank_bm25": 247,
+    "rank_bm25_best": 373,
+    "top5_vector": [
+      {
+        "article_id": "154582cc8549fe5b8755618bd6df3043419da39b4c7a64c6b0e1521365004063",
+        "title": "The New Automation Builder: Understanding Conditions Operators",
+        "score": 0.65
+      },
+      {
+        "article_id": "f3dbc14fb416feb03a8bcf6c1712d81cda4c6febe412e6acdfd8f471ed79adf8",
+        "title": "Request: Triggering Automations on Your Contacts' Birthdays",
+        "score": 0.64
+      },
+      {
+        "article_id": "52029f47b6b6fa813202f9dcd6428528819b5e80ab91d3cd1cb941c552e6936b",
+        "title": "Wix Loyalty Program Request: Assigning Loyalty Points on Customers' Birthdays",
+        "score": 0.63
+      },
+      {
+        "article_id": "dd0c587be5e29ff6cf0b9192e1ebad5dd7503c2192f1e2809576518f73aa7176",
+        "title": "Wix Automations: Understanding Conditions Operators",
+        "score": 0.63
+      },
+      {
+        "article_id": "d5030b19d534907ed265e2d3bd5014432f75ac08e2cf85d6292c1a4976dc1d33",
+        "title": "Wix Invoices: Creating Automations",
+        "score": 0.62
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "8067d6603e6da6b24008ff160954e8bcb562738f5d7ebe3fe78c74f853421692",
+        "title": "Wix Bookings: Creating Discount Coupons with Automations",
+        "score": 34.78
+      },
+      {
+        "article_id": "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+        "title": "Wix Bookings: Creating an Online Service",
+        "score": 32.47
+      },
+      {
+        "article_id": "772f3fbd8f55a44431dc169d29aa3b3fccb053636e800279a279e964cb5eb272",
+        "title": "Wix Bookings: Offering Free Services",
+        "score": 30.67
+      },
+      {
+        "article_id": "0b67d2739fa16c997aeaadc80f0ec83bc39463f029cb8b413503399361065ec2",
+        "title": "Wix SMS: Getting Started",
+        "score": 30.66
+      },
+      {
+        "article_id": "a1096224a75abe355e3ad6b9a9de98519cd6bde4a38037a6389e89dada02e6cb",
+        "title": "Wix Events: About Automated Emails for Events",
+        "score": 30.3
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "8067d6603e6da6b24008ff160954e8bcb562738f5d7ebe3fe78c74f853421692",
+        "title": "Wix Bookings: Creating Discount Coupons with Automations",
+        "score": 103.82
+      },
+      {
+        "article_id": "ac8d3a165449b001cc93503cf53bd76bf8084933d7c60902a493e16f5e9328e2",
+        "title": "Wix Studio: Managing Your Automations",
+        "score": 102.13
+      },
+      {
+        "article_id": "19fcd161743be5ad60ad54327495f7346838ac4934889e907c69ab54d3cc8e8b",
+        "title": "Wix Bookings: Creating Bookings Automations",
+        "score": 96.16
+      },
+      {
+        "article_id": "033ef2db166c000f23cfe35b383fdd293eea3bcb99c443adb0b06e512e700d1e",
+        "title": "The New Automation Builder: Creating an Automation",
+        "score": 96.05
+      },
+      {
+        "article_id": "2696ba43117ff8b3ae1ad8f46ee1d52e49b1a07f24a0bf748ef37fd9f6bd6456",
+        "title": "Wix Automations: Troubleshooting Wix Automations",
+        "score": 92.79
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0048",
+    "question": "I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.",
+    "answer": "There are two ways in which you can connect your domain to Wix - via name servers or via pointing. The method you use to connect your domain determines where the DNS records of your domain are hosted. DNS (Domain Name System) records tell your domain where to go to load your website.\n\nIf you want to connect a domain you already own to your Wix account, we strongly recommend doing so by changing it",
+    "n_gold": 2,
+    "gold_ids": [
+      "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+      "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a"
+    ],
+    "missing_article_id": "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a",
+    "missing_title": "Domain Structure after Purchasing a Site Plan",
+    "missing_chars": 509,
+    "missing_head": "Domain Structure after Purchasing a Site Plan\nOnce you've upgraded to a Premium or Studio site plan, you are eligible to connect your own domain and remove \"Wix\" from the URL.If you haven't yet purchased your own domain, you can purchase one directly from Wix. Additionally, with selected yearly site plans, you receive a voucher to get a free domain for a year.Important:Your domain is not automatically changed once you upgrade to a site plan. You must connect your own domain for the domain name t",
+    "rank_vector": 530,
+    "rank_bm25": 294,
+    "rank_bm25_best": 100,
+    "top5_vector": [
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 0.8
+      },
+      {
+        "article_id": "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd",
+        "title": "Changing a Domain After Purchase (Correcting a Typo)",
+        "score": 0.79
+      },
+      {
+        "article_id": "ad82f0ce63c046ba5ffcfd561c98943b3555ba835f93788a8aa346608151385d",
+        "title": "Transferring Your Wix Domain to a Different Wix Account",
+        "score": 0.79
+      },
+      {
+        "article_id": "23c695d8bb96518defe44476105cfaa7a38f6b00e51c8394b526b2e7a356b7a5",
+        "title": "Moving a Connected Domain (Purchased Elsewhere) from One Wix Account to Another",
+        "score": 0.78
+      },
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 0.78
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 92.84
+      },
+      {
+        "article_id": "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+        "title": "Closing Your Wix Account",
+        "score": 87.26
+      },
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 84.94
+      },
+      {
+        "article_id": "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+        "title": "Wix Billing for Site Plans",
+        "score": 84.12
+      },
+      {
+        "article_id": "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+        "title": "Changing the Currency in Your Invoice for Wix Services",
+        "score": 83.73
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 155.01
+      },
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 149.84
+      },
+      {
+        "article_id": "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+        "title": "Wix Billing for Site Plans",
+        "score": 144.38
+      },
+      {
+        "article_id": "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+        "title": "Closing Your Wix Account",
+        "score": 142.33
+      },
+      {
+        "article_id": "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+        "title": "Wix Domain Assistant",
+        "score": 138.5
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0048",
+    "question": "I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.",
+    "answer": "There are two ways in which you can connect your domain to Wix - via name servers or via pointing. The method you use to connect your domain determines where the DNS records of your domain are hosted. DNS (Domain Name System) records tell your domain where to go to load your website.\n\nIf you want to connect a domain you already own to your Wix account, we strongly recommend doing so by changing it",
+    "n_gold": 2,
+    "gold_ids": [
+      "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+      "fd36cb06f2de70a197a60c3d2e28ec709fb884cad11153f4bb6086f82755bd5a"
+    ],
+    "missing_article_id": "89e39fdcca5874eb36d1ac6e359aad2cd93b601cac1cf7b8743449ff7893ead8",
+    "missing_title": "Assigning a Premium Plan to a Different Site in Your Wix Account",
+    "missing_chars": 1102,
+    "missing_head": "Assigning a Premium Plan to a Different Site in Your Wix Account\nReassign a Premium plan from one site to another within your Wix account to suit your needs.Before you begin:\nIf you reassign a Premium plan, the premium features (e.g. the ability to connect a domain, removal of Wix ads) are removed from the original site.  Assigning your Wix Premium plan to a Wix Studio or Editor X site requires an upgrade to a Wix Studio plan. Upgrades can only be made to plans which offer more features.  Statis",
+    "rank_vector": 184,
+    "rank_bm25": null,
+    "rank_bm25_best": 292,
+    "top5_vector": [
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 0.8
+      },
+      {
+        "article_id": "add129d0bc54006961811dd5065b2a69281974d794e372f68bc07c93696113dd",
+        "title": "Changing a Domain After Purchase (Correcting a Typo)",
+        "score": 0.79
+      },
+      {
+        "article_id": "ad82f0ce63c046ba5ffcfd561c98943b3555ba835f93788a8aa346608151385d",
+        "title": "Transferring Your Wix Domain to a Different Wix Account",
+        "score": 0.79
+      },
+      {
+        "article_id": "23c695d8bb96518defe44476105cfaa7a38f6b00e51c8394b526b2e7a356b7a5",
+        "title": "Moving a Connected Domain (Purchased Elsewhere) from One Wix Account to Another",
+        "score": 0.78
+      },
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 0.78
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 92.84
+      },
+      {
+        "article_id": "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+        "title": "Closing Your Wix Account",
+        "score": 87.26
+      },
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 84.94
+      },
+      {
+        "article_id": "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+        "title": "Wix Billing for Site Plans",
+        "score": 84.12
+      },
+      {
+        "article_id": "1dfafcce3c9b899357a7548d8989bd906a6e87441a7496abe5e5c21a81e4f356",
+        "title": "Changing the Currency in Your Invoice for Wix Services",
+        "score": 83.73
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "519ed75134a42e65b4ad011e6355dd0504469dc16fcd1ade9e3a48e1f35a7e34",
+        "title": "Transferring a Domain Purchased Elsewhere to Wix",
+        "score": 155.01
+      },
+      {
+        "article_id": "a338afcdc4dee2ad9d409d569e44b78ec960ff9251856cb739eca0d8cca170a1",
+        "title": "Connecting or Transferring a Domain Purchased Elsewhere to Your Wix Account",
+        "score": 149.84
+      },
+      {
+        "article_id": "f31c7e4f6bbfd48699f8397b558090f25f431b4983bd28ed525633cad3f9fd20",
+        "title": "Wix Billing for Site Plans",
+        "score": 144.38
+      },
+      {
+        "article_id": "df7977d0b847a2f0def6a94393456b07647a43b691260d35e4bfc568431d8ee7",
+        "title": "Closing Your Wix Account",
+        "score": 142.33
+      },
+      {
+        "article_id": "9fc70d88423ae68403ccb81a8aac36ddb5fd9a7ac9d57c35ba163e3dcb841417",
+        "title": "Wix Domain Assistant",
+        "score": 138.5
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0066",
+    "question": "Im encountering an error with Wix Payments regarding region or currency.",
+    "answer": "Payment was declined by payment service provider because the currency used is not supported.\n  \n  Wix Payments is currently only available in the following countries and currencies:\n  Austria (EUR)\n  Belgium (EUR)\n  Brazil (BRL)\n  Canada (CAD)\n  Finland (EUR)\n  Germany (EUR)\n  Ireland (EUR)\n  Italy (EUR)\n  Lithuania (EUR)\n  Netherlands (EUR)\n  Portugal (EUR)\n  Spain (EUR)\n  Switzerland (CHF)\n  Uni",
+    "n_gold": 2,
+    "gold_ids": [
+      "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+      "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78"
+    ],
+    "missing_article_id": "9bf18dc24fbe1699beea4ea50fe1ac0ccdfe811623662cd87c6dd78ac9100d78",
+    "missing_title": "About Wix Payments",
+    "missing_chars": 2936,
+    "missing_head": "About Wix Payments\nWix Payments is not yet available in all countries. See FAQs below.Wix Payments is our very own payment solution, allowing you to accept debit/credit cards, Apple Pay, Tap to Pay on iPhone and Android, Google Pay, and other popular payment methods from your customers. Our integrated provider lets you manage your payments where your orders and bookings are. With our quick setup, we make it even easier for you to accept payments on your site. With Wix Payments you get:\nEasy setu",
+    "rank_vector": 276,
+    "rank_bm25": 451,
+    "rank_bm25_best": 131,
+    "top5_vector": [
+      {
+        "article_id": "0a44b83f6d78a2daa51e2e47418e0f6883e1fe120ec7ea9acaf1a74d0b5c055f",
+        "title": "Connecting Pay TR as a Payment Provider",
+        "score": 0.74
+      },
+      {
+        "article_id": "a005d5cb92e6d7828c00193b1488f30c3a1ddc804c556ee4f10e2ca1e63e064c",
+        "title": "Connecting Cal powered by PayMe as a Payment Provider",
+        "score": 0.74
+      },
+      {
+        "article_id": "3aec512a95e002d970fc3284bcd2ad796016006ae2da157062d29fab328b0460",
+        "title": "Connecting Opn Payments as a Payment Provider",
+        "score": 0.74
+      },
+      {
+        "article_id": "75ce5c025c1bf729d9b947692a9ca85640677009e7eb243767fe93ccb46e9a47",
+        "title": "Connecting Param as a Payment Provider",
+        "score": 0.74
+      },
+      {
+        "article_id": "3d221169805bc38f4166e6f75368454822f74772279929965236f81e0ed90616",
+        "title": "Connecting Max as a Payment Provider",
+        "score": 0.74
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "a3457b07170a0813ef4713b3c187967fd934489ec349832024f53e9d8e3e2258",
+        "title": "Payment Forms Fail to Proceed to Checkout upon Submission (Includes Workaround)",
+        "score": 19.53
+      },
+      {
+        "article_id": "29139bd7c379ff77420de4d7c558f9afee494dcb567a1e52ff3f510e32215dfe",
+        "title": "Setting Your Currency for Accepting Payments",
+        "score": 18.72
+      },
+      {
+        "article_id": "6b97c2a01f5c925927be970c1f768a4b628c6b52071dec733aa3a1719d17332e",
+        "title": "Troubleshooting Third Party Provider Connection Issues",
+        "score": 17.62
+      },
+      {
+        "article_id": "5bca50f20afa2f00e69a4140a7339da07f3deb1596be0f6268c6dcd20f0f8d08",
+        "title": "Wix Music: Setting Up Your Payment Methods",
+        "score": 17.25
+      },
+      {
+        "article_id": "88f6b5848f6f662d7fe9d69f2708f00c75067894320261c58578ad0ed732baa9",
+        "title": "Troubleshooting Issues for Accepting Payments",
+        "score": 16.9
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "9e79a388c6407f9e182174f0c56e4c9fca522003cfe6789330bb09d35abb7d93",
+        "title": "Connecting Sezzle as a Payment Provider",
+        "score": 97.86
+      },
+      {
+        "article_id": "8032c7f29f07843e482ec3b2032a7f1947b80eb8316a02e318f900964e91a43f",
+        "title": "Connecting PayU Colombia as a Payment Provider",
+        "score": 97.59
+      },
+      {
+        "article_id": "235df6b2f89a10a324f14f5b79ff21c68e794e19af0296e7767b74aec1720660",
+        "title": "Connecting Dragonpay as a Payment Provider",
+        "score": 95.35
+      },
+      {
+        "article_id": "58003c7f3c42c2d74572947d5beafeca6d4a8ff2a2c424ca8e1b0a1db39c0a34",
+        "title": "Connecting Tranzzo as a Payment Provider",
+        "score": 95.24
+      },
+      {
+        "article_id": "c5167b3bacd41e624fca7df5ed05fc92d1035e6f5899b5feb1832a48950842fc",
+        "title": "Connecting bit (Provided by Isracard powered by PayMe) as a Payment Method",
+        "score": 94.98
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0071",
+    "question": "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.",
+    "answer": "To see what provider account is connected to your site Go to [Accept Payment] (https://www.wix.com/my-account/site-selector/?buttonText=Set%20Up%20Payments&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/%7b%7bmetaSiteId%7d%7d/payments/) on your sites dashboard. Click Manage next to the payment provider/method you want to check. View your current provide",
+    "n_gold": 2,
+    "gold_ids": [
+      "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+      "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9"
+    ],
+    "missing_article_id": "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+    "missing_title": "Getting an Overview of Your Payments",
+    "missing_chars": 3510,
+    "missing_head": "Getting an Overview of Your Payments\nGo to Payments in your site's dashboard to view and manage your payments. Get an overview of all the payments you've received through your site, as well as extensive details of individual transactions. Gain insights into your customers' payment preferences, and view the history of payments to your business over time.  Payment activity overviewAt the top of the page you can see an overview of your activity, tallying your gross income, net income and the number",
+    "rank_vector": 151,
+    "rank_bm25": null,
+    "rank_bm25_best": 79,
+    "top5_vector": [
+      {
+        "article_id": "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+        "title": "Using a Different Account with the Same Payment Provider",
+        "score": 0.68
+      },
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 0.66
+      },
+      {
+        "article_id": "70537ff0fbb7fbeea36d91270c27a50e517dbee9d833505dd4824dd03f3a3894",
+        "title": "Wix Editor: About PayPal Buttons",
+        "score": 0.65
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 0.64
+      },
+      {
+        "article_id": "afb27d6a09941a77af99ac8c5d8e3b1bbdaac5c2aa80eba07751ee496343f4b4",
+        "title": "Wix Bookings: Customizing Your Thank You Page",
+        "score": 0.64
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 50.35
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 41.75
+      },
+      {
+        "article_id": "70537ff0fbb7fbeea36d91270c27a50e517dbee9d833505dd4824dd03f3a3894",
+        "title": "Wix Editor: About PayPal Buttons",
+        "score": 39.44
+      },
+      {
+        "article_id": "384f70b80f52f10a44560354978576ca966fa5bf5a7daa2f92d7242f71e5f366",
+        "title": "Wix App: Connecting a Payment Method",
+        "score": 38.75
+      },
+      {
+        "article_id": "ad7a6f1f5851bf2c4bc738d6223bb1546e78c7b7f3317d721b67181cd675c5a8",
+        "title": "Using a Different Account with the Same Payment Provider",
+        "score": 38.42
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "7a49619f637ed0508bca64c0995e2726276d8faba2907d97350e0f01384709af",
+        "title": "Connecting PayPal as a Payment Provider",
+        "score": 113.2
+      },
+      {
+        "article_id": "5382d4922c0030a847faee1db59839b9c45bf028381d9b4ca719298756a1764a",
+        "title": "Troubleshooting Pending PayPal Payments",
+        "score": 103.31
+      },
+      {
+        "article_id": "14de46ffd05738cdd3b2b2049cd8c1ea79fa8a2097f825ba3cbc0b2890f6095c",
+        "title": "Wix Stores: Understanding Customer Checkout with PayPal",
+        "score": 93.71
+      },
+      {
+        "article_id": "384f70b80f52f10a44560354978576ca966fa5bf5a7daa2f92d7242f71e5f366",
+        "title": "Wix App: Connecting a Payment Method",
+        "score": 93.02
+      },
+      {
+        "article_id": "a4cc1ee6d897b9047536a42e242d8f3faecb8262b7e079e250c11c16ba055597",
+        "title": "Updating Your Payment Details in Wix for Failed or Declined Renewal Payments",
+        "score": 91.34
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0087",
+    "question": "I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+    "answer": "To edit the content of automatic emails such as confirmation, cancellation, and reminder emails in Wix Bookings, you can follow these steps:\n\n1. Go to your site's dashboard and navigate to [Booking Settings](https://www.wix.com/my-account/site-selector/?buttonText=Manage%20Booking%20Settings&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/%7B%7BmetaSiteI",
+    "n_gold": 2,
+    "gold_ids": [
+      "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+      "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c"
+    ],
+    "missing_article_id": "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c",
+    "missing_title": "Email Marketing: Adding Elements to Your Campaign",
+    "missing_chars": 8747,
+    "missing_head": "Email Marketing: Adding Elements to Your Campaign\nAdd a variety of elements to your email marketing campaign to help grow your existing customer relationships, encourage subscriber interaction with a newsletter, or capture the attention of potential new subscribers.You can add elements such as customized text, your brand's logo, an eye-catching image and video, or a button that leads to your products to gain more customers.To add an element to your email campaign:\nGo to Email Marketing in your s",
+    "rank_vector": null,
+    "rank_bm25": null,
+    "rank_bm25_best": 453,
+    "top5_vector": [
+      {
+        "article_id": "a29cd5f4aeb40c7a70e0978f7863ab7ee1a2ff8ac1379c68de1780cda89afca4",
+        "title": "Wix Bookings Request: Customizing Emails to Clients Without Using Automations",
+        "score": 0.81
+      },
+      {
+        "article_id": "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+        "title": "Wix Bookings: Creating an Online Service",
+        "score": 0.8
+      },
+      {
+        "article_id": "19fcd161743be5ad60ad54327495f7346838ac4934889e907c69ab54d3cc8e8b",
+        "title": "Wix Bookings: Creating Bookings Automations",
+        "score": 0.78
+      },
+      {
+        "article_id": "e6a9875951cf4ff3cef96c5bfde0d5a1a920ec46f697801492e9a62c0a049233",
+        "title": "Bookings Request: Customizing Booking Emails with Automations from the Wix App",
+        "score": 0.78
+      },
+      {
+        "article_id": "361cc53f759415491d6fe706f7ccc058ac43491bfef051456e5abbb3e7285286",
+        "title": "Wix Bookings: Canceling and Refunding Sessions",
+        "score": 0.78
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+        "title": "Wix Bookings: Managing Your Outbound Client Emails",
+        "score": 35.88
+      },
+      {
+        "article_id": "9ef0942831c7f4ed649a7707d564b3bc8eb34f7631b174ae3968b58733818c8f",
+        "title": "Wix Bookings: The Essential Checklist for Professional Bookings Site Owners",
+        "score": 34.47
+      },
+      {
+        "article_id": "09465700214a7bbcd5e71c000b0035b34455086d5b455d99851e94b92e687692",
+        "title": "Wix Bookings: Sending Custom SMS Messages with Omnisend",
+        "score": 33.96
+      },
+      {
+        "article_id": "5fa20ca588f0ddcda3da6281dc3d1d0685187369b8bfbe609cf31c0164baa47a",
+        "title": "Wix Bookings: Troubleshooting Issues With Video Conferencing Links in Confirmation Emails for Online Services",
+        "score": 33.5
+      },
+      {
+        "article_id": "2fb81af133068089c4eb597587aa6bd7f97718bcd3abe0063f460cae08ef55cc",
+        "title": "Wix Bookings: Sending SMS Reminders to Members",
+        "score": 31.67
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+        "title": "Wix Bookings: Managing Your Outbound Client Emails",
+        "score": 102.37
+      },
+      {
+        "article_id": "2295398de50d638fdbbfff6c116bb691e10e5101a6fed0b82cfe38ef5a610d7e",
+        "title": "Wix Bookings: Managing Email Notifications You Send to Clients",
+        "score": 98.44
+      },
+      {
+        "article_id": "5fa20ca588f0ddcda3da6281dc3d1d0685187369b8bfbe609cf31c0164baa47a",
+        "title": "Wix Bookings: Troubleshooting Issues With Video Conferencing Links in Confirmation Emails for Online Services",
+        "score": 96.74
+      },
+      {
+        "article_id": "485548f0f0c06a5f84deb7af91a8a9c0d2eade979e73add768be3804140d5e9c",
+        "title": "Wix Bookings: Understanding Your Checkout Settings",
+        "score": 86.13
+      },
+      {
+        "article_id": "bc82c3c0960250a3f5f5510bd660210fe38ab5a8111d4cb9ccdf8a3355b2ae17",
+        "title": "Wix Hotels by HotelRunner: Customizing Your Email Templates",
+        "score": 85.46
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0088",
+    "question": "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+    "answer": "To edit the content of automatic emails such as confirmation, cancellation, and reminder emails in Wix Bookings, you can follow these steps:\n\n1. Go to your site's dashboard and navigate to [Booking Settings](https://www.wix.com/my-account/site-selector/?buttonText=Manage%20Booking%20Settings&title=Select%20a%20Site&autoSelectOnSingleSite=true&actionUrl=https://www.wix.com/dashboard/%7B%7BmetaSiteI",
+    "n_gold": 2,
+    "gold_ids": [
+      "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+      "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c"
+    ],
+    "missing_article_id": "5ffac2b71ea454640d6b2ff424935c68ca726a8d32036290d1c9f1a80d22667c",
+    "missing_title": "Email Marketing: Adding Elements to Your Campaign",
+    "missing_chars": 8747,
+    "missing_head": "Email Marketing: Adding Elements to Your Campaign\nAdd a variety of elements to your email marketing campaign to help grow your existing customer relationships, encourage subscriber interaction with a newsletter, or capture the attention of potential new subscribers.You can add elements such as customized text, your brand's logo, an eye-catching image and video, or a button that leads to your products to gain more customers.To add an element to your email campaign:\nGo to Email Marketing in your s",
+    "rank_vector": null,
+    "rank_bm25": 1843,
+    "rank_bm25_best": 538,
+    "top5_vector": [
+      {
+        "article_id": "361cc53f759415491d6fe706f7ccc058ac43491bfef051456e5abbb3e7285286",
+        "title": "Wix Bookings: Canceling and Refunding Sessions",
+        "score": 0.8
+      },
+      {
+        "article_id": "b18748a58c4a0fa908fb35c9625ac1a225dc0707836504df141c8245ee7095b9",
+        "title": "Wix Bookings: Creating an Online Service",
+        "score": 0.8
+      },
+      {
+        "article_id": "a29cd5f4aeb40c7a70e0978f7863ab7ee1a2ff8ac1379c68de1780cda89afca4",
+        "title": "Wix Bookings Request: Customizing Emails to Clients Without Using Automations",
+        "score": 0.79
+      },
+      {
+        "article_id": "8d49b4105ca40d2d98a70262552f00cbf2a217178b38cc1b786262b57cc18555",
+        "title": "Wix Stores: Managing Emails Sent to Customers",
+        "score": 0.77
+      },
+      {
+        "article_id": "e6a9875951cf4ff3cef96c5bfde0d5a1a920ec46f697801492e9a62c0a049233",
+        "title": "Bookings Request: Customizing Booking Emails with Automations from the Wix App",
+        "score": 0.77
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+        "title": "Wix Bookings: Managing Your Outbound Client Emails",
+        "score": 37.87
+      },
+      {
+        "article_id": "09465700214a7bbcd5e71c000b0035b34455086d5b455d99851e94b92e687692",
+        "title": "Wix Bookings: Sending Custom SMS Messages with Omnisend",
+        "score": 36.19
+      },
+      {
+        "article_id": "5fa20ca588f0ddcda3da6281dc3d1d0685187369b8bfbe609cf31c0164baa47a",
+        "title": "Wix Bookings: Troubleshooting Issues With Video Conferencing Links in Confirmation Emails for Online Services",
+        "score": 36.16
+      },
+      {
+        "article_id": "9ef0942831c7f4ed649a7707d564b3bc8eb34f7631b174ae3968b58733818c8f",
+        "title": "Wix Bookings: The Essential Checklist for Professional Bookings Site Owners",
+        "score": 35.55
+      },
+      {
+        "article_id": "2fb81af133068089c4eb597587aa6bd7f97718bcd3abe0063f460cae08ef55cc",
+        "title": "Wix Bookings: Sending SMS Reminders to Members",
+        "score": 34.43
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "9b19fff16487d6d81f188358b3be7959490e4d7291d43c35a71c5bb8b86814bc",
+        "title": "Wix Bookings: Managing Your Outbound Client Emails",
+        "score": 101.74
+      },
+      {
+        "article_id": "2295398de50d638fdbbfff6c116bb691e10e5101a6fed0b82cfe38ef5a610d7e",
+        "title": "Wix Bookings: Managing Email Notifications You Send to Clients",
+        "score": 100.47
+      },
+      {
+        "article_id": "5fa20ca588f0ddcda3da6281dc3d1d0685187369b8bfbe609cf31c0164baa47a",
+        "title": "Wix Bookings: Troubleshooting Issues With Video Conferencing Links in Confirmation Emails for Online Services",
+        "score": 97.9
+      },
+      {
+        "article_id": "485548f0f0c06a5f84deb7af91a8a9c0d2eade979e73add768be3804140d5e9c",
+        "title": "Wix Bookings: Understanding Your Checkout Settings",
+        "score": 82.86
+      },
+      {
+        "article_id": "9ef0942831c7f4ed649a7707d564b3bc8eb34f7631b174ae3968b58733818c8f",
+        "title": "Wix Bookings: The Essential Checklist for Professional Bookings Site Owners",
+        "score": 82.55
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0120",
+    "question": "I would like to know how to change my payment provider for my Wix site after funds have been sent for an order.",
+    "answer": " 1. Go to [Accept Payments] (https://users.wix.com/signin?originUrl=https%3A%2F%2Fwww.wix.com%2Fmy-account%2Fsite-selector%3FbuttonText%3DSet+Up+Payments%26title%3DSelect+a+Site%26autoSelectOnSingleSite%3Dtrue%26actionUrl%3Dhttps%3A%2F%2Fwww.wix.com%2Fdashboard%2F%7B%7BmetaSiteId%7D%7D%2Fpayments%2F&postLogin=https%3A%2F%2Fwww.wix.com%2Fmy-account%2Fsite-selector%3FbuttonText%3DSet%2BUp%2BPayments",
+    "n_gold": 2,
+    "gold_ids": [
+      "f971216b06eba45cab4e5bdea5cea4196024af8360a81ed603a36266bbc6f926",
+      "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4"
+    ],
+    "missing_article_id": "085e4d36ca87e3caa5403c4a9fd6e2e147826bf93f1bb909f23e8f2f0167aab4",
+    "missing_title": "Setting up Your Payment Method in Wix Hotels",
+    "missing_chars": 1538,
+    "missing_head": "Setting up Your Payment Method in Wix Hotels\nImportant:This article refers to the original Wix Hotels. If you are using the new Wix Hotels by HotelRunner, which is not yet available to all users, please read the information here. Learn how to check which version of Wix Hotels you are using. To start renting out rooms and collecting income, set up payment methods. You can also choose a hotel currency, set a tax rate and set deposits.To set up a payment method:Go to your dashboard.Click the Hotels",
+    "rank_vector": 752,
+    "rank_bm25": null,
+    "rank_bm25_best": 411,
+    "top5_vector": [
+      {
+        "article_id": "787dfc451b8b67e23c20f93c17beb76b510499bfa65b7ec2c1322b8b65aa413c",
+        "title": "Available Payment Providers for Selling CBD on Wix",
+        "score": 0.81
+      },
+      {
+        "article_id": "f6c867409f22677a4cb07e940e62a2ac1b7567ffc1df88b26a6bc9f7503c2f1b",
+        "title": "Switching to Wix Payments",
+        "score": 0.81
+      },
+      {
+        "article_id": "e5ebb92f11b8c1dd26b29240fab3e7fc8ec49f8420ee620a4ab7c27fdf9aa05e",
+        "title": "Connecting Flow as a Payment Provider",
+        "score": 0.8
+      },
+      {
+        "article_id": "3d221169805bc38f4166e6f75368454822f74772279929965236f81e0ed90616",
+        "title": "Connecting Max as a Payment Provider",
+        "score": 0.79
+      },
+      {
+        "article_id": "75ce5c025c1bf729d9b947692a9ca85640677009e7eb243767fe93ccb46e9a47",
+        "title": "Connecting Param as a Payment Provider",
+        "score": 0.79
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "4b940d08b51465c7c7d3c90c7660f516e45e1be7ac8733563ead87fa5ccd1a19",
+        "title": "Wix Stores: Fulfilling Printful Products",
+        "score": 33.6
+      },
+      {
+        "article_id": "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+        "title": "Getting an Overview of Your Payments",
+        "score": 32.7
+      },
+      {
+        "article_id": "9dbf43e1a13c691c4ac016af067a723ca51613c639d878f7c556dd1a1fbc3018",
+        "title": "Receiving Your Payouts from Wix Payments",
+        "score": 31.67
+      },
+      {
+        "article_id": "e36c7b519a41270326b8d5b7e54b1fc4b21578620a1c49fa24e37d155841de24",
+        "title": "Connecting a Payment Provider",
+        "score": 31.62
+      },
+      {
+        "article_id": "1412d67682c08cea30c81092d8113b60c60267090d4acee210a6437153b5d79c",
+        "title": "Wix SMS: Your SMS Quota",
+        "score": 31.55
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "d487a621f0535cd8d7c717d614c18d36b49841066c8dd641967d05be5205b6c9",
+        "title": "Getting an Overview of Your Payments",
+        "score": 90.87
+      },
+      {
+        "article_id": "96297522e0109d33319e46474b47f1c0cab604346a9675c2afaf01390fa63424",
+        "title": "Connecting Evergreen Payments Northwest as a Payment Provider",
+        "score": 90.24
+      },
+      {
+        "article_id": "235df6b2f89a10a324f14f5b79ff21c68e794e19af0296e7767b74aec1720660",
+        "title": "Connecting Dragonpay as a Payment Provider",
+        "score": 89.42
+      },
+      {
+        "article_id": "c6e9ce655a9d59d6fcb8574895619b0f06012880184aa30ece0b110fe8b16db1",
+        "title": "Connecting Xendit as a Payment Provider",
+        "score": 89.3
+      },
+      {
+        "article_id": "5cefd7da02bf271e6fde8e9b357291db2ae351c99c4cd4a19c6b327958076848",
+        "title": "Connecting Moneris as a Payment Provider",
+        "score": 88.29
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0124",
+    "question": "I need to know how to reinstall the blog app to improve the loading issue on Wix.",
+    "answer": "To reinstall the Wix Blog app to address loading issues, you can follow these steps:\n\n1. **Remove the Existing Blog App:**\n   - Go to your Wix Editor.\n   - In the Pages menu, locate the Blog page and the Post page.\n   - If these pages are not visible, you may need to delete the existing blog setup. You can find instructions on how to delete the Wix Blog [here](https://support.wix.com/en/article/wi",
+    "n_gold": 2,
+    "gold_ids": [
+      "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3",
+      "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2"
+    ],
+    "missing_article_id": "2d4fc8ead551a8cf2f64ffe33d48e2c4aff88693fe418e33d623296dd25a1de2",
+    "missing_title": "Wix Blog: Deleting Your Blog",
+    "missing_chars": 1215,
+    "missing_head": "Wix Blog: Deleting Your Blog\nYou may have selected a template that includes a blog, or you simply don't need it anymore. Whatever the reason, you can delete your blog from your site at any time.Tip:Deleting Wix Blog does not permanently delete your content. Re-adding it restores your content, but it does not restore your settings. It also does not re-add any additional blog elements, e.g. Post List etc.Wix EditorStudio Editor\nClick Pages & Menu  on the left side of the editor. Hover Blog Pages a",
+    "rank_vector": 546,
+    "rank_bm25": 375,
+    "rank_bm25_best": 46,
+    "top5_vector": [
+      {
+        "article_id": "fc00aa38975e2ccdb0406699909a3fd7a4b50bbdba6bcdad41c83e28db994ab4",
+        "title": "Troubleshooting iPad and Tablet Live Site Issues",
+        "score": 0.68
+      },
+      {
+        "article_id": "e25f7323c6c7c28fef579a893e7c30577446f678432ca5c82b6e25ce8c833cca",
+        "title": "Wix Blog: Importing Blog Posts from WordPress to the Wix Blog",
+        "score": 0.67
+      },
+      {
+        "article_id": "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3",
+        "title": "Wix Blog: Adding and Setting Up Your Blog",
+        "score": 0.67
+      },
+      {
+        "article_id": "14ab57263128d2b6c1c8e1c8e077faa5026a8565594ee9fe3d2ff416d02961fc",
+        "title": "Wix Blog: Managing Your Blog on a Mobile Device",
+        "score": 0.67
+      },
+      {
+        "article_id": "80b06e67d3d9883a19f1ec00256bf1042c8598dc29294abb9311a08e1ee11bb9",
+        "title": "Wix Blog: Enabling a Search Function for Your Blog on the Wix App",
+        "score": 0.67
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "ea5c86bfeaa99d350a469211de7fb2044cd1c3977059e35312ffd1c6fb16715f",
+        "title": "Studio Editor: Working with DOM Order",
+        "score": 18.38
+      },
+      {
+        "article_id": "8a44a44a42fc88293b11b9456f99c434ef33669cbe3e9777897a8b9a623a6267",
+        "title": "Spaces App: Submitting Your Post to the “Discover” Tab in the Spaces App",
+        "score": 17.24
+      },
+      {
+        "article_id": "e49f45e423a15c56640045978356cb2f4cb1f3671170b488df926b62e12397a2",
+        "title": "Wix Multilingual: Deleting Wix Multilingual from Your Site",
+        "score": 16.52
+      },
+      {
+        "article_id": "0b18e27614c5284540ae12f9d83fd60b5c10e27b1fd6ca114165ebb76182b96c",
+        "title": "Online Programs: General Troubleshooting",
+        "score": 16.39
+      },
+      {
+        "article_id": "453735f6594c8e0d50d1e79fbc9bba689a1134287591cc2632b93a2f3166aa9a",
+        "title": "Wix Inbox: Connecting WhatsApp Business to Inbox",
+        "score": 16.27
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "71c4af17a58608e6532561f6b5e39a52b765ec05704a8cefa4618255e00c35a3",
+        "title": "Wix Blog: Adding and Setting Up Your Blog",
+        "score": 59.81
+      },
+      {
+        "article_id": "2a28ac6e31bb03931d3f973f521409c4573f467d4d24cfbbc7c5a411562770e2",
+        "title": "Pricing Plans: Limiting Your Blog to Members Who Purchased a Pricing Plan",
+        "score": 57.38
+      },
+      {
+        "article_id": "b32b294337701062a983aadace7971ccd2a83474f7ff9ed86b79c12cbd8df79b",
+        "title": "Wix Blog: Using the Members Area in Wix Blog",
+        "score": 57.33
+      },
+      {
+        "article_id": "98fb26dab10e7e28e082655c6b591b52897e58637637c48e3634910523797f3d",
+        "title": "Wix Blog: Accessing the Blog Post Composer",
+        "score": 57.23
+      },
+      {
+        "article_id": "a33e9f461b7df16fad8142328d15ea7e42a003f8f1cb78e24ac70a66b3449cc2",
+        "title": "Wix Blog: Changing the Layouts of Your All Posts Feed and Category Feed",
+        "score": 56.19
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0136",
+    "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+    "answer": "There are 2 ways you can prevent visitors from seeing a new page:\n1. [Hide the page](https://support.wix.com/en/article/wix-editor-hiding-and-unhiding-a-page-from-your-site-menu#hiding-a-page-from-your-site-menu-1) from your site menu.\n- To hide a page from your menu:\n  * Go to your editor.\n  * Click Pages & Menu    on the left side of the editor.\n  * Click the More Actions icon  next to the relev",
+    "n_gold": 3,
+    "gold_ids": [
+      "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
+      "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+      "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58"
+    ],
+    "missing_article_id": "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
+    "missing_title": "Wix Editor: Preventing Search Engines from Indexing Your Page",
+    "missing_chars": 1408,
+    "missing_head": "Wix Editor: Preventing Search Engines from Indexing Your Page\nBy default, search engines like Google crawl and index every page on your live Wix site. If you don't want a specific page to appear in search results, you can prevent search engines from indexing it in your Editor. From your site's dashboard, you can also choose to prevent search engines from indexing your entire site or use your site's SEO Settings to prevent search engines from indexing groups of pages. Preventing search engines fr",
+    "rank_vector": 289,
+    "rank_bm25": 2479,
+    "rank_bm25_best": 2623,
+    "top5_vector": [
+      {
+        "article_id": "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044",
+        "title": "Wix Editor: Saving, Previewing and Publishing Your Site",
+        "score": 0.71
+      },
+      {
+        "article_id": "1403d508164e4e5696497050cb9d3cd4dd37144fda63a38cffed6ebdbeb0d511",
+        "title": "Editor X: Adding and Managing Your Pages",
+        "score": 0.71
+      },
+      {
+        "article_id": "189edeba25e6ed2774b4f69dac02de75c94c7cff92798ad1a7b0c524b1c7caf9",
+        "title": "Studio Editor: Adding and Managing Pages",
+        "score": 0.7
+      },
+      {
+        "article_id": "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+        "title": "Wix Editor: Hiding and Unhiding a Page From Your Site Menu",
+        "score": 0.69
+      },
+      {
+        "article_id": "c350e14137ca357dc47f846e48f30866ee068922505d017625a66c44ffaf900f",
+        "title": "ADI: Unpublishing Your Site",
+        "score": 0.69
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "2ab2d1d87dd042e0edafd77f6dfd8f82fb623528dc1632d1c4edfbc29ef3cb01",
+        "title": "Wix Events: Hosting an Online Event With Wix Live",
+        "score": 28.27
+      },
+      {
+        "article_id": "6c9f8ce23691b5f87e25b14e6b9f950ac6619083316594488e175318fcdc1b71",
+        "title": "Roles & Permissions: Inviting People to Collaborate on Your Site",
+        "score": 28.1
+      },
+      {
+        "article_id": "58db54a0f2c2f39b2d52708bfe241319383b767432d08a6e70bdf0c1b0f06e79",
+        "title": "Wix Bookings: Creating and Managing Shareable Links",
+        "score": 27.57
+      },
+      {
+        "article_id": "19fb770c5b6aee4a26984c2d391380006c05718d9226e615bb41a4e5159a1aca",
+        "title": "Wix Events: Creating a Wix Live Video Conferencing Event in the Wix App",
+        "score": 27.49
+      },
+      {
+        "article_id": "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+        "title": "Wix Editor: Publishing Your Site",
+        "score": 27.06
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "894a79110541072848fc4fb1b30b50208ddd45b2bc9d3f172898dd6e905b165a",
+        "title": "Wix Studio FAQs: Transitioning from Editor X",
+        "score": 36.18
+      },
+      {
+        "article_id": "e27ac4aa42dd25b8a8cb17903b154b916760a845c974e6d23da1957fd57a828f",
+        "title": "Wix Studio: Inviting a Client to Join a Site",
+        "score": 35.09
+      },
+      {
+        "article_id": "19044f0d35ca2c7e62b7f5c7fe1b952edbe3fc032bd9624e452154f413294159",
+        "title": "Wix Studio: Managing Your Team",
+        "score": 32.05
+      },
+      {
+        "article_id": "06d40d1599135199075f6e2ebe45f56b653b95ca322f100df77fe06bc1a1cc0e",
+        "title": "About Templates",
+        "score": 31.72
+      },
+      {
+        "article_id": "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+        "title": "Wix Editor: Publishing Your Site",
+        "score": 31.63
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0136",
+    "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+    "answer": "There are 2 ways you can prevent visitors from seeing a new page:\n1. [Hide the page](https://support.wix.com/en/article/wix-editor-hiding-and-unhiding-a-page-from-your-site-menu#hiding-a-page-from-your-site-menu-1) from your site menu.\n- To hide a page from your menu:\n  * Go to your editor.\n  * Click Pages & Menu    on the left side of the editor.\n  * Click the More Actions icon  next to the relev",
+    "n_gold": 3,
+    "gold_ids": [
+      "4410ec7a468ff3fbc16226eaed066aa4eedb099aec7d62d9190586d9b814cdf4",
+      "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+      "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58"
+    ],
+    "missing_article_id": "bd21131f1c6bf94859aa1162f8e4d7c1e91e5596a86e873f0a65a5b87dddfd58",
+    "missing_title": "Wix Editor: Managing Your Pages in the Mobile Editor",
+    "missing_chars": 1941,
+    "missing_head": "Wix Editor: Managing Your Pages in the Mobile Editor\nPages you add to your desktop site are automatically added to the mobile version of your site. You can manage and edit these pages in the mobile Editor. Hide pages and change their layout to customize the experience for visitors on your mobile site.In this article, learn more about:\nViewing pages in the mobile Editor Adjusting the page layout Hiding your site's pages on mobileImportant:It is not possible to change page settings on the mobile E",
+    "rank_vector": 142,
+    "rank_bm25": 318,
+    "rank_bm25_best": 547,
+    "top5_vector": [
+      {
+        "article_id": "359dab9e725658fc9407e34714d19da1fda7a8cb8c85c5c141968dd3775de044",
+        "title": "Wix Editor: Saving, Previewing and Publishing Your Site",
+        "score": 0.71
+      },
+      {
+        "article_id": "1403d508164e4e5696497050cb9d3cd4dd37144fda63a38cffed6ebdbeb0d511",
+        "title": "Editor X: Adding and Managing Your Pages",
+        "score": 0.71
+      },
+      {
+        "article_id": "189edeba25e6ed2774b4f69dac02de75c94c7cff92798ad1a7b0c524b1c7caf9",
+        "title": "Studio Editor: Adding and Managing Pages",
+        "score": 0.7
+      },
+      {
+        "article_id": "52491d805ef26f5b0173acea8a0de24c75364577bf69eb1ba6442d8ae449b738",
+        "title": "Wix Editor: Hiding and Unhiding a Page From Your Site Menu",
+        "score": 0.69
+      },
+      {
+        "article_id": "c350e14137ca357dc47f846e48f30866ee068922505d017625a66c44ffaf900f",
+        "title": "ADI: Unpublishing Your Site",
+        "score": 0.69
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "2ab2d1d87dd042e0edafd77f6dfd8f82fb623528dc1632d1c4edfbc29ef3cb01",
+        "title": "Wix Events: Hosting an Online Event With Wix Live",
+        "score": 28.27
+      },
+      {
+        "article_id": "6c9f8ce23691b5f87e25b14e6b9f950ac6619083316594488e175318fcdc1b71",
+        "title": "Roles & Permissions: Inviting People to Collaborate on Your Site",
+        "score": 28.1
+      },
+      {
+        "article_id": "58db54a0f2c2f39b2d52708bfe241319383b767432d08a6e70bdf0c1b0f06e79",
+        "title": "Wix Bookings: Creating and Managing Shareable Links",
+        "score": 27.57
+      },
+      {
+        "article_id": "19fb770c5b6aee4a26984c2d391380006c05718d9226e615bb41a4e5159a1aca",
+        "title": "Wix Events: Creating a Wix Live Video Conferencing Event in the Wix App",
+        "score": 27.49
+      },
+      {
+        "article_id": "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+        "title": "Wix Editor: Publishing Your Site",
+        "score": 27.06
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "894a79110541072848fc4fb1b30b50208ddd45b2bc9d3f172898dd6e905b165a",
+        "title": "Wix Studio FAQs: Transitioning from Editor X",
+        "score": 36.18
+      },
+      {
+        "article_id": "e27ac4aa42dd25b8a8cb17903b154b916760a845c974e6d23da1957fd57a828f",
+        "title": "Wix Studio: Inviting a Client to Join a Site",
+        "score": 35.09
+      },
+      {
+        "article_id": "19044f0d35ca2c7e62b7f5c7fe1b952edbe3fc032bd9624e452154f413294159",
+        "title": "Wix Studio: Managing Your Team",
+        "score": 32.05
+      },
+      {
+        "article_id": "06d40d1599135199075f6e2ebe45f56b653b95ca322f100df77fe06bc1a1cc0e",
+        "title": "About Templates",
+        "score": 31.72
+      },
+      {
+        "article_id": "2a73ce56cfb6d899bd155abfa319d863360de062a21d82959a45463086aee274",
+        "title": "Wix Editor: Publishing Your Site",
+        "score": 31.63
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0195",
+    "question": "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.",
+    "answer": "You can allow co-owners, accountants or other collaborators to manage payments settings in your Wix site. Depending on where you're located, there are a number of options available for people to collaborate on the payments aspects of your site.\n  To allow connecting third party payment providers, you can set the roles below:\n  \n  Admin / Co-Owner\n  The Admin (Co-Owner) has full access to manage th",
+    "n_gold": 2,
+    "gold_ids": [
+      "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+      "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6"
+    ],
+    "missing_article_id": "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6",
+    "missing_title": "Wix Payments: Assigning Payments Roles",
+    "missing_chars": 3812,
+    "missing_head": "Wix Payments: Assigning Payments Roles\nYou can allow co-owners, accountants or other collaborators to manage payments settings in your Wix site. Depending on the role you assign, your collaborators can:\nConnect and manage a Wix Payments account Connect a 3rd party payment provider View payments, payouts and settlement reports Add funds Issue refunds Dispute chargebacksIn this article, learn more about:\nAvailable payments roles Assigning a payments role Frequently asked questions (FAQs) Available",
+    "rank_vector": 119,
+    "rank_bm25": 1916,
+    "rank_bm25_best": 83,
+    "top5_vector": [
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 0.71
+      },
+      {
+        "article_id": "ef612b4ff20a495c8bb67e39dc901280883009787741c67ce5f2aa8a878411db",
+        "title": "Wix Payments: Creating an Account",
+        "score": 0.7
+      },
+      {
+        "article_id": "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+        "title": "Wix Payments: Troubleshooting Site Access Issues",
+        "score": 0.69
+      },
+      {
+        "article_id": "31b97d3905a8f2e0932b41059c44be3b41fe05b51a3df889e9f3d9b58adb0a80",
+        "title": "Connecting Peach Payments as a Payment Provider",
+        "score": 0.69
+      },
+      {
+        "article_id": "3f205339485422fc43402cb1e1926010fc02c6f0310f529da3b523e4f2929bdd",
+        "title": "Wix Restaurants: Setting Up Payment Methods for Orders",
+        "score": 0.69
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 36.31
+      },
+      {
+        "article_id": "7e965b1f1ac71d00afd9b726392c81db1ca4296bc9015516399908f55ffee3cf",
+        "title": "Wix Account and Site Ownership Disputes",
+        "score": 31.3
+      },
+      {
+        "article_id": "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+        "title": "Branded App: Creating and Connecting a Google Developer Account",
+        "score": 29.67
+      },
+      {
+        "article_id": "413bd79c47198161a4cea97ac6ee30a095debe14be9054a9232a5fa58d27807c",
+        "title": "Wix Mobile Apps: Setting Viewing Permissions for Your Members",
+        "score": 27.54
+      },
+      {
+        "article_id": "d3e2115638afa9115499e7e5b87462aa6c9fe1beef6e62bd1784513f308439e8",
+        "title": "Editor X: Editing Permissions Per Page",
+        "score": 27.23
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164",
+        "title": "Choosing a Premium Plan",
+        "score": 60.13
+      },
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 59.52
+      },
+      {
+        "article_id": "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+        "title": "Branded App: Creating and Connecting a Google Developer Account",
+        "score": 59.5
+      },
+      {
+        "article_id": "7ed65fd0fe3a1c89a5a915255ee156d73c251d8932a760a680553bd241e7d78d",
+        "title": "Choosing a Studio Plan",
+        "score": 55.19
+      },
+      {
+        "article_id": "95f6670f2daf05651bfa5e2f2571988d996084ae6eb68b013eb63d36dca235ec",
+        "title": "Wix for Developers",
+        "score": 53.82
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0195",
+    "question": "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.",
+    "answer": "You can allow co-owners, accountants or other collaborators to manage payments settings in your Wix site. Depending on where you're located, there are a number of options available for people to collaborate on the payments aspects of your site.\n  To allow connecting third party payment providers, you can set the roles below:\n  \n  Admin / Co-Owner\n  The Admin (Co-Owner) has full access to manage th",
+    "n_gold": 2,
+    "gold_ids": [
+      "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+      "703407f8c458eae47456d67598acf9d8074440e21c16467aac692c8a60d4c5e6"
+    ],
+    "missing_article_id": "7c0a599789c8ec5db8e5a8bea387803a28f09d070cb5ffb282f0ffcb571a01dd",
+    "missing_title": "Roles & Permissions: Overview",
+    "missing_chars": 7423,
+    "missing_head": "Roles & Permissions: Overview\nInvite people to collaborate on your site, and assign roles based on their expertise. Each role comes with a set of permissions, so you can control who can make changes to your site and dashboard. As their access needs change, you can update their role, or create a new role with tailored access.You can access Roles and Permissions from Settings in your site's dashboard. Roles and permissionsWhen you invite people to collaborate on your site, you assign roles to suit",
+    "rank_vector": 204,
+    "rank_bm25": 578,
+    "rank_bm25_best": 48,
+    "top5_vector": [
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 0.71
+      },
+      {
+        "article_id": "ef612b4ff20a495c8bb67e39dc901280883009787741c67ce5f2aa8a878411db",
+        "title": "Wix Payments: Creating an Account",
+        "score": 0.7
+      },
+      {
+        "article_id": "1e005944c8016743b9f6f29dba35bc71041b257e3b4dce7b6a01c51da5b7048f",
+        "title": "Wix Payments: Troubleshooting Site Access Issues",
+        "score": 0.69
+      },
+      {
+        "article_id": "31b97d3905a8f2e0932b41059c44be3b41fe05b51a3df889e9f3d9b58adb0a80",
+        "title": "Connecting Peach Payments as a Payment Provider",
+        "score": 0.69
+      },
+      {
+        "article_id": "3f205339485422fc43402cb1e1926010fc02c6f0310f529da3b523e4f2929bdd",
+        "title": "Wix Restaurants: Setting Up Payment Methods for Orders",
+        "score": 0.69
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 36.31
+      },
+      {
+        "article_id": "7e965b1f1ac71d00afd9b726392c81db1ca4296bc9015516399908f55ffee3cf",
+        "title": "Wix Account and Site Ownership Disputes",
+        "score": 31.3
+      },
+      {
+        "article_id": "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+        "title": "Branded App: Creating and Connecting a Google Developer Account",
+        "score": 29.67
+      },
+      {
+        "article_id": "413bd79c47198161a4cea97ac6ee30a095debe14be9054a9232a5fa58d27807c",
+        "title": "Wix Mobile Apps: Setting Viewing Permissions for Your Members",
+        "score": 27.54
+      },
+      {
+        "article_id": "d3e2115638afa9115499e7e5b87462aa6c9fe1beef6e62bd1784513f308439e8",
+        "title": "Editor X: Editing Permissions Per Page",
+        "score": 27.23
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "ca085d423ac48ea06e1c9af8b5811a44265d87ec112d4ff64111045933214164",
+        "title": "Choosing a Premium Plan",
+        "score": 60.13
+      },
+      {
+        "article_id": "f8957f16d64c0f9010c9b0aeac24bca932f562c62ed267a2331f5490b464fd2b",
+        "title": "Wix Studio: Managing Billing and Subscriptions for a Workspace",
+        "score": 59.52
+      },
+      {
+        "article_id": "cd971374b10725bed95dd234503cb892ce38b2363d73586abfbca59afd78917a",
+        "title": "Branded App: Creating and Connecting a Google Developer Account",
+        "score": 59.5
+      },
+      {
+        "article_id": "7ed65fd0fe3a1c89a5a915255ee156d73c251d8932a760a680553bd241e7d78d",
+        "title": "Choosing a Studio Plan",
+        "score": 55.19
+      },
+      {
+        "article_id": "95f6670f2daf05651bfa5e2f2571988d996084ae6eb68b013eb63d36dca235ec",
+        "title": "Wix for Developers",
+        "score": 53.82
+      }
+    ]
+  },
+  {
+    "qid": "expertwritten-0197",
+    "question": "Im having a glitch on my site where the text on one of my menu items wont update.",
+    "answer": "To rename a menu item in an advanced menu:\n\nClick the advanced menu in your editor.\nCick Manage Menu.\nClick the More Actions icon  next to the relevant item.\nClick Rename / Rename page.\nEnter the new name into the field.\nClick Done.",
+    "n_gold": 1,
+    "gold_ids": [
+      "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26"
+    ],
+    "missing_article_id": "908476ad8eae76bfa335531628978f33cf5967b3943a7d0898d94aa1bdea1f26",
+    "missing_title": "Wix Editor: Managing Advanced Menus",
+    "missing_chars": 4493,
+    "missing_head": "Wix Editor: Managing Advanced Menus\nManage items in your advanced menu to direct visitors to relevant content, in the order you choose. You can rename items, use sub-navigation to organize them or remove items that are no longer needed.In this article, learn how to:\nAdd menu items Change the order of items in a menu Rename menu items Create dropdown menus Set up sub dropdown items Remove items from the menuAdding items to menuAdd items to your menu to display what you want on your site. You can ",
+    "rank_vector": 103,
+    "rank_bm25": 169,
+    "rank_bm25_best": 78,
+    "top5_vector": [
+      {
+        "article_id": "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+        "title": "ADI: Managing Your Site Menu",
+        "score": 0.65
+      },
+      {
+        "article_id": "caa0f14d80c30bd7db450fe2f43c79a6d758c1abf104000027bcc4412135d5a4",
+        "title": "Wix Editor: About Menus",
+        "score": 0.63
+      },
+      {
+        "article_id": "afb7c53784f208dafc7c40cf5206776b38f6384a124cd0965e20b43479ace28a",
+        "title": "Wix Editor: Changing the Text on a Menu Item",
+        "score": 0.63
+      },
+      {
+        "article_id": "d7113791e44cd37735438840a7ffa14c24a38e862b214af542841a649b658fbc",
+        "title": "Wix Editor: Menu Issues",
+        "score": 0.62
+      },
+      {
+        "article_id": "bf67c1b509b9054396aaaa110d454136999d17332cb68a3a8b781074ed0386af",
+        "title": "Wix Editor: Troubleshooting an Unresponsive Mobile Menu",
+        "score": 0.61
+      }
+    ],
+    "top5_bm25": [
+      {
+        "article_id": "5a0debdfd275851889425b6ef3de3db8f03c69b27d4f9087c5933bb224c4482c",
+        "title": "Wix Restaurants: Connecting Your Wix Restaurant to Square POS (Point of Sale)",
+        "score": 21.67
+      },
+      {
+        "article_id": "8eaae88c933b4e4b026f79f27892d258fe4bc51746bf5b41e31e299233f4f653",
+        "title": "Customizing Links on Your Cart Page",
+        "score": 21.25
+      },
+      {
+        "article_id": "4b1e467d87274c77fcc92f74adfb58f89f222877307a43400d3c5f68a9b98eac",
+        "title": "ADI: Managing Your Site Menu",
+        "score": 21.22
+      },
+      {
+        "article_id": "df782014ef78f93918d2f37cc399d20624360dd3e9892f23ec883181f10e1cc6",
+        "title": "Wix Multilingual: Customizing Your Site Menu per Language",
+        "score": 21.07
+      },
+      {
+        "article_id": "2b4f554395182c51310ec55933467dad38e6e418aae1742761d9900eedb53685",
+        "title": "Wix Pro Gallery: Managing Your Gallery",
+        "score": 20.9
+      }
+    ],
+    "top5_bm25_exp": [
+      {
+        "article_id": "a2edfa6a8136628e7d1f0e57fa6c005895a638f39ca14eaf596cdf04660f10fd",
+        "title": "Wix Editor: Adding a Custom Element to Your Site",
+        "score": 61.76
+      },
+      {
+        "article_id": "888a1c7f5ed1a8bbc90c2702982a3dc8220471effca808492c07ca7f5d8d0755",
+        "title": "Studio Editor: Adding a Custom Element",
+        "score": 61.45
+      },
+      {
+        "article_id": "ec37b30a3f9a19e25bdca8159ea79efac57dc4c373aeb552210e844e587bb0d6",
+        "title": "Editor X: Adding a Custom Element to Your Site",
+        "score": 58.48
+      },
+      {
+        "article_id": "df782014ef78f93918d2f37cc399d20624360dd3e9892f23ec883181f10e1cc6",
+        "title": "Wix Multilingual: Customizing Your Site Menu per Language",
+        "score": 56.59
+      },
+      {
+        "article_id": "4d8100effbd582971ed5ccc075cf9d512191a0983cf5283255f388e09bcb9913",
+        "title": "Wix Editor Request: Using PHP Programming Language",
+        "score": 56.54
+      }
+    ]
+  }
+]

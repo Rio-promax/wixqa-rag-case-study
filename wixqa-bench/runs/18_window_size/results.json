@@ -1,0 +1,53 @@
+{
+  "sizes": {
+    "c600": {
+      "chunks": 28845,
+      "chunks_per_article": 4.64,
+      "vocab": 44024,
+      "build_s": 4.6,
+      "orig_all": 0.515,
+      "orig_any": 0.61,
+      "exp_all": 0.705,
+      "exp_any": 0.8,
+      "rrf_orig": 0.7,
+      "rrf_exp": 0.795
+    },
+    "c700": {
+      "chunks": 24886,
+      "chunks_per_article": 4.0,
+      "vocab": 44024,
+      "build_s": 4.7,
+      "orig_all": 0.515,
+      "orig_any": 0.61,
+      "exp_all": 0.715,
+      "exp_any": 0.81,
+      "rrf_orig": 0.665,
+      "rrf_exp": 0.8
+    },
+    "c900": {
+      "chunks": 19827,
+      "chunks_per_article": 3.19,
+      "vocab": 44024,
+      "build_s": 4.5,
+      "orig_all": 0.5,
+      "orig_any": 0.59,
+      "exp_all": 0.69,
+      "exp_any": 0.785,
+      "rrf_orig": 0.665,
+      "rrf_exp": 0.805
+    },
+    "article": {
+      "chunks": 6221,
+      "chunks_per_article": 1.0,
+      "vocab": 44024,
+      "build_s": 4.4,
+      "orig_all": 0.535,
+      "orig_any": 0.63,
+      "exp_all": 0.735,
+      "exp_any": 0.805,
+      "rrf_orig": 0.685,
+      "rrf_exp": 0.825
+    }
+  },
+  "n": 200
+}

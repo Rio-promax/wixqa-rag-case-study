@@ -1,0 +1,63 @@
+[load] KB=6221 | doctype=6221 | 产品线=69 | 核心词=160 | 第三方=181
+[load] v3 chunks=50084
+[slices] 复用 D:\Codex\学习\wixqa-bench\data\cache\v4_slices.jsonl (27773 片)
+[slices] 27773 片 | 篇均 4.5 | text mean=562 p50=461 max=1633 | body mean=486 p50=390
+[slices] 条件分布 {} | 覆盖文章 6192/6221
+[slices] 区间自检 overlap=0
+[连通性] SiliconFlow BAAI/bge-m3(dim=1024) & Qwen/Qwen3-Reranker-8B(scores=[0.2102, 0.0]) OK
+[qids] 从 probe60_v2.jsonl 加载 60 题 | 补词就绪 60/60
+[qvec] 全部 60 题复用 qvec_bge_m3.jsonl
+[embed] 命中缓存 emb_v3_A_l0: (50084, 1024)
+[embed] 命中缓存 emb_v4_slice: (27773, 1024)
+[embed] 命中缓存 emb_v4_skel: (6192, 1024)
+[embed] L0=(50084, 1024) | slice=(27773, 1024) | skeleton=(6192, 1024)
+[bm25] 整篇=6221 | 父片=27773 | 建索引 4.8s
+  [retrieve] 10/60
+  [retrieve] 20/60
+  [retrieve] 30/60
+  [retrieve] 40/60
+  [retrieve] 50/60
+  [retrieve] 60/60
+[pool] 平均 100.0 候选 (min=100, max=100)
+[rerank] 缓存命中 0/60 | 待跑 60
+  [rerank] 5/60 (6s)
+  [rerank] 10/60 (9s)
+  [rerank] 15/60 (13s)
+  [rerank] 20/60 (16s)
+  [rerank] 25/60 (20s)
+  [rerank] 30/60 (23s)
+  [rerank] 35/60 (27s)
+  [rerank] 40/60 (31s)
+  [rerank] 45/60 (36s)
+  [rerank] 50/60 (40s)
+  [rerank] 55/60 (45s)
+  [rerank] 60/60 (49s)
+[rerank] 完成 60 题（新跑 60）
+[intra-rerank] 缓存命中 0/60 | 待补算 60 题（共 3492 片）
+  [intra-rerank] 5/60 (5s)
+  [intra-rerank] 10/60 (6s)
+  [intra-rerank] 15/60 (8s)
+  [intra-rerank] 20/60 (9s)
+  [intra-rerank] 25/60 (11s)
+  [intra-rerank] 30/60 (13s)
+  [intra-rerank] 35/60 (15s)
+  [intra-rerank] 40/60 (15s)
+  [intra-rerank] 45/60 (18s)
+  [intra-rerank] 50/60 (22s)
+  [intra-rerank] 55/60 (24s)
+  [intra-rerank] 60/60 (26s)
+[intra-rerank] 完成 60 题（新补算 60 题）
+
+=== probe60 离线汇总 ===
+              hit@10: 0.9167
+          all_hit@10: 0.8667
+    retrieval_recall: 0.8917
+        avg_segments: 9.75
+           avg_chars: 11237.2
+ avg_unique_articles: 9.72
+  条件分布: {}
+  超预算题数: 0
+  重叠段题数: 0
+→ data\cache\ctx_v4_4_p60v2.jsonl
+→ data\cache\v4_4_metrics_p60v2.json
+耗时 1.5 min

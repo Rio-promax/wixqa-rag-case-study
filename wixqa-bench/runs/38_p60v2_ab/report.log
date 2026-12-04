@@ -1,0 +1,60 @@
+-> runs/38_p60v2_ab/armB_v4_7_struct_final.jsonl（补跑替换 2 题；主 run 原文件未改动）
+-> runs\38_p60v2_ab\paired_report.md
+-> runs\38_p60v2_ab\metrics.json
+{
+  "qc": {
+    "Arm A": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    },
+    "Arm B": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    }
+  },
+  "paired_B_minus_A": {
+    "dF": 0.0302,
+    "dF_ci90": [
+      0.0045,
+      0.0582
+    ],
+    "dCR": 0.0468,
+    "dCR_ci90": [
+      0.0098,
+      0.0853
+    ],
+    "win": 24,
+    "lose": 10,
+    "tie": 26,
+    "hit_main": 52,
+    "hit_base": 52,
+    "hit_both": 52,
+    "hit_main_only": 0,
+    "hit_base_only": 0,
+    "dF_verdict": "通过",
+    "dCR_verdict": "通过",
+    "dG": -0.005,
+    "dG_ci90": [
+      -0.0137,
+      0.0032
+    ],
+    "dG_verdict": "无差异（CI 跨 0）",
+    "dPromptChars": 6923.1,
+    "dPromptChars_ci90": [
+      6425.7225,
+      7419.0242
+    ],
+    "dTokens": 1631.6,
+    "dTokens_ci90": [
+      1521.7317,
+      1743.9
+    ],
+    "dTokens_pct": 23.0
+  }
+}

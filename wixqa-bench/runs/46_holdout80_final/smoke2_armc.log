@@ -1,0 +1,4 @@
+[armC] source=2 done=0 todo=2 | τ=0.4167 | 无硬红线
+[1/2] expertwritten-0171 readiness=2.66 score=0.1133 auto=True chars=21375 ms=16873
+[2/2] expertwritten-0175 readiness=1.63 score=0.4567 auto=False chars=20067 ms=1164
+[armC] OK n=2 -> runs\46_holdout80_final\jev_armC_holdout80.jsonl

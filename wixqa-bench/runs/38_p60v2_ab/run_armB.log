@@ -1,0 +1,84 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=2615814bde24
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_7_compact_struct_p60v2.jsonl
+[orig] qids-file 指定 60 题（跳过用 --limit/--offset）
+[1/60]       29084ms (r0/g29084)  9464tok ctx=10 2519c I am trying to change the order of the items
+[2/60]       40020ms (r0/g40020)  8355tok ctx=10 1192c I am trying to verify my domain with Google 
+[3/60]       21479ms (r0/g21479)     0tok ctx=10    0c I couldn’t link PayPal to my site because th  !! APIConnectionError: Connection error.
+[4/60]       12624ms (r0/g12624)     0tok ctx=10    0c Can you help me understand how to enable gue  !! APIConnectionError: Connection error.
+[5/60]       44621ms (r0/g44621)  9354tok ctx=10 1621c I need help managing the categories my booki
+[6/60]       40727ms (r0/g40727)  7693tok ctx=10 1184c I need help with setting up two different em
+[7/60] esc?  62834ms (r8/g62826)  8613tok ctx=10 2314c I need to add funds to my Wix Payments accou
+[8/60]       60020ms (r0/g60019)  9125tok ctx=10 2821c I need to know if more information is requir
+[9/60]       15677ms (r0/g15677)  7823tok ctx=10 1245c How can I restore some deleted products?
+[10/60]       57514ms (r0/g57514)  8024tok ctx=10  997c I need to temporarily remove the quick actio
+[11/60] esc?  55595ms (r0/g55595)  7988tok ctx=7 1250c I need to track the status of chargeback #11
+[12/60]       47044ms (r0/g47044)  6682tok ctx=10  715c I want to change the currency for my course.
+[13/60]       22993ms (r0/g22993)  8148tok ctx=10 2229c I want to create a custom sign-up form that 
+[14/60]       58440ms (r0/g58440)  9276tok ctx=10 2453c I want to customize a booking form.
+[15/60]       61148ms (r0/g61148)  8325tok ctx=10 2078c I want to know how to do tests with orders i
+[16/60]       42115ms (r0/g42115)  7544tok ctx=6 1982c I want to know more about the "Right Click P
+[17/60]       23633ms (r0/g23633)  9350tok ctx=10 2438c I want to transfer my domain to another host
+[18/60]       38831ms (r0/g38831)  8336tok ctx=10  509c I would like to change my billing cycle from
+[19/60]       20241ms (r0/g20241)  7073tok ctx=10  579c I would like to know how many sites I can ha
+[20/60]       12609ms (r0/g12609)  8010tok ctx=10  771c I would like to unpublish my site.
+[21/60]       50073ms (r0/g50073)  9485tok ctx=10 2295c I'm attempting to redesign the product page 
+[22/60]      170784ms (r0/g170784)  9341tok ctx=10 1790c How can I customize my wishlist page?
+[23/60]       63748ms (r0/g63748)  9157tok ctx=10 2257c Im encountering an issue with my payment set
+[24/60]       60935ms (r0/g60935)  9670tok ctx=10 3595c Im experiencing an issue with my website aut
+[25/60]       43455ms (r0/g43455)  9815tok ctx=10 2774c Im having trouble applying a 50% off coupon 
+[26/60]       20554ms (r0/g20553)  9123tok ctx=10 1424c Im having trouble with a popup that says "Yo
+[27/60]       63524ms (r0/g63524) 10063tok ctx=10 4864c Im having trouble with my site not being ind
+[28/60]       34773ms (r0/g34773)  8823tok ctx=10 1763c How do the payment processing fees for credi
+[29/60]       13423ms (r0/g13423)  8750tok ctx=10 1200c Im interested in finding a Wix Partner to he
+[30/60]       42077ms (r0/g42077)  9179tok ctx=9 1561c Im looking to set up an option for free ship
+[31/60]       17735ms (r0/g17735)  8053tok ctx=10 1662c Im unable to access the Google Maps element 
+[32/60]       52149ms (r0/g52149)  9174tok ctx=10 4073c My site is unable to provide a secure connec
+[33/60]       17121ms (r0/g17121)  9136tok ctx=9 2168c The user is inquiring about connecting Googl
+[34/60]       49493ms (r0/g49493)  8070tok ctx=9 1816c The user is inquiring about how the billing 
+[35/60]       14177ms (r0/g14177)  8136tok ctx=10 1311c User is inquiring about adding more menu tit
+[36/60]       32691ms (r0/g32691)  9363tok ctx=10 2601c Can I get information about the 2-step metho
+[37/60]       28639ms (r0/g28639)  8309tok ctx=10 1264c I would like to know how to change my paymen
+[38/60]       53038ms (r0/g53038)  9966tok ctx=10 3835c I tried updating the picture that shows up w
+[39/60]       35464ms (r0/g35464)  8925tok ctx=10 1318c I need to know how to clear my browser cache
+[40/60]       17724ms (r0/g17724)  8435tok ctx=10 1466c Im having an issue with changing the name of
+[41/60]       14294ms (r0/g14294)  5635tok ctx=3 1224c I need to block access to my website from co
+[42/60]       45880ms (r0/g45880)  9401tok ctx=10 1401c I need help putting an anchor on a page usin
+[43/60]       16167ms (r0/g16167)  9243tok ctx=10  644c I accidentally deleted a photo from the Wix 
+[44/60]      107975ms (r0/g107975)  8931tok ctx=10 2764c I'm trying to copy a gallery page with pictu
+[45/60]       48370ms (r0/g48370)  9330tok ctx=10 4448c Im having trouble connecting my Instagram bu
+[46/60]       15737ms (r0/g15737)  8389tok ctx=10 1824c I want to change the preview picture that sh
+[47/60]       48938ms (r0/g48938)  8256tok ctx=10  916c I want to undo the latest change in my site 
+[48/60]       59006ms (r0/g59006)  7767tok ctx=10  633c I want to unpublish my site on Wix using the
+[49/60]       46735ms (r0/g46735)  8811tok ctx=10 1405c I am inquiring about the steps to publish my
+[50/60]       25862ms (r0/g25862)  9634tok ctx=10 2600c Im having trouble getting my dynamic list pa
+[51/60]       38373ms (r0/g38373)  7929tok ctx=10 2477c Im having trouble with my URL not indexing o
+[52/60]       17211ms (r0/g17211)  9315tok ctx=10 2285c I want to know how to set up a table and con
+[53/60]       41779ms (r0/g41779)  8711tok ctx=10 2303c I want to create a new domain name and websi
+[54/60]       15389ms (r0/g15389)  9074tok ctx=10 1578c I want to customize the email template for m
+[55/60]       48481ms (r0/g48481)  9400tok ctx=10 3566c Im having trouble updating a PDF on my websi
+[56/60]       75942ms (r0/g75942)  8935tok ctx=10 3669c My website isnt showing up on Google. I chec
+[57/60]       41975ms (r0/g41975)  9278tok ctx=10 3115c Im having trouble verifying my business Wix 
+[58/60]       19926ms (r0/g19925)  9226tok ctx=10 2358c I need to grant a developer access to our Wi
+[59/60]       40680ms (r0/g40680)  8255tok ctx=10 1832c Im having a glitch on my site where the text
+[60/60]       17877ms (r0/g17877)  9500tok ctx=10 1212c Im trying to remove a menu from the header o
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 4
+  judge 1/60  judge 2/60  judge 3/60  judge 4/60  judge 5/60  judge 6/60  judge 7/60  judge 8/60  judge 9/60  judge 10/60  judge 11/60  judge 12/60  judge 13/60  judge 14/60  judge 15/60  judge 16/60  judge 17/60  judge 18/60  judge 19/60  judge 20/60  judge 21/60  judge 22/60  judge 23/60  judge 24/60  judge 25/60  judge 26/60  judge 27/60  judge 28/60  judge 29/60  judge 30/60  judge 31/60  judge 32/60  judge 33/60  judge 34/60  judge 35/60  judge 36/60  judge 37/60  judge 38/60  judge 39/60  judge 40/60  judge 41/60  judge 42/60  judge 43/60  judge 44/60  judge 45/60  judge 46/60  judge 47/60  judge 48/60  judge 49/60  judge 50/60  judge 51/60  judge 52/60  judge 53/60  judge 54/60  judge 55/60  judge 56/60  judge 57/60  judge 58/60  judge 59/60  judge 60/60
+
+[summary] n=60  err=2
+  Factuality      0.873
+  ContextRecall   0.912
+  Groundedness    0.982
+  judge tokens    in=1894529 out=23966 total=1918495
+  retrieval_hit   0.867
+  retrieval_recall0.892
+  F1              0.398
+  escalated       0  would_escalate 2  truncated 0
+  avg tokens      8420
+  avg latency     40590 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\38_p60v2_ab\armB_v4_7_struct.jsonl

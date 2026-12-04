@@ -1,0 +1,13 @@
+{
+  "name": "bm25_article_split",
+  "n": 6221,
+  "vocab": 44024,
+  "k1": 1.5,
+  "b": 0.75,
+  "avgdl": 405.3,
+  "tokenizer": "identifier_split",
+  "unit": "whole_article",
+  "source": "data/raw/wix_kb_corpus.jsonl",
+  "built_at": "2026-11-24 15:26",
+  "note": "RRF 权重不前置于索引；权重是 dev 集上的可调参数，索引本身不绑定融合策略。"
+}

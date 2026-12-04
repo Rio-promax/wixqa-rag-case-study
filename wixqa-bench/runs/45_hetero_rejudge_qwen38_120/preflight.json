@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "errors": [],
+  "n": {
+    "p60": 60,
+    "p60v2": 60,
+    "combined": 120,
+    "overlap": 0,
+    "armC": 120,
+    "r0_200": 200
+  },
+  "smoke_candidates": {
+    "low": "expertwritten-0027",
+    "low_F": 0.0,
+    "high": "expertwritten-0199",
+    "high_F": 1.0
+  },
+  "orig_gpt61sol_F_mean": 0.879194,
+  "r0_qwen38_F_mean_120": 0.770278,
+  "armC_splits": {
+    "probe60": 60,
+    "probe60_v2": 60
+  },
+  "frozen_file_sha256_16": {
+    "agent\\agent13\\agent.py": "7a850e161b98dfc8",
+    "data\\raw\\wix_kb_corpus.jsonl": "4bb46e4975a758b5",
+    "data\\raw\\wixqa_expertwritten.jsonl": "fe0f992866cef13e",
+    "data\\raw\\wixqa_paper.pdf": "477bbfe6f63d2180",
+    "data\\raw\\wixqa_paper.txt": "731bf98d5d19f926"
+  }
+}

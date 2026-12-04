@@ -1,0 +1,38 @@
+{
+  "level": "L0",
+  "n": 120,
+  "baseline_all_hit": 104,
+  "new_all_hit": 104,
+  "all_hit_net": 0,
+  "baseline_retrieval_recall": 0.897222,
+  "new_retrieval_recall": 0.901389,
+  "retrieval_recall_delta": 0.004167,
+  "body_gold_article_mentions": {
+    "A": 139,
+    "B": 140,
+    "delta": 1
+  },
+  "api_calls": 0,
+  "batches": {
+    "p60": {
+      "n": 60,
+      "triggered": 5,
+      "subq_calls": 10,
+      "added_top10_docs": 4,
+      "slot_replacements": 6,
+      "blocked_no_rerank": 5,
+      "elapsed_sec": 11.27,
+      "api_calls": 0
+    },
+    "p60v2": {
+      "n": 60,
+      "triggered": 9,
+      "subq_calls": 18,
+      "added_top10_docs": 5,
+      "slot_replacements": 9,
+      "blocked_no_rerank": 1,
+      "elapsed_sec": 10.07,
+      "api_calls": 0
+    }
+  }
+}

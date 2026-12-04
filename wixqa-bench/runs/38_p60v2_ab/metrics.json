@@ -1,0 +1,197 @@
+{
+  "data": {
+    "Arm A": "runs/38_p60v2_ab/armA_v4_4_deepv2.jsonl",
+    "Arm B": "runs/38_p60v2_ab/armB_v4_7_struct_final.jsonl"
+  },
+  "probe": "runs/index/probe60_v2.jsonl",
+  "qc": {
+    "Arm A": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    },
+    "Arm B": {
+      "n": 60,
+      "err": 0,
+      "empty_answer": 0,
+      "missing_judge": 0,
+      "trunc": 0
+    }
+  },
+  "summaries": {
+    "Arm A": {
+      "n": 60,
+      "factuality": 0.8756,
+      "context_recall": 0.8657,
+      "groundedness": 0.988,
+      "retrieval_hit": 0.8667,
+      "retrieval_recall": 0.8917,
+      "prompt_chars": 11237.2,
+      "total_tokens": 7096.05,
+      "latency_ms": 29769.525,
+      "avg_docs": 9.7167,
+      "avg_segments": 9.7167,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "gpt-6.1-sol"
+      ]
+    },
+    "Arm B": {
+      "n": 60,
+      "factuality": 0.9058,
+      "context_recall": 0.9125,
+      "groundedness": 0.983,
+      "retrieval_hit": 0.8667,
+      "retrieval_recall": 0.8917,
+      "prompt_chars": 18160.2833,
+      "total_tokens": 8727.65,
+      "latency_ms": 40721.9217,
+      "avg_docs": 9.7167,
+      "avg_segments": 9.7167,
+      "err": 0,
+      "missing_judge": 0,
+      "judge_samples": [
+        3
+      ],
+      "judge_model": [
+        "gpt-6.1-sol"
+      ],
+      "answer_model": [
+        "gpt-6.1-sol"
+      ]
+    }
+  },
+  "ci90": {
+    "Arm A": {
+      "F": [
+        0.8368,
+        0.9109
+      ],
+      "CR": [
+        0.8247,
+        0.9038
+      ],
+      "G": [
+        0.9827,
+        0.9928
+      ],
+      "all_hit": [
+        0.8,
+        0.9333
+      ],
+      "retrieval_recall": [
+        0.825,
+        0.95
+      ],
+      "prompt_chars": [
+        10821.1825,
+        11621.5767
+      ],
+      "total_tokens": [
+        6993.21,
+        7195.0533
+      ]
+    },
+    "Arm B": {
+      "F": [
+        0.8708,
+        0.9379
+      ],
+      "CR": [
+        0.8725,
+        0.9485
+      ],
+      "G": [
+        0.9753,
+        0.9898
+      ],
+      "all_hit": [
+        0.8,
+        0.9333
+      ],
+      "retrieval_recall": [
+        0.825,
+        0.95
+      ],
+      "prompt_chars": [
+        17405.425,
+        18881.4825
+      ],
+      "total_tokens": [
+        8547.5942,
+        8900.7442
+      ]
+    }
+  },
+  "ctx_chars": {
+    "Arm A": {
+      "avg_body_chars": 11237.2,
+      "max_body_chars": 12989,
+      "avg_total_chars": 11237.2,
+      "avg_effective_chars": 11245.9,
+      "max_effective_chars": 12998,
+      "avg_segments": 9.7
+    },
+    "Arm B": {
+      "avg_body_chars": 16938.3,
+      "max_body_chars": 19998.0,
+      "avg_total_chars": 18160.3,
+      "avg_effective_chars": 18169.0,
+      "max_effective_chars": 21473,
+      "avg_segments": 9.7
+    }
+  },
+  "paired_B_minus_A": {
+    "dF": 0.0302,
+    "dF_ci90": [
+      0.0045,
+      0.0582
+    ],
+    "dCR": 0.0468,
+    "dCR_ci90": [
+      0.0098,
+      0.0853
+    ],
+    "win": 24,
+    "lose": 10,
+    "tie": 26,
+    "hit_main": 52,
+    "hit_base": 52,
+    "hit_both": 52,
+    "hit_main_only": 0,
+    "hit_base_only": 0,
+    "dF_verdict": "通过",
+    "dCR_verdict": "通过",
+    "dG": -0.005,
+    "dG_ci90": [
+      -0.0137,
+      0.0032
+    ],
+    "dG_verdict": "无差异（CI 跨 0）",
+    "dPromptChars": 6923.1,
+    "dPromptChars_ci90": [
+      6425.7225,
+      7419.0242
+    ],
+    "dTokens": 1631.6,
+    "dTokens_ci90": [
+      1521.7317,
+      1743.9
+    ],
+    "dTokens_pct": 23.0
+  },
+  "caveats": [
+    "Arm B 相对 Arm A 同时换了 ctx 与 Prompt（多变量），不可拆分归因",
+    "作答与评委同为 gpt-6.1-sol，存在同族自评风险，F/CR/G 只作同尺子内部对照",
+    "本轮只用 probe60_v2 新 60 题；剩余 80 题严格保留，未开跑"
+  ]
+}

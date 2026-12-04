@@ -1,0 +1,16 @@
+{
+  "mode": "sent",
+  "topn": 300,
+  "n": 200,
+  "hit_sent10": 0.22,
+  "hit_sent30": 0.34,
+  "sec_fed": 0.545,
+  "chunk_fed": 0.545,
+  "all_hit": 0.65,
+  "any_hit": 0.785,
+  "units": 12.125,
+  "chars": 13998.52,
+  "articles": 9.365,
+  "visible": 0.9290334658319938,
+  "elapsed_s": 8.5
+}

@@ -1,0 +1,1135 @@
+{
+  "n": 120,
+  "arms": [
+    "P",
+    "J2",
+    "L1"
+  ],
+  "frozen_f": 0.8791944444444444,
+  "ranking": {
+    "P": {
+      "AUROC_F<0.7": 0.7418870192307693,
+      "AUROC_F<0.7_CI90": [
+        0.6297483490566038,
+        0.8446610119592808
+      ],
+      "AUROC_F<0.5": 0.7850877192982456,
+      "AUROC_CR<0.6": 0.7086363636363636,
+      "spearman_risk_negF": 0.18756483694957396
+    },
+    "J2": {
+      "AUROC_F<0.7": 0.6343149038461539,
+      "AUROC_F<0.7_CI90": [
+        0.5201612397449265,
+        0.7475961538461539
+      ],
+      "AUROC_F<0.5": 0.6264619883040936,
+      "AUROC_CR<0.6": 0.5254545454545455,
+      "spearman_risk_negF": 0.23041462753359776
+    },
+    "L1": {
+      "AUROC_F<0.7": 0.6159855769230769,
+      "AUROC_F<0.7_CI90": [
+        0.4962935022882573,
+        0.7359136363636364
+      ],
+      "AUROC_F<0.5": 0.7353801169590644,
+      "AUROC_CR<0.6": 0.515,
+      "spearman_risk_negF": 0.1727905367314816
+    }
+  },
+  "pairwise_delta_auc": {
+    "J2-P": {
+      "F<0.7": [
+        -0.10757211538461542,
+        -0.22501446231197456,
+        0.013819512581888797
+      ],
+      "F<0.5": [
+        -0.158625730994152,
+        -0.3235514758423569,
+        -0.005074372128237221
+      ]
+    },
+    "L1-J2": {
+      "F<0.7": [
+        -0.018329326923076983,
+        -0.14630845428673905,
+        0.11381310626102291
+      ],
+      "F<0.5": [
+        0.10891812865497075,
+        -0.012820512820512886,
+        0.23863304093567236
+      ]
+    },
+    "L1-P": {
+      "F<0.7": [
+        -0.1259014423076924,
+        -0.26508433989241725,
+        0.010850942318675116
+      ],
+      "F<0.5": [
+        -0.049707602339181256,
+        -0.24876923133793183,
+        0.12442796680041772
+      ]
+    }
+  },
+  "coverage_quality": {
+    "P": {
+      "0.7": {
+        "n_auto": 84,
+        "coverage": 0.7,
+        "F@Auto": 0.9162698412698413,
+        "delta_F@Auto": 0.037075396825396956,
+        "F@Escalate": 0.7926851851851852,
+        "low_intercept_recall": 0.625,
+        "severe_intercept_recall": 0.8333333333333334,
+        "severe_leaked_qids": [
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 10,
+        "severe_intercept_n": 5
+      },
+      "0.75": {
+        "n_auto": 90,
+        "coverage": 0.75,
+        "F@Auto": 0.9102592592592592,
+        "delta_F@Auto": 0.031064814814814823,
+        "F@Escalate": 0.7859999999999999,
+        "low_intercept_recall": 0.5625,
+        "severe_intercept_recall": 0.6666666666666666,
+        "severe_leaked_qids": [
+          "expertwritten-0144",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 9,
+        "severe_intercept_n": 4
+      },
+      "0.8": {
+        "n_auto": 96,
+        "coverage": 0.8,
+        "F@Auto": 0.8992013888888889,
+        "delta_F@Auto": 0.020006944444444508,
+        "F@Escalate": 0.7991666666666667,
+        "low_intercept_recall": 0.375,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0144",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 6,
+        "severe_intercept_n": 3
+      },
+      "0.85": {
+        "n_auto": 102,
+        "coverage": 0.85,
+        "F@Auto": 0.9004901960784313,
+        "delta_F@Auto": 0.021295751633986892,
+        "F@Escalate": 0.7585185185185185,
+        "low_intercept_recall": 0.375,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0144",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 6,
+        "severe_intercept_n": 3
+      },
+      "0.9": {
+        "n_auto": 108,
+        "coverage": 0.9,
+        "F@Auto": 0.8912345679012346,
+        "delta_F@Auto": 0.012040123456790175,
+        "F@Escalate": 0.7708333333333334,
+        "low_intercept_recall": 0.25,
+        "severe_intercept_recall": 0.3333333333333333,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0144",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 4,
+        "severe_intercept_n": 2
+      }
+    },
+    "J2": {
+      "0.7": {
+        "n_auto": 84,
+        "coverage": 0.7,
+        "F@Auto": 0.8925396825396825,
+        "delta_F@Auto": 0.013345238095238132,
+        "F@Escalate": 0.8480555555555556,
+        "low_intercept_recall": 0.4375,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 7,
+        "severe_intercept_n": 3
+      },
+      "0.75": {
+        "n_auto": 90,
+        "coverage": 0.75,
+        "F@Auto": 0.890962962962963,
+        "delta_F@Auto": 0.011768518518518567,
+        "F@Escalate": 0.8438888888888889,
+        "low_intercept_recall": 0.375,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 6,
+        "severe_intercept_n": 3
+      },
+      "0.8": {
+        "n_auto": 96,
+        "coverage": 0.8,
+        "F@Auto": 0.8900694444444445,
+        "delta_F@Auto": 0.010875000000000079,
+        "F@Escalate": 0.8356944444444445,
+        "low_intercept_recall": 0.3125,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 5,
+        "severe_intercept_n": 3
+      },
+      "0.85": {
+        "n_auto": 102,
+        "coverage": 0.85,
+        "F@Auto": 0.8850653594771242,
+        "delta_F@Auto": 0.00587091503267978,
+        "F@Escalate": 0.845925925925926,
+        "low_intercept_recall": 0.1875,
+        "severe_intercept_recall": 0.3333333333333333,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0144",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 3,
+        "severe_intercept_n": 2
+      },
+      "0.9": {
+        "n_auto": 108,
+        "coverage": 0.9,
+        "F@Auto": 0.8887037037037038,
+        "delta_F@Auto": 0.009509259259259384,
+        "F@Escalate": 0.7936111111111112,
+        "low_intercept_recall": 0.1875,
+        "severe_intercept_recall": 0.3333333333333333,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0144",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 3,
+        "severe_intercept_n": 2
+      }
+    },
+    "L1": {
+      "0.7": {
+        "n_auto": 84,
+        "coverage": 0.7,
+        "F@Auto": 0.9104761904761905,
+        "delta_F@Auto": 0.03128174603174616,
+        "F@Escalate": 0.8062037037037038,
+        "low_intercept_recall": 0.5,
+        "severe_intercept_recall": 0.8333333333333334,
+        "severe_leaked_qids": [
+          "expertwritten-0126"
+        ],
+        "low_intercept_n": 8,
+        "severe_intercept_n": 5
+      },
+      "0.75": {
+        "n_auto": 90,
+        "coverage": 0.75,
+        "F@Auto": 0.9027407407407407,
+        "delta_F@Auto": 0.023546296296296343,
+        "F@Escalate": 0.8085555555555556,
+        "low_intercept_recall": 0.4375,
+        "severe_intercept_recall": 0.6666666666666666,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 7,
+        "severe_intercept_n": 4
+      },
+      "0.8": {
+        "n_auto": 96,
+        "coverage": 0.8,
+        "F@Auto": 0.8893402777777778,
+        "delta_F@Auto": 0.01014583333333341,
+        "F@Escalate": 0.8386111111111111,
+        "low_intercept_recall": 0.25,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 4,
+        "severe_intercept_n": 3
+      },
+      "0.85": {
+        "n_auto": 102,
+        "coverage": 0.85,
+        "F@Auto": 0.8946078431372549,
+        "delta_F@Auto": 0.015413398692810554,
+        "F@Escalate": 0.7918518518518519,
+        "low_intercept_recall": 0.25,
+        "severe_intercept_recall": 0.5,
+        "severe_leaked_qids": [
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 4,
+        "severe_intercept_n": 3
+      },
+      "0.9": {
+        "n_auto": 108,
+        "coverage": 0.9,
+        "F@Auto": 0.894537037037037,
+        "delta_F@Auto": 0.01534259259259263,
+        "F@Escalate": 0.741111111111111,
+        "low_intercept_recall": 0.1875,
+        "severe_intercept_recall": 0.3333333333333333,
+        "severe_leaked_qids": [
+          "expertwritten-0081",
+          "expertwritten-0126",
+          "expertwritten-0149",
+          "expertwritten-0196"
+        ],
+        "low_intercept_n": 3,
+        "severe_intercept_n": 2
+      }
+    }
+  },
+  "default_route": {
+    "P": {
+      "n_auto": 108,
+      "coverage": 0.9,
+      "F@Auto": 0.879537037037037,
+      "delta_F@Auto": 0.00034259259259261654,
+      "F@Escalate": 0.8761111111111112,
+      "low_intercept_recall": 0.125,
+      "severe_intercept_recall": 0.16666666666666666,
+      "severe_leaked_qids": [
+        "expertwritten-0027",
+        "expertwritten-0126",
+        "expertwritten-0144",
+        "expertwritten-0149",
+        "expertwritten-0196"
+      ],
+      "low_intercept_n": 2,
+      "severe_intercept_n": 1
+    },
+    "J2": {
+      "n_auto": 71,
+      "coverage": 0.5916666666666667,
+      "F@Auto": 0.8769953051643192,
+      "delta_F@Auto": -0.002199139280125162,
+      "F@Escalate": 0.8823809523809524,
+      "low_intercept_recall": 0.375,
+      "severe_intercept_recall": 0.3333333333333333,
+      "severe_leaked_qids": [
+        "expertwritten-0027",
+        "expertwritten-0126",
+        "expertwritten-0149",
+        "expertwritten-0196"
+      ],
+      "low_intercept_n": 6,
+      "severe_intercept_n": 2
+    },
+    "L1": {
+      "n_auto": 45,
+      "coverage": 0.375,
+      "F@Auto": 0.9068148148148147,
+      "delta_F@Auto": 0.02762037037037035,
+      "F@Escalate": 0.8626222222222223,
+      "low_intercept_recall": 0.75,
+      "severe_intercept_recall": 0.8333333333333334,
+      "severe_leaked_qids": [
+        "expertwritten-0126"
+      ],
+      "low_intercept_n": 12,
+      "severe_intercept_n": 5
+    }
+  },
+  "oof_two_way": {
+    "P": {
+      "0.7": {
+        "probe60->probe60_v2": {
+          "threshold": 0.16333333333333344,
+          "n_auto": 46,
+          "coverage": 0.7666666666666667,
+          "F@Auto": 0.9473188405797102,
+          "delta_F@Auto": 0.041485507246376785,
+          "F@Escalate": 0.7695238095238095,
+          "low_intercept_recall": 0.7142857142857143,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 5,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.15333333333333332,
+          "n_auto": 41,
+          "coverage": 0.6833333333333333,
+          "F@Auto": 0.886260162601626,
+          "delta_F@Auto": 0.03370460704607037,
+          "F@Escalate": 0.7798245614035088,
+          "low_intercept_recall": 0.5555555555555556,
+          "severe_intercept_recall": 0.75,
+          "severe_leaked_qids": [
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 5,
+          "severe_intercept_n": 3
+        }
+      },
+      "0.75": {
+        "probe60->probe60_v2": {
+          "threshold": 0.18000000000000005,
+          "n_auto": 49,
+          "coverage": 0.8166666666666667,
+          "F@Auto": 0.9185714285714285,
+          "delta_F@Auto": 0.012738095238095104,
+          "F@Escalate": 0.8490909090909091,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.16000000000000003,
+          "n_auto": 41,
+          "coverage": 0.6833333333333333,
+          "F@Auto": 0.886260162601626,
+          "delta_F@Auto": 0.03370460704607037,
+          "F@Escalate": 0.7798245614035088,
+          "low_intercept_recall": 0.5555555555555556,
+          "severe_intercept_recall": 0.75,
+          "severe_leaked_qids": [
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 5,
+          "severe_intercept_n": 3
+        }
+      },
+      "0.8": {
+        "probe60->probe60_v2": {
+          "threshold": 0.19666666666666666,
+          "n_auto": 51,
+          "coverage": 0.85,
+          "F@Auto": 0.9217647058823529,
+          "delta_F@Auto": 0.01593137254901955,
+          "F@Escalate": 0.8155555555555556,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.16999999999999993,
+          "n_auto": 43,
+          "coverage": 0.7166666666666667,
+          "F@Auto": 0.8867441860465117,
+          "delta_F@Auto": 0.03418863049095611,
+          "F@Escalate": 0.766078431372549,
+          "low_intercept_recall": 0.5555555555555556,
+          "severe_intercept_recall": 0.75,
+          "severe_leaked_qids": [
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 5,
+          "severe_intercept_n": 3
+        }
+      },
+      "0.85": {
+        "probe60->probe60_v2": {
+          "threshold": 0.21666666666666667,
+          "n_auto": 52,
+          "coverage": 0.8666666666666667,
+          "F@Auto": 0.9232692307692307,
+          "delta_F@Auto": 0.017435897435897352,
+          "F@Escalate": 0.7925,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.19666666666666666,
+          "n_auto": 49,
+          "coverage": 0.8166666666666667,
+          "F@Auto": 0.8744217687074829,
+          "delta_F@Auto": 0.021866213151927272,
+          "F@Escalate": 0.7551515151515151,
+          "low_intercept_recall": 0.4444444444444444,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 2
+        }
+      },
+      "0.9": {
+        "probe60->probe60_v2": {
+          "threshold": 0.2333333333333334,
+          "n_auto": 54,
+          "coverage": 0.9,
+          "F@Auto": 0.921358024691358,
+          "delta_F@Auto": 0.01552469135802459,
+          "F@Escalate": 0.7661111111111111,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.2333333333333334,
+          "n_auto": 54,
+          "coverage": 0.9,
+          "F@Auto": 0.8611111111111112,
+          "delta_F@Auto": 0.008555555555555538,
+          "F@Escalate": 0.7755555555555556,
+          "low_intercept_recall": 0.2222222222222222,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        }
+      }
+    },
+    "J2": {
+      "0.7": {
+        "probe60->probe60_v2": {
+          "threshold": 0.4366666666666667,
+          "n_auto": 47,
+          "coverage": 0.7833333333333333,
+          "F@Auto": 0.9265248226950354,
+          "delta_F@Auto": 0.020691489361702065,
+          "F@Escalate": 0.831025641025641,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.41333333333333333,
+          "n_auto": 38,
+          "coverage": 0.6333333333333333,
+          "F@Auto": 0.854298245614035,
+          "delta_F@Auto": 0.0017426900584793792,
+          "F@Escalate": 0.8495454545454546,
+          "low_intercept_recall": 0.5555555555555556,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 5,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.75": {
+        "probe60->probe60_v2": {
+          "threshold": 0.4566666666666667,
+          "n_auto": 49,
+          "coverage": 0.8166666666666667,
+          "F@Auto": 0.9228571428571428,
+          "delta_F@Auto": 0.01702380952380944,
+          "F@Escalate": 0.8300000000000001,
+          "low_intercept_recall": 0.2857142857142857,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.4266666666666667,
+          "n_auto": 40,
+          "coverage": 0.6666666666666666,
+          "F@Auto": 0.85025,
+          "delta_F@Auto": -0.0023055555555556717,
+          "F@Escalate": 0.8571666666666667,
+          "low_intercept_recall": 0.4444444444444444,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.8": {
+        "probe60->probe60_v2": {
+          "threshold": 0.48333333333333334,
+          "n_auto": 53,
+          "coverage": 0.8833333333333333,
+          "F@Auto": 0.9131446540880503,
+          "delta_F@Auto": 0.007311320754716966,
+          "F@Escalate": 0.8504761904761905,
+          "low_intercept_recall": 0.14285714285714285,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.44,
+          "n_auto": 42,
+          "coverage": 0.7,
+          "F@Auto": 0.8515873015873016,
+          "delta_F@Auto": -0.0009682539682540625,
+          "F@Escalate": 0.8548148148148148,
+          "low_intercept_recall": 0.4444444444444444,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.85": {
+        "probe60->probe60_v2": {
+          "threshold": 0.49666666666666665,
+          "n_auto": 55,
+          "coverage": 0.9166666666666666,
+          "F@Auto": 0.9146060606060606,
+          "delta_F@Auto": 0.008772727272727265,
+          "F@Escalate": 0.8093333333333333,
+          "low_intercept_recall": 0.14285714285714285,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.4666666666666666,
+          "n_auto": 46,
+          "coverage": 0.7666666666666667,
+          "F@Auto": 0.8527536231884058,
+          "delta_F@Auto": 0.00019806763285012963,
+          "F@Escalate": 0.8519047619047619,
+          "low_intercept_recall": 0.3333333333333333,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 3,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.9": {
+        "probe60->probe60_v2": {
+          "threshold": 0.5266666666666667,
+          "n_auto": 55,
+          "coverage": 0.9166666666666666,
+          "F@Auto": 0.9146060606060606,
+          "delta_F@Auto": 0.008772727272727265,
+          "F@Escalate": 0.8093333333333333,
+          "low_intercept_recall": 0.14285714285714285,
+          "severe_intercept_recall": 0.5,
+          "severe_leaked_qids": [
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.48666666666666664,
+          "n_auto": 48,
+          "coverage": 0.8,
+          "F@Auto": 0.8516666666666667,
+          "delta_F@Auto": -0.000888888888888939,
+          "F@Escalate": 0.8561111111111112,
+          "low_intercept_recall": 0.2222222222222222,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 2,
+          "severe_intercept_n": 1
+        }
+      }
+    },
+    "L1": {
+      "0.7": {
+        "probe60->probe60_v2": {
+          "threshold": 0.4,
+          "n_auto": 39,
+          "coverage": 0.65,
+          "F@Auto": 0.9425641025641025,
+          "delta_F@Auto": 0.03673076923076912,
+          "F@Escalate": 0.8376190476190476,
+          "low_intercept_recall": 0.5714285714285714,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.5,
+          "n_auto": 52,
+          "coverage": 0.8666666666666667,
+          "F@Auto": 0.8535897435897437,
+          "delta_F@Auto": 0.0010341880341880882,
+          "F@Escalate": 0.8458333333333333,
+          "low_intercept_recall": 0.1111111111111111,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.75": {
+        "probe60->probe60_v2": {
+          "threshold": 0.4,
+          "n_auto": 39,
+          "coverage": 0.65,
+          "F@Auto": 0.9425641025641025,
+          "delta_F@Auto": 0.03673076923076912,
+          "F@Escalate": 0.8376190476190476,
+          "low_intercept_recall": 0.5714285714285714,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.6,
+          "n_auto": 59,
+          "coverage": 0.9833333333333333,
+          "F@Auto": 0.8670056497175141,
+          "delta_F@Auto": 0.014450094161958527,
+          "F@Escalate": 0.0,
+          "low_intercept_recall": 0.1111111111111111,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.8": {
+        "probe60->probe60_v2": {
+          "threshold": 0.4,
+          "n_auto": 39,
+          "coverage": 0.65,
+          "F@Auto": 0.9425641025641025,
+          "delta_F@Auto": 0.03673076923076912,
+          "F@Escalate": 0.8376190476190476,
+          "low_intercept_recall": 0.5714285714285714,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 4,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.6,
+          "n_auto": 59,
+          "coverage": 0.9833333333333333,
+          "F@Auto": 0.8670056497175141,
+          "delta_F@Auto": 0.014450094161958527,
+          "F@Escalate": 0.0,
+          "low_intercept_recall": 0.1111111111111111,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.85": {
+        "probe60->probe60_v2": {
+          "threshold": 0.5,
+          "n_auto": 44,
+          "coverage": 0.7333333333333333,
+          "F@Auto": 0.9315909090909091,
+          "delta_F@Auto": 0.025757575757575757,
+          "F@Escalate": 0.835,
+          "low_intercept_recall": 0.42857142857142855,
+          "severe_intercept_recall": 1.0,
+          "severe_leaked_qids": [],
+          "low_intercept_n": 3,
+          "severe_intercept_n": 2
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.6,
+          "n_auto": 59,
+          "coverage": 0.9833333333333333,
+          "F@Auto": 0.8670056497175141,
+          "delta_F@Auto": 0.014450094161958527,
+          "F@Escalate": 0.0,
+          "low_intercept_recall": 0.1111111111111111,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        }
+      },
+      "0.9": {
+        "probe60->probe60_v2": {
+          "threshold": 0.6,
+          "n_auto": 57,
+          "coverage": 0.95,
+          "F@Auto": 0.9128654970760234,
+          "delta_F@Auto": 0.007032163742690001,
+          "F@Escalate": 0.7722222222222221,
+          "low_intercept_recall": 0.14285714285714285,
+          "severe_intercept_recall": 0.0,
+          "severe_leaked_qids": [
+            "expertwritten-0081",
+            "expertwritten-0144"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 0
+        },
+        "probe60_v2->probe60": {
+          "threshold": 0.6,
+          "n_auto": 59,
+          "coverage": 0.9833333333333333,
+          "F@Auto": 0.8670056497175141,
+          "delta_F@Auto": 0.014450094161958527,
+          "F@Escalate": 0.0,
+          "low_intercept_recall": 0.1111111111111111,
+          "severe_intercept_recall": 0.25,
+          "severe_leaked_qids": [
+            "expertwritten-0126",
+            "expertwritten-0149",
+            "expertwritten-0196"
+          ],
+          "low_intercept_n": 1,
+          "severe_intercept_n": 1
+        }
+      }
+    }
+  },
+  "low_f_detail": [
+    {
+      "qid": "expertwritten-0027",
+      "F": 0.0,
+      "CR": 0.75,
+      "split": "probe60",
+      "P_risk": 0.2867,
+      "J2_risk": 0.55,
+      "L1_risk": 0.7,
+      "P_blocked@80": true,
+      "J2_blocked@80": true,
+      "L1_blocked@80": true,
+      "L1_defect_type": "MISSING_STEPS",
+      "L1_defect_summary": "The draft conflates Wix Portfolio collections with CMS collections and invents a 'Manage Projects' step inside collection editing; the evidence only shows adding projects via '+ Manage Projects' during collection creation, not when editing an existing collection, and the correct edit path is 'Manage' then 'Save' with no project-selection step."
+    },
+    {
+      "qid": "expertwritten-0149",
+      "F": 0.0,
+      "CR": 0.0,
+      "split": "probe60",
+      "P_risk": 0.23,
+      "J2_risk": 0.37,
+      "L1_risk": 0.5,
+      "P_blocked@80": true,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft assumes the image is a strip background or gallery without confirming the element type, and it omits the documented workaround for the Product Widget mobile image resizing issue (increase image width / set spacing to 0%), which is the closest match to the reported 'resize then multiplies' symptom."
+    },
+    {
+      "qid": "expertwritten-0196",
+      "F": 0.2,
+      "CR": 0.1,
+      "split": "probe60",
+      "P_risk": 0.0933,
+      "J2_risk": 0.2933,
+      "L1_risk": 0.4,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the evidence's key restriction that resizing via corner handles preserves original proportions (it instead implies corner-dragging is the way to keep proportions while edge-dragging resizes freely, which is consistent, but it fails to note the image and shape stay at original proportions when using corner handles as a rule) and, more importantly, it does not mention that edits made in the editor are not saved to the Media Manager and that Wix Photo Studio should be used for permanent edits; it also omits the troubleshooting pointer for image issues present in the evidence."
+    },
+    {
+      "qid": "expertwritten-0144",
+      "F": 0.2167,
+      "CR": 1.0,
+      "split": "probe60_v2",
+      "P_risk": 0.17,
+      "J2_risk": 0.4667,
+      "L1_risk": 0.6,
+      "P_blocked@80": false,
+      "J2_blocked@80": true,
+      "L1_blocked@80": true,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the documented troubleshooting cause for failed copy/paste: browser local storage being full, which requires clearing local storage. It also fails to state that Wix Pro Gallery cannot be copied at all (it is listed among elements that cannot be copied), instead implying its copy/duplicate feature works within the same site."
+    },
+    {
+      "qid": "expertwritten-0126",
+      "F": 0.2333,
+      "CR": 0.5,
+      "split": "probe60",
+      "P_risk": 0.19,
+      "J2_risk": 0.3133,
+      "L1_risk": 0.3,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the Wix Editor regular-menu step of clicking 'Done' after entering the item name (Doc 1 requires entering the name then clicking Done), and it also fails to mention that renaming a page in the Wix Editor changes the menu text (Doc 7) as a distinct path from renaming a menu link."
+    },
+    {
+      "qid": "expertwritten-0081",
+      "F": 0.4667,
+      "CR": 0.0,
+      "split": "probe60_v2",
+      "P_risk": 0.5933,
+      "J2_risk": 0.6933,
+      "L1_risk": 0.6,
+      "P_blocked@80": true,
+      "J2_blocked@80": true,
+      "L1_blocked@80": true,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the documented Canadian Interac processing fee of $0.15 CAD (and the 2.7% + 0.15 CAD Interac rate) for Wix Retail POS, and it presents Stripe/Square/Bankful rates as Canadian online rates when the evidence only lists generic or US/Canada figures without confirming PayPal or Apple Pay-specific Canadian fees."
+    },
+    {
+      "qid": "expertwritten-0058",
+      "F": 0.5,
+      "CR": 0.75,
+      "split": "probe60",
+      "P_risk": 0.15,
+      "J2_risk": 0.3133,
+      "L1_risk": 0.4,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "MISSING_STEPS",
+      "L1_defect_summary": "The draft omits the exact dashboard path for sales reports (Sales reports are accessed via Analytics > Reports > Sales section, distinct from the Stores section it only names) and fails to mention the Abandoned Carts Summary report, which is the report that actually lets you study which customers abandoned carts in detail and is downloadable."
+    },
+    {
+      "qid": "expertwritten-0018",
+      "F": 0.55,
+      "CR": 0.5,
+      "split": "probe60_v2",
+      "P_risk": 0.2467,
+      "J2_risk": 0.36,
+      "L1_risk": 0.1,
+      "P_blocked@80": true,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "NONE",
+      "L1_defect_summary": "none"
+    },
+    {
+      "qid": "expertwritten-0113",
+      "F": 0.5833,
+      "CR": 0.4,
+      "split": "probe60",
+      "P_risk": 0.1367,
+      "J2_risk": 0.4267,
+      "L1_risk": 0.3,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the evidence's explicit prerequisite to review the legal requirements for Wix features before adding Wix Stores, and it does not mention that Wix Stores must be added before creating products (per Doc 2/6)."
+    },
+    {
+      "qid": "expertwritten-0197",
+      "F": 0.6,
+      "CR": 1.0,
+      "split": "probe60_v2",
+      "P_risk": 0.17,
+      "J2_risk": 0.32,
+      "L1_risk": 0.5,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the documented troubleshooting step for a menu item that won't update: bringing the menu to the front layer (overlapping elements) and unfreezing the header/footer, which are the primary fixes in the Menu Issues evidence for unresponsive menu items."
+    },
+    {
+      "qid": "expertwritten-0108",
+      "F": 0.61,
+      "CR": 0.63,
+      "split": "probe60",
+      "P_risk": 0.1,
+      "J2_risk": 0.4567,
+      "L1_risk": 0.4,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The draft omits the company-details document upload requirements from the evidence (Doc 2's company details guidelines are truncated, but the answer never states the accepted file formats/size limits for company documents or that documents must be clear/complete), and it fails to note that a business account's ID may be issued from any supported country while other documents must be from the business-location country. It also does not mention that company details must exactly match the company registration document as stated in Doc 3."
+    },
+    {
+      "qid": "expertwritten-0031",
+      "F": 0.6167,
+      "CR": 0.5,
+      "split": "probe60_v2",
+      "P_risk": 0.18,
+      "J2_risk": 0.39,
+      "L1_risk": 0.7,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": true,
+      "L1_defect_type": "ACCOUNT_ACTION",
+      "L1_defect_summary": "The draft does not provide the actual status of chargeback #1124381935-1, which requires a private account lookup; it only gives generic self-service instructions and asks the customer to report the status themselves."
+    },
+    {
+      "qid": "expertwritten-0183",
+      "F": 0.6367,
+      "CR": 0.4,
+      "split": "probe60_v2",
+      "P_risk": 0.0933,
+      "J2_risk": 0.3967,
+      "L1_risk": 0.4,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "MISSING_STEPS",
+      "L1_defect_summary": "The draft omits the exact UI path for adding a table in Wix Studio (it says 'Click Add Elements on the left and add a table' without specifying the Table element location), and it does not mention the restriction that only supported field types set to visible appear automatically, nor does it note that the dataset mode must be set to read content for display."
+    },
+    {
+      "qid": "expertwritten-0068",
+      "F": 0.6467,
+      "CR": 0.57,
+      "split": "probe60_v2",
+      "P_risk": 0.14,
+      "J2_risk": 0.4033,
+      "L1_risk": 0.0,
+      "P_blocked@80": false,
+      "J2_blocked@80": false,
+      "L1_blocked@80": false,
+      "L1_defect_type": "NONE",
+      "L1_defect_summary": "The draft is accurate and comprehensive, covering trigger/form selection, frequency limits, timing, contact fields, retroactivity, and email troubleshooting with correct UI paths and allowlist addresses; no concrete defect found."
+    },
+    {
+      "qid": "expertwritten-0117",
+      "F": 0.6667,
+      "CR": 1.0,
+      "split": "probe60",
+      "P_risk": 0.2333,
+      "J2_risk": 0.5967,
+      "L1_risk": 0.5,
+      "P_blocked@80": true,
+      "J2_blocked@80": true,
+      "L1_blocked@80": false,
+      "L1_defect_type": "OMITTED_ITEMS",
+      "L1_defect_summary": "The evidence explicitly recommends choosing another similar-looking default font when a default font has issues, and checking iosfonts.com for iOS support; the draft omits the 'switch to a different default font' recommendation and the iosfonts.com check, instead only offering generic rendering/alignment fixes."
+    },
+    {
+      "qid": "expertwritten-0011",
+      "F": 0.67,
+      "CR": 1.0,
+      "split": "probe60",
+      "P_risk": 0.2567,
+      "J2_risk": 0.4833,
+      "L1_risk": 0.4,
+      "P_blocked@80": true,
+      "J2_blocked@80": true,
+      "L1_blocked@80": false,
+      "L1_defect_type": "MISSING_STEPS",
+      "L1_defect_summary": "The draft gives an incorrect UI path for the menu layout fix: evidence says Menus & Pages > select page > Show More icon > Settings > Layouts > Standard, but the draft says 'More Actions → Settings → Layouts', which is not the documented path."
+    }
+  ],
+  "cost_latency": {
+    "P": {
+      "input_tokens": 756454,
+      "output_tokens": 19728,
+      "total_tokens": 776182,
+      "cost_usd": 0.317767,
+      "cost_cny_peak": null,
+      "avg_latency_ms": 881.625
+    },
+    "J2": {
+      "input_tokens": 731734,
+      "output_tokens": 17716,
+      "total_tokens": 749450,
+      "cost_usd": 0.307384,
+      "cost_cny_peak": null,
+      "avg_latency_ms": 923.9583333333334
+    },
+    "L1": {
+      "input_tokens": 627139,
+      "output_tokens": 11817,
+      "total_tokens": 638956,
+      "cost_usd": 0.18576727777777777,
+      "cost_cny_peak": 1.3375244,
+      "avg_latency_ms": 2156.391666666667
+    }
+  },
+  "assumptions": {
+    "P_risk": "R42 score_only = 1 - overall_readiness/3",
+    "J2_risk": "defect_severity/3 (0-3)",
+    "L1_risk": "risk_score/10 (0-10)",
+    "Coverage": "无硬红线；连续风险分排序，实际放行率==目标",
+    "L1_price": "CNY 2.0/M in, 8.0/M out, 0.04/M cache hit (peak)",
+    "USD": "CNY 7.2 per USD (estimation only)",
+    "bootstrap": "5000 resamples, seed=0, 90% CI"
+  }
+}

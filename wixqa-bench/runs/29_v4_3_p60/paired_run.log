@@ -1,0 +1,90 @@
+-> D:\Codex\学习\wixqa-bench\runs\29_v4_3_p60\metrics.json
+-> D:\Codex\学习\wixqa-bench\runs\29_v4_3_p60\paired_vs_27_14_4_06.md
+{
+  "main": {
+    "n": 60,
+    "factuality": 0.6931,
+    "context_recall": 0.7867,
+    "groundedness": 0.8368,
+    "retrieval_hit": 0.85,
+    "retrieval_recall": 0.8944,
+    "prompt_chars": 8078.1333,
+    "total_tokens": 2177.95,
+    "latency_ms": 6349.1117,
+    "avg_docs": 9.8833,
+    "avg_segments": 9.8833,
+    "err": 0,
+    "missing_judge": 0,
+    "judge_samples": [
+      3
+    ],
+    "judge_model": [
+      "gpt-6.1-sol"
+    ],
+    "answer_model": [
+      "qwen3.7-flash"
+    ]
+  },
+  "paired": {
+    "27-v4.1": {
+      "dF": -0.0026,
+      "dF_ci90": [
+        -0.0294,
+        0.0231
+      ],
+      "dCR": 0.0157,
+      "dCR_ci90": [
+        -0.0107,
+        0.05
+      ],
+      "win": 22,
+      "lose": 23,
+      "tie": 15,
+      "hit_main": 51,
+      "hit_base": 50,
+      "hit_both": 50,
+      "hit_main_only": 1,
+      "hit_base_only": 0
+    },
+    "14-4": {
+      "dF": -0.0271,
+      "dF_ci90": [
+        -0.079,
+        0.0223
+      ],
+      "dCR": -0.0522,
+      "dCR_ci90": [
+        -0.112,
+        0.005
+      ],
+      "win": 15,
+      "lose": 29,
+      "tie": 16,
+      "hit_main": 51,
+      "hit_base": 44,
+      "hit_both": 42,
+      "hit_main_only": 9,
+      "hit_base_only": 2
+    },
+    "06-R0": {
+      "dF": 0.0721,
+      "dF_ci90": [
+        0.0104,
+        0.1368
+      ],
+      "dCR": -0.0085,
+      "dCR_ci90": [
+        -0.081,
+        0.066
+      ],
+      "win": 25,
+      "lose": 25,
+      "tie": 10,
+      "hit_main": 51,
+      "hit_base": 37,
+      "hit_both": 35,
+      "hit_main_only": 16,
+      "hit_base_only": 2
+    }
+  }
+}

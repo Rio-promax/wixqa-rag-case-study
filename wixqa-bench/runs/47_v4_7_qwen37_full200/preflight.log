@@ -1,0 +1,60 @@
+[ctx] 新建 data\cache\ctx_v4_7_compact_struct_full200.jsonl
+{
+  "ok": true,
+  "errors": [],
+  "n": {
+    "raw": 200,
+    "merged": 200,
+    "unique": 200
+  },
+  "qid_range_actual": [
+    "expertwritten-0000",
+    "expertwritten-0199"
+  ],
+  "qid_range_note": "用户消息写 0001..0200；数据实际为 0000..0199（与 AGENTS.md 数据契约一致），按 raw 实际编号校验",
+  "slices": {
+    "probe60": {
+      "n": 60,
+      "first": "expertwritten-0000",
+      "last": "expertwritten-0198",
+      "max_body_chars": 20000,
+      "max_effective_chars": 21383,
+      "avg_body_chars": 17681.4,
+      "avg_effective_chars": 18916.0,
+      "n_over_22k": 0
+    },
+    "probe60_v2": {
+      "n": 60,
+      "first": "expertwritten-0005",
+      "last": "expertwritten-0199",
+      "max_body_chars": 19998,
+      "max_effective_chars": 21473,
+      "avg_body_chars": 16938.3,
+      "avg_effective_chars": 18169.0,
+      "n_over_22k": 0
+    },
+    "holdout80": {
+      "n": 80,
+      "first": "expertwritten-0001",
+      "last": "expertwritten-0191",
+      "max_body_chars": 20000,
+      "max_effective_chars": 21371,
+      "avg_body_chars": 16989.8,
+      "avg_effective_chars": 18248.8,
+      "n_over_22k": 0
+    }
+  },
+  "ctx": {
+    "max_body_chars": 20000,
+    "max_effective_chars": 21473,
+    "n_over_22k": 0
+  },
+  "frozen_sha256_16": {
+    "agent\\agent13\\agent.py": "7a850e161b98dfc8",
+    "data\\raw\\wix_kb_corpus.jsonl": "4bb46e4975a758b5",
+    "data\\raw\\wixqa_expertwritten.jsonl": "fe0f992866cef13e",
+    "data\\raw\\wixqa_paper.pdf": "477bbfe6f63d2180",
+    "data\\raw\\wixqa_paper.txt": "731bf98d5d19f926"
+  },
+  "out": "data\\cache\\ctx_v4_7_compact_struct_full200.jsonl"
+}

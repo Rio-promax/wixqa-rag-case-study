@@ -1,0 +1,3 @@
+[rejudge] 1/1 待评 | gpt-6.1-sol @ https://api.dwai.cloud/v1 | F×3 G×1 CR=1
+  rejudge 1/1
+[done] n=1 | F=1.0000 | CR=1.0000 | G=0.7500 | judge_tokens(in=24489, out=387, total=24876) -> runs\index\rejudge_gpt61sol\retry_27.jsonl

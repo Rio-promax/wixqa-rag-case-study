@@ -1,0 +1,49 @@
+D:\Codex\学习\wixqa-bench\.venv312\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[orig] agent.py sha256=7a850e161b98  执行版本(产品名替换后)=562d2b4fb0c0
+[orig] 知识库 6221 篇 | chunk-mode=article | 单篇上限 1000 | k=10
+[orig] 作答模型 gpt-6.1-sol @ https://api.dwai.cloud/v1 思考模式=关闭 max_tokens=1500
+[embed] 命中缓存 (6221, 1024) <- emb13_art_text-embedding-v3_6221_3000.npz
+[ctx] 载入 60 题的离线上下文 -> D:\Codex\学习\wixqa-bench\data\cache\ctx_v4_5_top5_25k_p60.jsonl
+[orig] qids-file 指定 25 题（跳过用 --limit/--offset）
+[1/25]       12199ms (r0/g12199)  9760tok ctx=10  884c Im trying to connect my domain to the correc
+[2/25]       11269ms (r0/g11269)  9416tok ctx=10 1484c Im trying to set up events with my Meta Pixe
+[3/25]        9958ms (r0/g9958) 10079tok ctx=10 1265c I'd like to know how to customize the cart p
+[4/25]       20582ms (r0/g20582) 10569tok ctx=9 4578c My automated emails triggered by form submis
+[5/25]      143537ms (r0/g143537) 10452tok ctx=10 4857c My emails sent through Wix Email Marketing a
+[6/25]       21574ms (r0/g21574) 10221tok ctx=10 2930c My old website pages are still showing on Go
+[7/25]       32547ms (r0/g32547) 10778tok ctx=10 5690c My website does not appear in search engine 
+[8/25]       51234ms (r0/g51234)  6434tok ctx=10 4412c My website stopped working, and I received a
+[9/25]       15442ms (r0/g15442)  9891tok ctx=10 3060c My Wix Payments account verification documen
+[10/25]       14633ms (r0/g14633) 10215tok ctx=8 1557c The picture on my mobile site is dark. Its a
+[11/25]       12768ms (r0/g12767) 10136tok ctx=10 1976c I would like to know how to sell products on
+[12/25]       15534ms (r0/g15534)  9654tok ctx=10 2611c I am experiencing issues with fonts not disp
+[13/25]        9232ms (r0/g9232)  8664tok ctx=10  935c I need help adding new bank details to Wix P
+[14/25]       10167ms (r0/g10167)  9157tok ctx=10  907c I am trying to cancel my Premium subscriptio
+[15/25]        9730ms (r0/g9730) 10116tok ctx=10  990c How can I rename web links?
+[16/25]        7900ms (r0/g7900)  9917tok ctx=10  659c Im having trouble removing a lightbox I adde
+[17/25]        9492ms (r0/g9492)  8558tok ctx=10  839c I accidentally erased something in the Wix E
+[18/25]       20087ms (r0/g20087) 10438tok ctx=10 4193c Im trying to connect my business Instagram a
+[19/25]       17367ms (r0/g17366) 10218tok ctx=10 3569c I need help with switching my websites templ
+[20/25]       14266ms (r0/g14266)  7840tok ctx=10 2484c Im experiencing a 404 error when trying to a
+[21/25]       11121ms (r0/g11121) 10106tok ctx=10 1455c I want to know how to transfer the edited pa
+[22/25]       13432ms (r0/g13432)  7428tok ctx=10 1322c Im experiencing an issue with my image on th
+[23/25]       13045ms (r0/g13045)  8709tok ctx=10 1950c Im encountering an Error 403 "We Looked Ever
+[24/25]       47324ms (r0/g47324)  9676tok ctx=9 1116c I want to use pre-set Wix website designs.
+[25/25]       16828ms (r0/g16828)  4952tok ctx=10 1380c I would like to change the text size.
+[judge] gpt-6.1-sol @ https://api.dwai.cloud/v1 F×3 G×1 CR=1 并发 4
+  judge 1/25  judge 2/25  judge 3/25  judge 4/25  judge 5/25  judge 6/25  judge 7/25  judge 8/25  judge 9/25  judge 10/25  judge 11/25  judge 12/25  judge 13/25  judge 14/25  judge 15/25  judge 16/25  judge 17/25  judge 18/25  judge 19/25  judge 20/25  judge 21/25  judge 22/25  judge 23/25  judge 24/25  judge 25/25
+
+[summary] n=25  err=0
+  Factuality      0.843
+  ContextRecall   0.850
+  Groundedness    0.990
+  judge tokens    in=484673 out=9009 total=493682
+  retrieval_hit   0.880
+  retrieval_recall0.900
+  F1              0.417
+  escalated       0  would_escalate 0  truncated 0
+  avg tokens      9335
+  avg latency     22451 ms
+
+-> D:\Codex\学习\wixqa-bench\runs\36_v4_5_top5_25k_sol_p60\v4_5_top5_25k_retry25.jsonl
