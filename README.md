@@ -1,6 +1,6 @@
 # WixQA 客服 RAG Agent 工程案例：产品框架大纲与 47 轮真实演进史
 
-> 基于 **WixQA** （开源数据，原址：https://huggingface.co/datasets/Wix/WixQA/tree/main）的 200 道专家编写客服真题与 6,221 篇 Wix 帮助文章，开发开源客服 Agent
+> 基于 **WixQA** （开源数据，原址：https://huggingface.co/datasets/Wix/WixQA/tree/main） 的200 道专家编写客服真题与 6,221 篇 Wix 帮助文章，开发开源客服 Agent
 
 > 本仓库不仅包含最终封板的**六层 RAG 产品框架**与完整代码，也原样保留了从 `R01` 到 `R47` 全部 **47 轮实验日志、原始逐题 `.jsonl` 观测记录、配对统计报告与踩坑/作废档案**
 
