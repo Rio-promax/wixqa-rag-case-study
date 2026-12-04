@@ -33,7 +33,7 @@
 ## 1.1 产品框架大纲（全链路架构图）
 
 ```mermaid
-%%{init: {'themeVariables': {'fontSize': '12px'}, 'flowchart': {'nodeSpacing': 14, 'rankSpacing': 18, 'padding': 5, 'diagramPadding': 4, 'subGraphTitleMargin': {'top': 2, 'bottom': 2}}}}%%
+%%{init: {'themeVariables': {'fontSize': '10px'}, 'flowchart': {'nodeSpacing': 8, 'rankSpacing': 12, 'padding': 3, 'diagramPadding': 2, 'wrappingWidth': 460, 'subGraphTitleMargin': {'top': 1, 'bottom': 1}}}}%%
 flowchart TB
     subgraph L1["Layer 1 · 离线文档解析、多级切分与 0-Token 先验"]
         KB["Wix 知识库 6,221 篇原文"] --> L0["L0 细粒度结构切分<br/>H2/H4 + 表格三档 (50,084 块)"]
@@ -63,14 +63,16 @@ flowchart TB
     end
 
     subgraph L5["Layer 5 · 绕池文内补片与 v4.7 紧凑结构化装配"]
-        AJ -->|"冻结 Top-10 文章"| INTRA["绕过 100 池全量文内补片 Rerank<br/>+ 概念/行动强绑 + 长 H2 防断头修补"]
-        INTRA --> ASM["v4.7 紧凑结构化装配 (20K 正文 / ≤22K 有效)<br/>差异化封顶 + 三轮均衡配额 + 标题目录 & [Doc i] 边界"]
+        direction LR
+        INTRA["绕过 100 池全量文内补片 Rerank<br/>+ 概念/行动强绑 + 长 H2 防断头修补"] --> ASM["v4.7 紧凑结构化装配 (20K 正文 / ≤22K 有效)<br/>差异化封顶 + 三轮均衡配额 + 标题目录 & [Doc i] 边界"]
     end
+    AJ -->|"冻结 Top-10 文章"| L5
 
     subgraph L6["Layer 6 · 原文零修改运行时注入生成与异构验收闭环"]
-        ASM --> GEN["run_agent13.py 运行时注入 (agent.py 一字未改)<br/>deep_v2_struct 软去噪全扫描 Prompt + 作答模型"]
-        GEN --> EVAL["异构评委闭环验收 (qwen3.8-flash F×3 / G×3 / CR×1)<br/>配对 Bootstrap 90% CI + Holdout80 一次性封板"]
+        direction LR
+        GEN["run_agent13.py 运行时注入 (agent.py 一字未改)<br/>deep_v2_struct 软去噪全扫描 Prompt + 作答模型"] --> EVAL["异构评委闭环验收 (qwen3.8-flash F×3 / G×3 / CR×1)<br/>配对 Bootstrap 90% CI + Holdout80 一次性封板"]
     end
+    ASM --> L6
 ```
 
 ![WixQA RAG 系统全链路架构骨架图](wixqa-bench/docs/assets/03_rag_skeleton_framework.png)
