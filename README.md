@@ -33,6 +33,7 @@
 ## 1.1 产品框架大纲（全链路架构图）
 
 ```mermaid
+%%{init: {'themeVariables': {'fontSize': '12px'}, 'flowchart': {'nodeSpacing': 14, 'rankSpacing': 18, 'padding': 5, 'diagramPadding': 4, 'subGraphTitleMargin': {'top': 2, 'bottom': 2}}}}%%
 flowchart TB
     subgraph L1["Layer 1 · 离线文档解析、多级切分与 0-Token 先验"]
         KB["Wix 知识库 6,221 篇原文"] --> L0["L0 细粒度结构切分<br/>H2/H4 + 表格三档 (50,084 块)"]
